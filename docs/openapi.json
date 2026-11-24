@@ -1,0 +1,681 @@
+{
+ "openapi": "3.0.3",
+ "info": {
+  "title": "Veryn Model Studio local API",
+  "version": "1.0.0",
+  "description": "Runs on this computer only (127.0.0.1). Not exposed to the internet by default."
+ },
+ "servers": [
+  {
+   "url": "http://127.0.0.1:8765"
+  }
+ ],
+ "paths": {
+  "/api/health": {
+   "get": {
+    "summary": "Is the service running",
+    "responses": {
+     "200": {
+      "description": "OK"
+     },
+     "4XX": {
+      "description": "Error object {error, hint}"
+     }
+    }
+   }
+  },
+  "/api/model": {
+   "get": {
+    "summary": "Model, adapter and environment information",
+    "responses": {
+     "200": {
+      "description": "OK"
+     },
+     "4XX": {
+      "description": "Error object {error, hint}"
+     }
+    }
+   }
+  },
+  "/api/schema": {
+   "get": {
+    "summary": "The campaign brief schema",
+    "responses": {
+     "200": {
+      "description": "OK"
+     },
+     "4XX": {
+      "description": "Error object {error, hint}"
+     }
+    }
+   }
+  },
+  "/api/samples": {
+   "get": {
+    "summary": "Verified sample briefs from the research benchmarks",
+    "responses": {
+     "200": {
+      "description": "OK"
+     },
+     "4XX": {
+      "description": "Error object {error, hint}"
+     }
+    }
+   }
+  },
+  "/api/briefs/parse": {
+   "post": {
+    "summary": "Turn a plain English description into the brief form",
+    "responses": {
+     "200": {
+      "description": "OK"
+     },
+     "4XX": {
+      "description": "Error object {error, hint}"
+     }
+    },
+    "requestBody": {
+     "content": {
+      "application/json": {
+       "schema": {
+        "type": "object",
+        "description": "{\"text\": \"string\"}"
+       }
+      }
+     }
+    }
+   }
+  },
+  "/api/briefs/validate": {
+   "post": {
+    "summary": "Check a brief against the schema",
+    "responses": {
+     "200": {
+      "description": "OK"
+     },
+     "4XX": {
+      "description": "Error object {error, hint}"
+     }
+    },
+    "requestBody": {
+     "content": {
+      "application/json": {
+       "schema": {
+        "type": "object",
+        "description": "{\"brief\": \"object\"}"
+       }
+      }
+     }
+    }
+   }
+  },
+  "/api/generate": {
+   "post": {
+    "summary": "Generate a campaign email (add ?wait=1 to block until finished)",
+    "responses": {
+     "200": {
+      "description": "OK"
+     },
+     "4XX": {
+      "description": "Error object {error, hint}"
+     }
+    },
+    "requestBody": {
+     "content": {
+      "application/json": {
+       "schema": {
+        "type": "object",
+        "description": "{\"brief|form|text\": \"input\", \"model\": \"specialized|base\", \"regenerate_seed\": \"integer, optional\", \"temperature\": \"number, optional\"}"
+       }
+      }
+     }
+    }
+   }
+  },
+  "/api/jobs": {
+   "get": {
+    "summary": "Recent jobs",
+    "responses": {
+     "200": {
+      "description": "OK"
+     },
+     "4XX": {
+      "description": "Error object {error, hint}"
+     }
+    }
+   }
+  },
+  "/api/jobs/{id}": {
+   "get": {
+    "summary": "One job with progress",
+    "responses": {
+     "200": {
+      "description": "OK"
+     },
+     "4XX": {
+      "description": "Error object {error, hint}"
+     }
+    }
+   }
+  },
+  "/api/jobs/{id}/cancel": {
+   "post": {
+    "summary": "Cancel a queued or running job",
+    "responses": {
+     "200": {
+      "description": "OK"
+     },
+     "4XX": {
+      "description": "Error object {error, hint}"
+     }
+    }
+   }
+  },
+  "/api/validate": {
+   "post": {
+    "summary": "Validate a design specification against a brief",
+    "responses": {
+     "200": {
+      "description": "OK"
+     },
+     "4XX": {
+      "description": "Error object {error, hint}"
+     }
+    },
+    "requestBody": {
+     "content": {
+      "application/json": {
+       "schema": {
+        "type": "object",
+        "description": "{\"spec\": \"object\", \"brief\": \"object\"}"
+       }
+      }
+     }
+    }
+   }
+  },
+  "/api/render": {
+   "post": {
+    "summary": "Render a valid specification to email HTML",
+    "responses": {
+     "200": {
+      "description": "OK"
+     },
+     "4XX": {
+      "description": "Error object {error, hint}"
+     }
+    },
+    "requestBody": {
+     "content": {
+      "application/json": {
+       "schema": {
+        "type": "object",
+        "description": "{\"spec\": \"object\", \"brief\": \"object\"}"
+       }
+      }
+     }
+    }
+   }
+  },
+  "/api/history": {
+   "get": {
+    "summary": "Saved generations",
+    "responses": {
+     "200": {
+      "description": "OK"
+     },
+     "4XX": {
+      "description": "Error object {error, hint}"
+     }
+    }
+   }
+  },
+  "/api/history/{id}": {
+   "get": {
+    "summary": "One saved generation",
+    "responses": {
+     "200": {
+      "description": "OK"
+     },
+     "4XX": {
+      "description": "Error object {error, hint}"
+     }
+    }
+   }
+  },
+  "/api/history/{id}/edit": {
+   "post": {
+    "summary": "Save an edited specification, re-validate and re-render",
+    "responses": {
+     "200": {
+      "description": "OK"
+     },
+     "4XX": {
+      "description": "Error object {error, hint}"
+     }
+    },
+    "requestBody": {
+     "content": {
+      "application/json": {
+       "schema": {
+        "type": "object",
+        "description": "{\"spec\": \"object\"}"
+       }
+      }
+     }
+    }
+   }
+  },
+  "/api/history/{id}/delete": {
+   "post": {
+    "summary": "Delete a saved item",
+    "responses": {
+     "200": {
+      "description": "OK"
+     },
+     "4XX": {
+      "description": "Error object {error, hint}"
+     }
+    }
+   }
+  },
+  "/api/eval/sets": {
+   "get": {
+    "summary": "Available evaluation sets",
+    "responses": {
+     "200": {
+      "description": "OK"
+     },
+     "4XX": {
+      "description": "Error object {error, hint}"
+     }
+    }
+   }
+  },
+  "/api/evaluations": {
+   "post": {
+    "summary": "Start an evaluation run",
+    "responses": {
+     "200": {
+      "description": "OK"
+     },
+     "4XX": {
+      "description": "Error object {error, hint}"
+     }
+    },
+    "requestBody": {
+     "content": {
+      "application/json": {
+       "schema": {
+        "type": "object",
+        "description": "{\"set\": \"quick|original44|final24|custom\", \"briefs\": \"list (for custom)\", \"model\": \"specialized|base\", \"name\": \"string\"}"
+       }
+      }
+     }
+    }
+   },
+   "get": {
+    "summary": "Past evaluation runs",
+    "responses": {
+     "200": {
+      "description": "OK"
+     },
+     "4XX": {
+      "description": "Error object {error, hint}"
+     }
+    }
+   }
+  },
+  "/api/evaluations/import": {
+   "post": {
+    "summary": "Import custom briefs (JSON, JSONL or CSV, sent as base64 or text)",
+    "responses": {
+     "200": {
+      "description": "OK"
+     },
+     "4XX": {
+      "description": "Error object {error, hint}"
+     }
+    },
+    "requestBody": {
+     "content": {
+      "application/json": {
+       "schema": {
+        "type": "object",
+        "description": "{\"filename\": \"string\", \"content_base64|content\": \"file\"}"
+       }
+      }
+     }
+    }
+   }
+  },
+  "/api/evaluations/{id}": {
+   "get": {
+    "summary": "One evaluation run",
+    "responses": {
+     "200": {
+      "description": "OK"
+     },
+     "4XX": {
+      "description": "Error object {error, hint}"
+     }
+    }
+   }
+  },
+  "/api/evaluations/{id}/brief/{bid}": {
+   "get": {
+    "summary": "Inspect one brief of a run: attempts, issues, output",
+    "responses": {
+     "200": {
+      "description": "OK"
+     },
+     "4XX": {
+      "description": "Error object {error, hint}"
+     }
+    }
+   }
+  },
+  "/api/evaluations/{id}/export": {
+   "get": {
+    "summary": "Export a run as json, csv or txt (?format=)",
+    "responses": {
+     "200": {
+      "description": "OK"
+     },
+     "4XX": {
+      "description": "Error object {error, hint}"
+     }
+    }
+   }
+  },
+  "/api/research/recorded": {
+   "get": {
+    "summary": "Recorded results from the research (clearly labeled historical)",
+    "responses": {
+     "200": {
+      "description": "OK"
+     },
+     "4XX": {
+      "description": "Error object {error, hint}"
+     }
+    }
+   }
+  },
+  "/api/comparisons": {
+   "post": {
+    "summary": "Compare outputs for one brief",
+    "responses": {
+     "200": {
+      "description": "OK"
+     },
+     "4XX": {
+      "description": "Error object {error, hint}"
+     }
+    },
+    "requestBody": {
+     "content": {
+      "application/json": {
+       "schema": {
+        "type": "object",
+        "description": "{\"brief|form|text\": \"input\", \"sources\": \"list of specialized, base, recorded, imported\", \"configured\": \"list of configured model names\"}"
+       }
+      }
+     }
+    }
+   },
+   "get": {
+    "summary": "Saved comparisons",
+    "responses": {
+     "200": {
+      "description": "OK"
+     },
+     "4XX": {
+      "description": "Error object {error, hint}"
+     }
+    }
+   }
+  },
+  "/api/comparisons/{id}": {
+   "get": {
+    "summary": "One comparison",
+    "responses": {
+     "200": {
+      "description": "OK"
+     },
+     "4XX": {
+      "description": "Error object {error, hint}"
+     }
+    }
+   }
+  },
+  "/api/comparisons/{id}/export": {
+   "get": {
+    "summary": "Export a comparison as JSON",
+    "responses": {
+     "200": {
+      "description": "OK"
+     },
+     "4XX": {
+      "description": "Error object {error, hint}"
+     }
+    }
+   }
+  },
+  "/api/blind": {
+   "post": {
+    "summary": "Create a blind session from saved comparisons",
+    "responses": {
+     "200": {
+      "description": "OK"
+     },
+     "4XX": {
+      "description": "Error object {error, hint}"
+     }
+    },
+    "requestBody": {
+     "content": {
+      "application/json": {
+       "schema": {
+        "type": "object",
+        "description": "{\"name\": \"string\", \"comparisons\": \"list of comparison ids\"}"
+       }
+      }
+     }
+    }
+   },
+   "get": {
+    "summary": "Blind sessions",
+    "responses": {
+     "200": {
+      "description": "OK"
+     },
+     "4XX": {
+      "description": "Error object {error, hint}"
+     }
+    }
+   }
+  },
+  "/api/blind/{id}": {
+   "get": {
+    "summary": "A blind session (identities hidden until revealed)",
+    "responses": {
+     "200": {
+      "description": "OK"
+     },
+     "4XX": {
+      "description": "Error object {error, hint}"
+     }
+    }
+   }
+  },
+  "/api/blind/{id}/vote": {
+   "post": {
+    "summary": "Record a preference and reason",
+    "responses": {
+     "200": {
+      "description": "OK"
+     },
+     "4XX": {
+      "description": "Error object {error, hint}"
+     }
+    },
+    "requestBody": {
+     "content": {
+      "application/json": {
+       "schema": {
+        "type": "object",
+        "description": "{\"index\": \"integer\", \"pick\": \"A|B|...|tie\", \"reason\": \"string\"}"
+       }
+      }
+     }
+    }
+   }
+  },
+  "/api/blind/{id}/reveal": {
+   "post": {
+    "summary": "Reveal identities after voting",
+    "responses": {
+     "200": {
+      "description": "OK"
+     },
+     "4XX": {
+      "description": "Error object {error, hint}"
+     }
+    }
+   }
+  },
+  "/api/blind/{id}/export": {
+   "get": {
+    "summary": "Export a revealed session",
+    "responses": {
+     "200": {
+      "description": "OK"
+     },
+     "4XX": {
+      "description": "Error object {error, hint}"
+     }
+    }
+   }
+  },
+  "/api/materials": {
+   "post": {
+    "summary": "Import a material (brief, email, app output, specialized output, ideal reference)",
+    "responses": {
+     "200": {
+      "description": "OK"
+     },
+     "4XX": {
+      "description": "Error object {error, hint}"
+     }
+    },
+    "requestBody": {
+     "content": {
+      "application/json": {
+       "schema": {
+        "type": "object",
+        "description": "{\"kind\": \"string\", \"brand\": \"string\", \"campaign\": \"string\", \"name\": \"string\", \"content\": \"text\"}"
+       }
+      }
+     }
+    }
+   },
+   "get": {
+    "summary": "Imported materials by brand and campaign",
+    "responses": {
+     "200": {
+      "description": "OK"
+     },
+     "4XX": {
+      "description": "Error object {error, hint}"
+     }
+    }
+   }
+  },
+  "/api/materials/{id}": {
+   "get": {
+    "summary": "One imported material",
+    "responses": {
+     "200": {
+      "description": "OK"
+     },
+     "4XX": {
+      "description": "Error object {error, hint}"
+     }
+    }
+   }
+  },
+  "/api/external-models": {
+   "get": {
+    "summary": "Optional external models (off unless configured)",
+    "responses": {
+     "200": {
+      "description": "OK"
+     },
+     "4XX": {
+      "description": "Error object {error, hint}"
+     }
+    }
+   },
+   "post": {
+    "summary": "Add an OpenAI compatible external model",
+    "responses": {
+     "200": {
+      "description": "OK"
+     },
+     "4XX": {
+      "description": "Error object {error, hint}"
+     }
+    },
+    "requestBody": {
+     "content": {
+      "application/json": {
+       "schema": {
+        "type": "object",
+        "description": "{\"name\": \"string\", \"endpoint\": \"https://.../v1\", \"model\": \"string\", \"api_key_env\": \"ENV_VAR_NAME\"}"
+       }
+      }
+     }
+    }
+   }
+  },
+  "/api/research": {
+   "get": {
+    "summary": "Research results and evidence",
+    "responses": {
+     "200": {
+      "description": "OK"
+     },
+     "4XX": {
+      "description": "Error object {error, hint}"
+     }
+    }
+   }
+  },
+  "/api/story": {
+   "get": {
+    "summary": "How the model was built",
+    "responses": {
+     "200": {
+      "description": "OK"
+     },
+     "4XX": {
+      "description": "Error object {error, hint}"
+     }
+    }
+   }
+  },
+  "/api/openapi.json": {
+   "get": {
+    "summary": "Machine readable API description",
+    "responses": {
+     "200": {
+      "description": "OK"
+     },
+     "4XX": {
+      "description": "Error object {error, hint}"
+     }
+    }
+   }
+  }
+ }
+}

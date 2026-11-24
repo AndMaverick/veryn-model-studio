@@ -9,11 +9,51 @@ from studio import config  # noqa
 man_path = ROOT / "data" / "model_manifest.json"
 man = json.loads(man_path.read_text())
 t0 = time.time()
-try:
-    from huggingface_hub import snapshot_download
-    path = pathlib.Path(snapshot_download(config.BASE_REPO, revision=config.BASE_REVISION))
-except Exception as e:
-    print(f"The base model could not be downloaded ({type(e).__name__}). Check the internet connection. Studio will resume where it stopped next time you start it.")
+import os, subprocess
+
+
+def cache_bytes():
+    hub = pathlib.Path(os.environ.get("HF_HOME", pathlib.Path.home() / ".cache" / "huggingface")) / "hub"
+    n = 0
+    for root, _d, fs in os.walk(hub):
+        for f in fs:
+            try:
+                n += os.lstat(os.path.join(root, f)).st_size
+            except OSError:
+                pass
+    xet = pathlib.Path(os.environ.get("HF_HOME", pathlib.Path.home() / ".cache" / "huggingface")) / "xet"
+    for root, _d, fs in os.walk(xet):
+        for f in fs:
+            try:
+                n += os.lstat(os.path.join(root, f)).st_size
+            except OSError:
+                pass
+    return n
+
+
+CODE = "from huggingface_hub import snapshot_download as s; print(s(%r, revision=%r))" % (config.BASE_REPO, config.BASE_REVISION)
+path = None
+for attempt in range(1, 5):
+    env = dict(os.environ)
+    if attempt % 2 == 0:
+        env["HF_HUB_DISABLE_XET"] = "1"  # fall back to plain HTTP if the fast transfer path stalls
+    pr = subprocess.Popen([sys.executable, "-c", CODE], env=env, stdout=subprocess.PIPE, text=True)
+    last, last_t = cache_bytes(), time.time()
+    while pr.poll() is None:
+        time.sleep(5)
+        now = cache_bytes()
+        if now != last:
+            last, last_t = now, time.time()
+        elif time.time() - last_t > 240:
+            print(f"The download stopped making progress; restarting it (attempt {attempt} of 4).", flush=True)
+            pr.kill()
+            break
+    out = (pr.stdout.read() if pr.stdout else "").strip().splitlines()
+    if pr.returncode == 0 and out:
+        path = pathlib.Path(out[-1])
+        break
+if path is None:
+    print("The base model could not be downloaded. Check the internet connection. Studio will resume where it stopped next time you start it.")
     sys.exit(2)
 
 
