@@ -6,7 +6,7 @@ export STUDIO_HOME="${STUDIO_HOME:-$HOME/Veryn Model Studio Data}"
 PORT="${STUDIO_PORT:-8765}"
 LOG="$STUDIO_HOME/studio.log"
 mkdir -p "$STUDIO_HOME"
-say() { printf '\n== %s\n' "$1"; }
+say() { printf '\n== %s  [%s]\n' "$1" "$(date +%H:%M:%S)"; }
 fail() {
   printf '\nStudio could not start.\n%s\n' "$1"
   printf 'More detail is in: %s\n' "$LOG"
