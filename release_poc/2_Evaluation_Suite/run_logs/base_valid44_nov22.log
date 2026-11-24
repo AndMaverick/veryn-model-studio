@@ -1,0 +1,42 @@
+START Sun Nov 22 18:40:19 +07 2026
+--- setup
+ + typing-inspection==0.4.5
+Fetching 12 files:   0%|          | 0/12 [00:00<?, ?it/s]Fetching 12 files: 100%|██████████| 12/12 [00:00<00:00, 1397.29it/s]
+SETUP DONE Sun Nov 22 18:40:21 +07 2026
+--- run_eval valid44 base greedy
+[32/44] vz_tc06u: first_ok=True final_ok=True attempts=3 pattern=roundup tok=1436 43.2s
+[33/44] vz_tp06u: first_ok=False final_ok=False attempts=3 pattern=event tok=1557 48.7s
+[34/44] cx05: first_ok=False final_ok=False attempts=3 pattern=None tok=1844 56.5s
+[35/44] cx10: first_ok=False final_ok=False attempts=3 pattern=lifecycle tok=1594 47.5s
+[36/44] cx13: first_ok=False final_ok=False attempts=3 pattern=announcement tok=2478 75.4s
+[37/44] cy07: first_ok=False final_ok=False attempts=3 pattern=event tok=1770 54.8s
+[38/44] cz04: first_ok=False final_ok=False attempts=3 pattern=roundup tok=1506 49.1s
+[39/44] cz06: first_ok=False final_ok=False attempts=3 pattern=notice tok=4283 131.2s
+[40/44] jc03: first_ok=False final_ok=False attempts=3 pattern=notice tok=1521 46.1s
+[41/44] jd03: first_ok=False final_ok=False attempts=3 pattern=promo tok=1577 47.5s
+[42/44] je06: first_ok=False final_ok=False attempts=3 pattern=announcement tok=1794 54.7s
+[43/44] jf07: first_ok=False final_ok=False attempts=3 pattern=notice tok=1874 56.2s
+[44/44] jg03: first_ok=False final_ok=False attempts=3 pattern=promo tok=1568 47.2s
+Saved ~/veryn_final_test/SOW_Deliverables/3_Adapter/results/valid44_base_greedy
+generations           : 44
+valid on first attempt: 1/44 (2.3%)
+valid after retries   : 2/44 (4.5%)
+median s per attempt  : 18.2
+mean s per brief      : 70.1 (retries included)
+peak memory (GB)      : 3.31
+--- run_eval valid44 adapter greedy (final package)
+[40/44] jc03: first_ok=True final_ok=True attempts=1 pattern=notice tok=272 8.6s
+[41/44] jd03: first_ok=True final_ok=True attempts=1 pattern=promo tok=288 8.7s
+[42/44] je06: first_ok=True final_ok=True attempts=1 pattern=announcement tok=251 7.6s
+[43/44] jf07: first_ok=True final_ok=True attempts=1 pattern=event tok=330 10.0s
+[44/44] jg03: first_ok=True final_ok=True attempts=1 pattern=promo tok=298 8.7s
+Saved ~/veryn_final_test/SOW_Deliverables/3_Adapter/results/valid44_adapter_greedy
+generations           : 44
+valid on first attempt: 38/44 (86.4%)
+valid after retries   : 43/44 (97.7%)
+median s per attempt  : 9.7
+mean s per brief      : 11.9 (retries included)
+peak memory (GB)      : 3.47
+--- compare with reference
+identical 43, different 0, missing 0
+DONE Sun Nov 22 19:41:08 +07 2026

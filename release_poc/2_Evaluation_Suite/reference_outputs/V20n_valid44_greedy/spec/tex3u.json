@@ -1,0 +1,68 @@
+{
+ "pattern": "event",
+ "subject": "Brackenridge Manufacturing Expo, September 28 to 30, 2027",
+ "preheader": "3,200 attendees and 180 exhibitors at the Columbus Convention Center.",
+ "theme": {
+  "primary": "#b87333",
+  "accent": "#fecdd3",
+  "page": "light",
+  "surface": "white",
+  "font": "serif_headline",
+  "density": "comfortable",
+  "corners": "soft",
+  "button": "pill",
+  "align": "left"
+ },
+ "sections": [
+  {
+   "type": "hero",
+   "variant": "stat2",
+   "headline": "Brackenridge Manufacturing Expo",
+   "stat": {
+    "value": "3,200",
+    "label": "attendees last year"
+   },
+   "eyebrow": "Columbus, Ohio",
+   "edge": "curve",
+   "image": {
+    "art": "aurora",
+    "shape": "plain",
+    "alt": "Decorative layered background"
+   },
+   "scale": "display"
+  },
+  {
+   "type": "cards",
+   "cols": 3,
+   "items": [
+    {
+     "title": "Plant tours",
+     "body": ""
+    },
+    {
+     "title": "A robotics showcase",
+     "body": ""
+    },
+    {
+     "title": "The Operations Leadership Forum",
+     "body": ""
+    }
+   ]
+  },
+  {
+   "type": "event",
+   "date": "September 28 to 30, 2027",
+   "time": "9:00 AM to 5:00 PM each day",
+   "format": "Columbus Convention Center, Columbus, Ohio",
+   "edge": "curve"
+  },
+  {
+   "type": "callout",
+   "tone": "info",
+   "text": "Early registration ends August 13, 2027."
+  }
+ ],
+ "cta": {
+  "primary": "Register for the expo"
+ }
+}

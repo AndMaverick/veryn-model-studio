@@ -1,0 +1,15 @@
+{
+ "adapter": {
+  "adapter_config.json": "952e3bf0f8d16e96293c627c9fa8587be7a52dd38a93aa18265ca2d9336338c3",
+  "adapters.safetensors": "9bc0ca1025f0cd55799e3efdeefe0555a7bb34284e7eab4802981a0a18c3abc9",
+  "train.log": "323ec6c1a5ef2d23271048c72f19991f40b76a4618d4e9a2e7ef9d141cc0d0b8",
+  "train_config.yaml": "a630613e85fea59e168d9f3b3266b35ce50aeea806860906845601f4b4c69cc4",
+  "train_result.json": "03b078f7a138acb2ecbf125fc4dbedc90cc5c60ba5dca1c0135aaff4197315d6"
+ },
+ "base": {
+  "repo": "mlx-community/Ministral-3-3B-Instruct-2512-4bit",
+  "revision": "a962dcb09eee4169c890e544c9eb938f1113fdee",
+  "files": {}
+ },
+ "note": "adapter hashes computed from the delivered release; base file hashes are filled in from a verified download."
+}

@@ -1,0 +1,40 @@
+{
+ "pattern": "notice",
+ "subject": "Updated office hours start June 1",
+ "preheader": "Weekday opening is 7:30 AM.",
+ "theme": {
+  "primary": "#1f4fb8",
+  "accent": "#fcf6ea",
+  "page": "warm",
+  "surface": "white",
+  "font": "serif_headline",
+  "density": "comfortable",
+  "corners": "square",
+  "button": "solid",
+  "align": "center"
+ },
+ "sections": [
+  {
+   "type": "hero",
+   "variant": "minimal",
+   "eyebrow": "Updated",
+   "headline": "We open at 7:30 AM on weekdays",
+   "headline_em": "7:30 AM",
+   "em_style": "color"
+  },
+  {
+   "type": "list",
+   "heading": "Saturday hours",
+   "items": [
+    "End at 1:00 PM"
+   ]
+  },
+  {
+   "type": "text",
+   "body": "Office hours change on June 1, 2027. Call 555-0188 to book."
+  }
+ ],
+ "cta": {
+  "primary": "Book a visit"
+ }
+}

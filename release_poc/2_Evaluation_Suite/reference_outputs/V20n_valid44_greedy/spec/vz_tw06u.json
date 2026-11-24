@@ -1,0 +1,60 @@
+{
+ "pattern": "announcement",
+ "subject": "The Refunds tab now in Marlow Payments",
+ "preheader": "Finance teams can issue partial or full refunds from the Payments tab.",
+ "theme": {
+  "primary": "#1f4fb8",
+  "accent": "#5bc0f0",
+  "page": "light",
+  "surface": "white",
+  "font": "serif_headline",
+  "density": "comfortable",
+  "corners": "square",
+  "button": "solid",
+  "align": "left"
+ },
+ "sections": [
+  {
+   "type": "hero",
+   "variant": "framed",
+   "headline": "The Refunds tab is now in Marlow Payments",
+   "sub": "Finance teams issue partial or full refunds from the tab.",
+   "eyebrow": "New",
+   "image": {
+    "art": "bauhaus",
+    "shape": "rounded",
+    "alt": "Decorative illustration of a rounded shape"
+   },
+   "button": false,
+   "chip": true,
+   "edge": "wave"
+  },
+  {
+   "type": "mock",
+   "kind": "window",
+   "title": "Marlow Payments",
+   "rows": [
+    {
+     "label": "Payments"
+    },
+    {
+     "label": "Refunds",
+     "state": "new"
+    },
+    {
+     "label": "Subscriptions"
+    },
+    {
+     "label": "Reports"
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "body": "The tab is under Payments in the left menu. The Refunds tab is available on all plans."
+  }
+ ],
+ "cta": {
+  "primary": "Open the Refunds tab"
+ }
+}

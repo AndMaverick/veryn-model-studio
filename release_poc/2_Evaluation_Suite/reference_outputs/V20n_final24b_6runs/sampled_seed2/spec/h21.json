@@ -1,0 +1,45 @@
+{
+ "pattern": "promo",
+ "subject": "3 day sale: 30% off, March 18 to 20",
+ "preheader": "Our best seller serum is $28 after the discount.",
+ "theme": {
+  "primary": "#f44336",
+  "accent": "#ff9f1c",
+  "page": "light",
+  "surface": "white",
+  "font": "serif_headline",
+  "density": "comfortable",
+  "corners": "soft",
+  "button": "pill",
+  "align": "left"
+ },
+ "sections": [
+  {
+   "type": "hero",
+   "variant": "stage",
+   "eyebrow": "Sale",
+   "headline": "3 days, 30% off",
+   "headline_em": "30% off",
+   "em_style": "color",
+   "scale": "display",
+   "sub": "March 18 to 20, 2027.",
+   "badge": "30% off",
+   "button": true,
+   "image": {
+    "art": "bauhaus",
+    "shape": "plain",
+    "side": "right",
+    "alt": ""
+   },
+   "edge": "slant"
+  },
+  {
+   "type": "callout",
+   "tone": "good",
+   "text": "Our best seller serum is $28 after the discount. Free shipping over $65."
+  }
+ ],
+ "cta": {
+  "primary": "Shop the sale"
+ }
+}

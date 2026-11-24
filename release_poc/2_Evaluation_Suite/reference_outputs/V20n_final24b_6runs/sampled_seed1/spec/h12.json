@@ -1,0 +1,38 @@
+{
+ "pattern": "roundup",
+ "subject": "Three spring arrivals",
+ "preheader": "Monstera, Calathea and Peace lily are new.",
+ "theme": {
+  "primary": "#529900",
+  "accent": "#fecdd3",
+  "page": "light",
+  "surface": "white",
+  "font": "serif_headline",
+  "density": "comfortable",
+  "corners": "soft",
+  "button": "pill",
+  "align": "center"
+ },
+ "sections": [
+  {
+   "type": "hero",
+   "variant": "minimal",
+   "headline": "New this spring",
+   "eyebrow": "Arrivals",
+   "headline_em": "spring",
+   "em_style": "color"
+  },
+  {
+   "type": "list",
+   "heading": "Three plants to look forward to",
+   "items": [
+    "The Monstera at $38",
+    "The Calathea at $26",
+    "The Peace lily at $22"
+   ]
+  }
+ ],
+ "cta": {
+  "primary": "Shop spring plants"
+ }
+}

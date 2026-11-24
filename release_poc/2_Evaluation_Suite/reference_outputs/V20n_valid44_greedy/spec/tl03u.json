@@ -1,0 +1,56 @@
+{
+ "pattern": "lifecycle",
+ "subject": "Your first survey report is ready",
+ "preheader": "Your first survey has 12 responses.",
+ "theme": {
+  "primary": "#6d28d9",
+  "accent": "#c4b5f4",
+  "page": "light",
+  "surface": "white",
+  "font": "serif_headline",
+  "density": "comfortable",
+  "corners": "soft",
+  "button": "pill",
+  "align": "left"
+ },
+ "sections": [
+  {
+   "type": "hero",
+   "variant": "minimal",
+   "headline": "Your first survey has 12 responses",
+   "eyebrow": "Getting started",
+   "headline_em": "12 responses",
+   "em_style": "color"
+  },
+  {
+   "type": "mock",
+   "kind": "cards",
+   "title": "Report",
+   "rows": [
+    {
+     "label": "Response counts",
+     "state": "Shown"
+    },
+    {
+     "label": "Charts",
+     "state": "Shown"
+    },
+    {
+     "label": "Date filter",
+     "state": "Shown"
+    },
+    {
+     "label": "Share link",
+     "state": "Shown"
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "body": "Reports show response counts and charts for each question. Filters let you view answers by date. Reports can be shared with a link."
+  }
+ ],
+ "cta": {
+  "primary": "Open your report"
+ }
+}

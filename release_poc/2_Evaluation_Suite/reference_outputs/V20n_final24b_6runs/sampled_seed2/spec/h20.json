@@ -1,0 +1,43 @@
+{
+ "pattern": "lifecycle",
+ "subject": "We saved your lesson notes",
+ "preheader": "14 lessons are still in the system.",
+ "theme": {
+  "primary": "#f59e0b",
+  "accent": "#1d4ed8",
+  "page": "warm",
+  "surface": "white",
+  "font": "serif_headline",
+  "density": "comfortable",
+  "corners": "soft",
+  "button": "pill",
+  "align": "left"
+ },
+ "sections": [
+  {
+   "type": "hero",
+   "variant": "minimal",
+   "headline": "We saved your lesson notes",
+   "eyebrow": "Your account",
+   "headline_em": "lesson notes",
+   "em_style": "color"
+  },
+  {
+   "type": "stats",
+   "items": [
+    {
+     "value": "14",
+     "label": "lessons completed"
+    }
+   ]
+  },
+  {
+   "type": "callout",
+   "tone": "good",
+   "text": "A new beginner guitar course is ready. Your free week is still available until December 12."
+  }
+ ],
+ "cta": {
+  "primary": "Resume lessons"
+ }
+}

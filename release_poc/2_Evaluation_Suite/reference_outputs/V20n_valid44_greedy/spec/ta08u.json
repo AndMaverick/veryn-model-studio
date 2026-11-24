@@ -1,0 +1,45 @@
+{
+ "pattern": "announcement",
+ "subject": "Versioned docs are here",
+ "preheader": "Switch between versions of your docs.",
+ "theme": {
+  "primary": "#14532d",
+  "accent": "#22c55e",
+  "page": "light",
+  "surface": "white",
+  "font": "serif_headline",
+  "density": "comfortable",
+  "corners": "soft",
+  "button": "pill",
+  "align": "left"
+ },
+ "sections": [
+  {
+   "type": "hero",
+   "variant": "stage",
+   "headline": "One doc, multiple versions",
+   "sub": "Sparrow Docs now supports versioned documentation, and the team plans to roll out updates in the coming weeks.",
+   "button": true,
+   "image": {
+    "art": "pixels",
+    "shape": "plain",
+    "alt": "Pixel grid pattern"
+   },
+   "edge": "curve",
+   "eyebrow": "Now available",
+   "scale": "display"
+  },
+  {
+   "type": "list",
+   "heading": "How it works",
+   "items": [
+    "Readers can switch between versions with a menu",
+    "Each version has its own URL"
+   ],
+   "bg": "dark"
+  }
+ ],
+ "cta": {
+  "primary": "Set up versioned docs"
+ }
+}

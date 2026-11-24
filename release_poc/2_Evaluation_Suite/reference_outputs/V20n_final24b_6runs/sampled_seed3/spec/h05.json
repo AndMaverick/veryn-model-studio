@@ -1,0 +1,54 @@
+{
+ "pattern": "announcement",
+ "subject": "Halo launches March 11",
+ "preheader": "60 hour battery. Preorder at $249.",
+ "theme": {
+  "primary": "#b91c4d",
+  "accent": "#8a2be2",
+  "page": "dark",
+  "surface": "white",
+  "font": "serif_headline",
+  "density": "comfortable",
+  "corners": "soft",
+  "button": "outline",
+  "align": "center"
+ },
+ "sections": [
+  {
+   "type": "hero",
+   "variant": "stage",
+   "eyebrow": "March 11, 2027",
+   "chip": true,
+   "headline": "Halo",
+   "headline_em": "Halo",
+   "em_style": "color",
+   "scale": "display",
+   "sub": "The new headphones.",
+   "badge": "60 hours",
+   "button": true,
+   "image": {
+    "art": "aurora",
+    "shape": "plain",
+    "side": "right",
+    "alt": ""
+   },
+   "edge": "wave"
+  },
+  {
+   "type": "stats",
+   "items": [
+    {
+     "value": "60",
+     "label": "hour battery life"
+    },
+    {
+     "value": "$249",
+     "label": "preorder price"
+    }
+   ]
+  }
+ ],
+ "cta": {
+  "primary": "Preorder Halo"
+ }
+}

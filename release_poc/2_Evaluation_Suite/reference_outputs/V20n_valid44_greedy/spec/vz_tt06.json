@@ -1,0 +1,39 @@
+{
+ "pattern": "notice",
+ "subject": "Announce the legacy API shutdown dates",
+ "preheader": "The legacy API stops accepting new keys on May 5 and stops responding on August 18.",
+ "theme": {
+  "primary": "#0f3d2e",
+  "accent": "#9be22b",
+  "page": "light",
+  "surface": "white",
+  "font": "serif_headline",
+  "density": "comfortable",
+  "corners": "soft",
+  "button": "solid",
+  "align": "left"
+ },
+ "sections": [
+  {
+   "type": "hero",
+   "variant": "minimal",
+   "headline": "Announce the legacy API shutdown dates",
+   "eyebrow": "Please note"
+  },
+  {
+   "type": "list",
+   "heading": "Shutdown dates",
+   "items": [
+    "The legacy API stops accepting new keys on May 5",
+    "It stops responding to requests on August 18"
+   ]
+  },
+  {
+   "type": "text",
+   "body": "The v2 API is available now. Docs for moving to v2 are in the developer centre."
+  }
+ ],
+ "cta": {
+  "primary": "Read the migration guide"
+ }
+}

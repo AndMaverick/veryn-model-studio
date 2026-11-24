@@ -1,0 +1,55 @@
+{
+ "pattern": "roundup",
+ "subject": "Three reads for nurse managers",
+ "preheader": "A handoff note, float pool scheduling and a weekly staffing summary template.",
+ "theme": {
+  "primary": "#1e40af",
+  "accent": "#bfdbfe",
+  "page": "light",
+  "surface": "white",
+  "font": "serif_headline",
+  "density": "comfortable",
+  "corners": "soft",
+  "button": "solid",
+  "align": "left"
+ },
+ "sections": [
+  {
+   "type": "hero",
+   "variant": "text",
+   "headline": "Three good reads for nurse managers",
+   "sub": "From handoff notes to a weekly staffing summary.",
+   "edge": "curve",
+   "eyebrow": "Update"
+  },
+  {
+   "type": "cards",
+   "cols": 3,
+   "items": [
+    {
+     "title": "Writing a shift handoff note",
+     "body": "4 minute read",
+     "link": "Read the handoff article"
+    },
+    {
+     "title": "Scheduling around float pool coverage",
+     "body": "6 minute read",
+     "link": "Read the float pool article"
+    },
+    {
+     "title": "A weekly staffing summary",
+     "body": "Template",
+     "link": "Get the template"
+    }
+   ]
+  },
+  {
+   "type": "quote",
+   "text": "The handoff template is the one thing I print.",
+   "who": "Maria Okafor, Nurse Manager"
+  }
+ ],
+ "cta": {
+  "primary": "Read all three items"
+ }
+}

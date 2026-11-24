@@ -1,0 +1,45 @@
+{
+ "pattern": "promo",
+ "subject": "3 day sale, March 18 to 20",
+ "preheader": "Everything is 30% off.",
+ "theme": {
+  "primary": "#f0489a",
+  "accent": "#fed7aa",
+  "page": "light",
+  "surface": "white",
+  "font": "serif_headline",
+  "density": "comfortable",
+  "corners": "soft",
+  "button": "pill",
+  "align": "center"
+ },
+ "sections": [
+  {
+   "type": "hero",
+   "variant": "stage",
+   "eyebrow": "Sale",
+   "headline": "3 day sale",
+   "headline_em": "sale",
+   "em_style": "color",
+   "scale": "display",
+   "sub": "March 18 to 20, 2027.",
+   "button": true,
+   "image": {
+    "art": "bauhaus",
+    "shape": "plain",
+    "side": "right",
+    "alt": ""
+   },
+   "edge": "wave"
+  },
+  {
+   "type": "offer",
+   "value": "30%",
+   "label": "off",
+   "note": "Our best seller serum is $28 after the discount. Free shipping over $65."
+  }
+ ],
+ "cta": {
+  "primary": "Shop the sale"
+ }
+}

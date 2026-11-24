@@ -1,0 +1,69 @@
+{
+ "pattern": "announcement",
+ "subject": "Passkey support is now in Vaultline Identity",
+ "preheader": "Admins can turn passkeys on for the whole company or for selected groups.",
+ "theme": {
+  "primary": "#1e3a5f",
+  "accent": "#54f1e3",
+  "page": "dark",
+  "surface": "white",
+  "font": "serif_headline",
+  "density": "comfortable",
+  "corners": "square",
+  "button": "solid",
+  "align": "left"
+ },
+ "sections": [
+  {
+   "type": "hero",
+   "variant": "split",
+   "headline": "Passkeys are here",
+   "eyebrow": "New in Vaultline Identity",
+   "image": {
+    "art": "interface",
+    "shape": "plain",
+    "alt": "Product interface illustration",
+    "side": "right"
+   },
+   "button": false,
+   "edge": "slant",
+   "headline_em": "Passkeys",
+   "em_style": "color"
+  },
+  {
+   "type": "alternating",
+   "items": [
+    {
+     "title": "Admin control",
+     "body": "Admins can turn passkeys on for the whole company or for selected groups.",
+     "visual": "none",
+     "image": {
+      "art": "aurora",
+      "shape": "arch",
+      "side": "left",
+      "alt": ""
+     }
+    },
+    {
+     "title": "User registration",
+     "body": "Users register a passkey from their profile page.",
+     "visual": "none",
+     "image": {
+      "art": "riso",
+      "shape": "arch",
+      "side": "right",
+      "alt": ""
+     }
+    }
+   ]
+  },
+  {
+   "type": "callout",
+   "tone": "info",
+   "text": "Passwords continue to work unless an admin turns them off."
+  }
+ ],
+ "cta": {
+  "primary": "Read the admin guide"
+ }
+}

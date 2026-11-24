@@ -1,0 +1,35 @@
+{
+ "pattern": "event",
+ "subject": "Briefing on new employment rules: March 4, 2027",
+ "preheader": "Covering new employment rules at 220 Grant Avenue.",
+ "theme": {
+  "primary": "#0f3d2e",
+  "accent": "#f3f4f6",
+  "page": "light",
+  "surface": "white",
+  "font": "editorial",
+  "density": "comfortable",
+  "corners": "square",
+  "button": "solid",
+  "align": "left"
+ },
+ "sections": [
+  {
+   "type": "hero",
+   "variant": "minimal",
+   "eyebrow": "Briefing",
+   "headline": "New employment rules: a briefing for clients",
+   "headline_em": "briefing for clients",
+   "em_style": "underline",
+   "sub": "Thursday, March 4, 2027 at 10:00 AM at 220 Grant Avenue."
+  },
+  {
+   "type": "callout",
+   "tone": "info",
+   "text": "Please RSVP by February 25."
+  }
+ ],
+ "cta": {
+  "primary": "RSVP"
+ }
+}

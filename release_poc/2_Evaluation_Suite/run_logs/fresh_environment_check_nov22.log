@@ -1,0 +1,122 @@
+START Sun Nov 22 18:10:59 +07 2026
+--- setup
+ + regex==2026.11.19
+ + rich==15.0.0
+ + safetensors==0.8.0
+ + sentencepiece==0.2.3
+ + shellingham==1.5.4
+ + tokenizers==0.23.3
+ + tqdm==4.70.1
+ + transformers==5.24.0
+ + truststore==0.10.5
+ + typer==0.29.2
+ + typing-extensions==4.16.0
+ + typing-inspection==0.4.5
+Fetching 12 files:   0%|          | 0/12 [00:00<?, ?it/s]Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Fetching 12 files:   8%|▊         | 1/12 [00:00<00:06,  1.61it/s]Fetching 12 files:  17%|█▋        | 2/12 [00:00<00:03,  3.16it/s]Fetching 12 files:  25%|██▌       | 3/12 [00:01<00:03,  2.59it/s]Fetching 12 files:  50%|█████     | 6/12 [00:01<00:00,  6.32it/s]Fetching 12 files:  67%|██████▋   | 8/12 [00:01<00:00,  6.82it/s]Fetching 12 files:  83%|████████▎ | 10/12 [00:17<00:05,  2.85s/it]Fetching 12 files:  92%|█████████▏| 11/12 [00:19<00:02,  2.70s/it]Fetching 12 files: 100%|██████████| 12/12 [21:05<00:00, 281.86s/it]Fetching 12 files: 100%|██████████| 12/12 [21:05<00:00, 105.45s/it]
+SETUP DONE Sun Nov 22 18:32:25 +07 2026
+--- freeze (clean)
+annotated-doc==0.0.7
+annotated-types==0.8.0
+anyio==4.16.0
+click==8.5.1
+filelock==4.3.0
+fsspec==2026.9.0
+h11==0.16.0
+hf-xet==1.8.0
+httpcore2==2.16.2
+httpx2==2.16.2
+huggingface-hub==2.4.0
+idna==3.20
+jinja2==3.1.6
+markdown-it-py==4.3.0
+markupsafe==3.0.4
+mdurl==0.1.2
+mlx==0.32.4
+mlx-lm==0.32.2
+mlx-metal==0.32.4
+numpy==2.4.6
+packaging==26.3
+pillow==13.0.0
+protobuf==7.36.2
+pydantic==2.14.4
+pydantic-core==2.50.5
+pygments==2.21.0
+pyyaml==6.0.4
+regex==2026.11.19
+rich==15.0.0
+safetensors==0.8.0
+sentencepiece==0.2.3
+shellingham==1.5.4
+tokenizers==0.23.3
+tqdm==4.70.1
+transformers==5.24.0
+truststore==0.10.5
+typer==0.29.2
+typing-extensions==4.16.0
+typing-inspection==0.4.5
+--- freeze (original project venv)
+Using Python 3.11.18 environment at: ~/Documents/veryn/veryn-model-poc/.venv
+annotated-doc==0.0.7
+annotated-types==0.8.0
+anyio==4.16.0
+click==8.5.1
+filelock==4.2.12
+fsspec==2026.9.0
+h11==0.16.0
+hf-xet==1.8.0
+httpcore2==2.16.2
+httpx2==2.16.2
+huggingface-hub==2.4.0
+idna==3.20
+jinja2==3.1.6
+markdown-it-py==4.3.0
+markupsafe==3.0.4
+mdurl==0.1.2
+mlx==0.32.4
+mlx-lm==0.32.2
+mlx-metal==0.32.4
+numpy==2.4.6
+packaging==26.3
+pillow==13.0.0
+protobuf==7.36.2
+pydantic==2.14.4
+pydantic-core==2.50.5
+pygments==2.21.0
+pyyaml==6.0.3
+regex==2026.11.19
+rich==15.0.0
+safetensors==0.8.0
+sentencepiece==0.2.3
+shellingham==1.5.4
+tokenizers==0.23.3
+tqdm==4.70.1
+transformers==5.23.0
+truststore==0.10.5
+typer==0.29.2
+typing-extensions==4.16.0
+typing-inspection==0.4.5
+--- quickstart
+Fetching 12 files:   0%|          | 0/12 [00:00<?, ?it/s]Fetching 12 files: 100%|██████████| 12/12 [00:00<00:00, 1663.86it/s]
+[quickstart] model=mlx-community/Ministral-3-3B-Instruct-2512-4bit adapter=../adapters/V20_r16_s8_l16_lr1e5_it600_prefix_v20 loaded 2.8s, 1 briefs, prompt v10_prefix
+[1/1] tn03: first_ok=True final_ok=True attempts=1 pattern=notice tok=310 13.7s
+Saved ~/veryn_clean_test/SOW_Deliverables/3_Adapter/results/quickstart
+
+Rendered email(s):
+tn03.html
+--- run_eval valid44 adapter greedy
+[40/44] jc03: first_ok=True final_ok=True attempts=1 pattern=notice tok=272 8.7s
+[41/44] jd03: first_ok=True final_ok=True attempts=1 pattern=promo tok=288 9.3s
+[42/44] je06: first_ok=True final_ok=True attempts=1 pattern=announcement tok=251 8.1s
+[43/44] jf07: first_ok=True final_ok=True attempts=1 pattern=event tok=330 10.5s
+[44/44] jg03: first_ok=True final_ok=True attempts=1 pattern=promo tok=298 9.5s
+Saved ~/veryn_clean_test/SOW_Deliverables/3_Adapter/results/valid44_adapter_greedy
+generations           : 44
+valid on first attempt: 38/44 (86.4%)
+valid after retries   : 43/44 (97.7%)
+median s per attempt  : 8.3
+mean s per brief      : 9.9 (retries included)
+peak memory (GB)      : 3.47
+--- compare with reference
+identical 43, different 0, missing 0
+DONE Sun Nov 22 18:40:19 +07 2026

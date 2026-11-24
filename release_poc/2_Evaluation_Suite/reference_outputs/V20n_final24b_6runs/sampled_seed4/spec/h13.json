@@ -1,0 +1,53 @@
+{
+ "pattern": "event",
+ "subject": "Northstar Summit, October 12 to 14, 2027",
+ "preheader": "More than 150 speakers in Denver.",
+ "theme": {
+  "primary": "#1e3a8a",
+  "accent": "#f9d023",
+  "page": "dark",
+  "surface": "white",
+  "font": "serif_headline",
+  "density": "comfortable",
+  "corners": "square",
+  "button": "pill",
+  "align": "center"
+ },
+ "sections": [
+  {
+   "type": "hero",
+   "variant": "split",
+   "headline": "Northstar Summit",
+   "eyebrow": "Denver, October 12 to 14, 2027",
+   "image": {
+    "art": "skyline",
+    "shape": "plain",
+    "alt": "City skyline",
+    "side": "right"
+   },
+   "button": false,
+   "badge": "150 speakers",
+   "edge": "dip"
+  },
+  {
+   "type": "stats",
+   "items": [
+    {
+     "value": "150",
+     "label": "speakers confirmed"
+    },
+    {
+     "value": "$795",
+     "label": "early registration"
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "body": "The opening keynote starts at 9:00 AM."
+  }
+ ],
+ "cta": {
+  "primary": "Register now"
+ }
+}

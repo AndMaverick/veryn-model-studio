@@ -1,0 +1,52 @@
+{
+ "pattern": "event",
+ "subject": "Code review habits that scale: a live workshop on March 4, 2027",
+ "preheader": "Online, 1:00 PM to 2:30 PM Pacific.",
+ "theme": {
+  "primary": "#5b2155",
+  "accent": "#f97316",
+  "page": "light",
+  "surface": "white",
+  "font": "serif_headline",
+  "density": "comfortable",
+  "corners": "soft",
+  "button": "pill",
+  "align": "left"
+ },
+ "sections": [
+  {
+   "type": "hero",
+   "variant": "stage",
+   "headline": "Code review habits that scale",
+   "eyebrow": "Live workshop",
+   "image": {
+    "art": "aurora",
+    "shape": "plain",
+    "alt": "Decorative illustration of a sunset"
+   },
+   "button": false,
+   "edge": "curve",
+   "scale": "display"
+  },
+  {
+   "type": "event",
+   "date": "Thursday, March 4, 2027",
+   "time": "1:00 PM to 2:30 PM Pacific",
+   "format": "Online",
+   "agenda": [
+    "1:00 Why reviews stall",
+    "1:30 A review checklist",
+    "2:00 Live Q&A"
+   ],
+   "bg": "dark"
+  },
+  {
+   "type": "callout",
+   "tone": "info",
+   "text": "Seats are limited to 100."
+  }
+ ],
+ "cta": {
+  "primary": "Reserve a seat"
+ }
+}

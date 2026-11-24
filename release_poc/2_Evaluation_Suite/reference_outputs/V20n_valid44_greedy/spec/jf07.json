@@ -1,0 +1,59 @@
+{
+ "pattern": "event",
+ "subject": "A weekend retreat, June 25 to 27",
+ "preheader": "Six meals, $480 per person. Only 24 spots are available.",
+ "theme": {
+  "primary": "#6d28d9",
+  "accent": "#c4b5fd",
+  "page": "warm",
+  "surface": "white",
+  "font": "serif_headline",
+  "density": "comfortable",
+  "corners": "soft",
+  "button": "pill",
+  "align": "center"
+ },
+ "sections": [
+  {
+   "type": "hero",
+   "variant": "split",
+   "eyebrow": "Weekend retreat",
+   "headline": "A weekend at Lavender Fields",
+   "headline_em": "Lavender Fields",
+   "em_style": "color",
+   "sub": "Friday, June 25, 2027 through Sunday, June 27.",
+   "button": true,
+   "image": {
+    "art": "aurora",
+    "shape": "circle",
+    "side": "right",
+    "alt": ""
+   },
+   "edge": "curve"
+  },
+  {
+   "type": "stats",
+   "items": [
+    {
+     "value": "$480",
+     "label": "per person"
+    },
+    {
+     "value": "6",
+     "label": "meals included"
+    },
+    {
+     "value": "24",
+     "label": "spots available"
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "body": "Only 24 spots are available."
+  }
+ ],
+ "cta": {
+  "primary": "Reserve a spot"
+ }
+}

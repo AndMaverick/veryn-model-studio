@@ -1,0 +1,85 @@
+Fetching 12 files:   0%|          | 0/12 [00:00<?, ?it/s]Fetching 12 files: 100%|██████████| 12/12 [00:00<00:00, 1710.16it/s]
+[V20n_b_B_s3] model=mlx-community/Ministral-3-3B-Instruct-2512-4bit adapter=../adapters/V20_r16_s8_l16_lr1e5_it600_prefix_v20 loaded 2.3s, 24 briefs, prompt v10_prefix
+prefix cache: 2373 tokens prefilled once in 2.0s
+[1/24] h01: first_ok=True final_ok=True attempts=1 pattern=notice tok=248 9.6s
+[2/24] h02: first_ok=True final_ok=True attempts=1 pattern=notice tok=260 7.1s
+[3/24] h03: first_ok=True final_ok=True attempts=1 pattern=announcement tok=243 5.9s
+[4/24] h04: first_ok=True final_ok=True attempts=1 pattern=notice tok=240 5.8s
+[5/24] h05: first_ok=True final_ok=True attempts=1 pattern=announcement tok=289 7.0s
+[6/24] h06: first_ok=True final_ok=True attempts=1 pattern=announcement tok=239 5.7s
+[7/24] h07: first_ok=True final_ok=True attempts=1 pattern=announcement tok=226 5.4s
+[8/24] h08: first_ok=True final_ok=True attempts=1 pattern=announcement tok=365 8.8s
+[9/24] h09: first_ok=True final_ok=True attempts=1 pattern=roundup tok=236 5.7s
+[10/24] h10: first_ok=True final_ok=True attempts=1 pattern=roundup tok=234 5.7s
+[11/24] h11: first_ok=True final_ok=True attempts=1 pattern=announcement tok=332 8.0s
+[12/24] h12: first_ok=True final_ok=True attempts=2 pattern=roundup tok=570 13.8s
+[13/24] h13: first_ok=True final_ok=True attempts=1 pattern=event tok=331 7.9s
+[14/24] h14: first_ok=True final_ok=True attempts=1 pattern=event tok=255 6.1s
+[15/24] h15: first_ok=True final_ok=True attempts=1 pattern=event tok=302 7.2s
+[16/24] h16: first_ok=True final_ok=True attempts=1 pattern=event tok=304 7.2s
+[17/24] h17: first_ok=True final_ok=True attempts=2 pattern=lifecycle tok=433 10.7s
+[18/24] h18: first_ok=True final_ok=True attempts=1 pattern=lifecycle tok=279 6.7s
+[19/24] h19: first_ok=True final_ok=True attempts=1 pattern=lifecycle tok=276 6.6s
+[20/24] h20: first_ok=True final_ok=True attempts=1 pattern=lifecycle tok=224 5.3s
+[21/24] h21: first_ok=True final_ok=True attempts=1 pattern=promo tok=255 6.2s
+[22/24] h22: first_ok=True final_ok=True attempts=1 pattern=promo tok=275 6.6s
+[23/24] h23: first_ok=True final_ok=True attempts=1 pattern=promo tok=265 6.4s
+[24/24] h24: first_ok=True final_ok=True attempts=1 pattern=promo tok=332 8.0s
+Saved ./experiments/phaseF/V20n_b_B_s3
+Fetching 12 files:   0%|          | 0/12 [00:00<?, ?it/s]Fetching 12 files: 100%|██████████| 12/12 [00:00<00:00, 1599.10it/s]
+[V20n_b_B_s4] model=mlx-community/Ministral-3-3B-Instruct-2512-4bit adapter=../adapters/V20_r16_s8_l16_lr1e5_it600_prefix_v20 loaded 0.9s, 24 briefs, prompt v10_prefix
+prefix cache: 2373 tokens prefilled once in 1.9s
+[1/24] h01: first_ok=True final_ok=True attempts=1 pattern=notice tok=233 5.6s
+[2/24] h02: first_ok=False final_ok=True attempts=2 pattern=notice tok=511 12.6s
+[3/24] h03: first_ok=True final_ok=True attempts=1 pattern=announcement tok=279 6.7s
+[4/24] h04: first_ok=True final_ok=True attempts=1 pattern=notice tok=219 5.3s
+[5/24] h05: first_ok=True final_ok=True attempts=1 pattern=announcement tok=289 6.9s
+[6/24] h06: first_ok=True final_ok=True attempts=1 pattern=announcement tok=239 5.9s
+[7/24] h07: first_ok=True final_ok=True attempts=1 pattern=announcement tok=215 5.2s
+[8/24] h08: first_ok=False final_ok=True attempts=2 pattern=announcement tok=606 15.0s
+[9/24] h09: first_ok=True final_ok=True attempts=1 pattern=roundup tok=238 5.7s
+[10/24] h10: first_ok=True final_ok=True attempts=1 pattern=roundup tok=234 5.6s
+[11/24] h11: first_ok=True final_ok=True attempts=1 pattern=announcement tok=263 6.3s
+[12/24] h12: first_ok=True final_ok=True attempts=1 pattern=roundup tok=236 5.6s
+[13/24] h13: first_ok=True final_ok=True attempts=1 pattern=event tok=300 7.2s
+[14/24] h14: first_ok=True final_ok=True attempts=1 pattern=event tok=244 5.8s
+[15/24] h15: first_ok=True final_ok=True attempts=1 pattern=event tok=307 7.3s
+[16/24] h16: first_ok=True final_ok=True attempts=1 pattern=event tok=296 7.1s
+[17/24] h17: first_ok=True final_ok=True attempts=1 pattern=lifecycle tok=234 5.6s
+[18/24] h18: first_ok=True final_ok=True attempts=3 pattern=lifecycle tok=830 20.7s
+[19/24] h19: first_ok=True final_ok=True attempts=1 pattern=lifecycle tok=255 6.2s
+[20/24] h20: first_ok=True final_ok=True attempts=1 pattern=lifecycle tok=240 5.7s
+[21/24] h21: first_ok=True final_ok=True attempts=1 pattern=promo tok=268 6.5s
+[22/24] h22: first_ok=True final_ok=True attempts=1 pattern=promo tok=330 7.9s
+[23/24] h23: first_ok=True final_ok=True attempts=1 pattern=promo tok=264 6.4s
+[24/24] h24: first_ok=True final_ok=True attempts=1 pattern=promo tok=316 7.6s
+Saved ./experiments/phaseF/V20n_b_B_s4
+Fetching 12 files:   0%|          | 0/12 [00:00<?, ?it/s]Fetching 12 files: 100%|██████████| 12/12 [00:00<00:00, 1512.64it/s]
+[V20n_b_B_s5] model=mlx-community/Ministral-3-3B-Instruct-2512-4bit adapter=../adapters/V20_r16_s8_l16_lr1e5_it600_prefix_v20 loaded 0.9s, 24 briefs, prompt v10_prefix
+prefix cache: 2373 tokens prefilled once in 2.3s
+[1/24] h01: first_ok=True final_ok=True attempts=1 pattern=notice tok=248 10.7s
+[2/24] h02: first_ok=True final_ok=True attempts=1 pattern=notice tok=262 7.5s
+[3/24] h03: first_ok=True final_ok=True attempts=1 pattern=announcement tok=239 6.6s
+[4/24] h04: first_ok=True final_ok=True attempts=1 pattern=notice tok=258 6.4s
+[5/24] h05: first_ok=True final_ok=True attempts=1 pattern=announcement tok=326 8.1s
+[6/24] h06: first_ok=True final_ok=True attempts=1 pattern=announcement tok=239 6.2s
+[7/24] h07: first_ok=True final_ok=True attempts=1 pattern=announcement tok=224 5.5s
+[8/24] h08: first_ok=False final_ok=True attempts=2 pattern=announcement tok=552 14.3s
+[9/24] h09: first_ok=True final_ok=True attempts=1 pattern=roundup tok=233 5.8s
+[10/24] h10: first_ok=True final_ok=True attempts=1 pattern=roundup tok=234 6.1s
+[11/24] h11: first_ok=True final_ok=True attempts=1 pattern=announcement tok=300 7.7s
+[12/24] h12: first_ok=True final_ok=True attempts=1 pattern=roundup tok=275 6.8s
+[13/24] h13: first_ok=True final_ok=True attempts=1 pattern=event tok=314 7.9s
+[14/24] h14: first_ok=True final_ok=True attempts=1 pattern=event tok=251 6.4s
+[15/24] h15: first_ok=True final_ok=True attempts=1 pattern=event tok=311 7.9s
+[16/24] h16: first_ok=True final_ok=True attempts=1 pattern=event tok=283 7.1s
+[17/24] h17: first_ok=True final_ok=True attempts=1 pattern=lifecycle tok=231 5.9s
+[18/24] h18: first_ok=True final_ok=True attempts=1 pattern=lifecycle tok=283 7.2s
+[19/24] h19: first_ok=True final_ok=True attempts=1 pattern=lifecycle tok=259 6.6s
+[20/24] h20: first_ok=True final_ok=True attempts=1 pattern=lifecycle tok=244 6.2s
+[21/24] h21: first_ok=True final_ok=True attempts=1 pattern=promo tok=262 6.7s
+[22/24] h22: first_ok=True final_ok=True attempts=1 pattern=promo tok=270 6.9s
+[23/24] h23: first_ok=True final_ok=True attempts=1 pattern=promo tok=285 7.3s
+[24/24] h24: first_ok=True final_ok=True attempts=1 pattern=promo tok=343 8.8s
+Saved ./experiments/phaseF/V20n_b_B_s5
+DONE Fri Nov 20 18:52:00 +07 2026

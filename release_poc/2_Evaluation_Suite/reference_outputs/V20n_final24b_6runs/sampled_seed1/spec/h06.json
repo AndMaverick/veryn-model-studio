@@ -1,0 +1,38 @@
+{
+ "pattern": "announcement",
+ "subject": "Dana Whitcombe-Cho named chief investment officer",
+ "preheader": "Starting September 7, 2027.",
+ "theme": {
+  "primary": "#8b1d3a",
+  "accent": "#faf5e6",
+  "page": "light",
+  "surface": "white",
+  "font": "serif_headline",
+  "density": "comfortable",
+  "corners": "soft",
+  "button": "outline",
+  "align": "center"
+ },
+ "sections": [
+  {
+   "type": "hero",
+   "variant": "minimal",
+   "headline": "Dana Whitcombe-Cho has been named chief investment officer",
+   "eyebrow": "Announcement",
+   "headline_em": "chief investment officer",
+   "em_style": "color"
+  },
+  {
+   "type": "list",
+   "heading": "About the appointment",
+   "items": [
+    "She starts on September 7, 2027",
+    "She previously led research at Harlan Partners",
+    "She succeeds Paul Ibarra, who retires"
+   ]
+  }
+ ],
+ "cta": {
+  "primary": "Read the announcement"
+ }
+}

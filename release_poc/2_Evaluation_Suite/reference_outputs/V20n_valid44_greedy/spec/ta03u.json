@@ -1,0 +1,50 @@
+{
+ "pattern": "announcement",
+ "subject": "Schedule automations for hourly, daily and weekly runs",
+ "preheader": "Runs appear in the activity log.",
+ "theme": {
+  "primary": "#15803d",
+  "accent": "#bbf7d0",
+  "page": "light",
+  "surface": "white",
+  "font": "serif_headline",
+  "density": "comfortable",
+  "corners": "soft",
+  "button": "pill",
+  "align": "left"
+ },
+ "sections": [
+  {
+   "type": "hero",
+   "variant": "text",
+   "headline": "Automations can now run on a schedule",
+   "sub": "Schedules support hourly, daily and weekly runs.",
+   "eyebrow": "New",
+   "headline_em": "on a schedule",
+   "em_style": "color"
+  },
+  {
+   "type": "mock",
+   "kind": "list",
+   "title": "Activity log",
+   "rows": [
+    {
+     "label": "Hourly run",
+     "state": "Pending"
+    },
+    {
+     "label": "Daily run",
+     "state": "Pending"
+    }
+   ]
+  },
+  {
+   "type": "callout",
+   "tone": "info",
+   "text": "Runs appear in the activity log. Scheduled runs are available on Pro plans."
+  }
+ ],
+ "cta": {
+  "primary": "Schedule an automation"
+ }
+}

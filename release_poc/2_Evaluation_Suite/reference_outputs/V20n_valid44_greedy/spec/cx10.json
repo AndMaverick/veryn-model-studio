@@ -1,0 +1,40 @@
+{
+ "pattern": "lifecycle",
+ "subject": "Your Cedar Ridge Backup plan renews on March 3",
+ "preheader": "The renewal price is $19 per month.",
+ "theme": {
+  "primary": "#166534",
+  "accent": "#fcd34d",
+  "page": "light",
+  "surface": "white",
+  "font": "serif_headline",
+  "density": "comfortable",
+  "corners": "soft",
+  "button": "pill",
+  "align": "left"
+ },
+ "sections": [
+  {
+   "type": "hero",
+   "variant": "split",
+   "headline": "Your plan renews on March 3, 2027",
+   "sub": "The renewal price is $19 per month.",
+   "eyebrow": "Your account",
+   "image": {
+    "art": "aurora",
+    "shape": "circle",
+    "alt": "",
+    "side": "right"
+   },
+   "button": false,
+   "edge": "curve"
+  },
+  {
+   "type": "text",
+   "body": "You can change or cancel the plan in account settings before then. Your backups keep running until the renewal date."
+  }
+ ],
+ "cta": {
+  "primary": "Review my plan"
+ }
+}

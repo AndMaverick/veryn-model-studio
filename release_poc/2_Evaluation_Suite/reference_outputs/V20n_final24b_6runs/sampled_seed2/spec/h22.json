@@ -1,0 +1,50 @@
+{
+ "pattern": "promo",
+ "subject": "Migrate for free by April 30, 2027",
+ "preheader": "Our team handles the import.",
+ "theme": {
+  "primary": "#4b7a9a",
+  "accent": "#fcf6ea",
+  "page": "light",
+  "surface": "white",
+  "font": "serif_headline",
+  "density": "comfortable",
+  "corners": "square",
+  "button": "solid",
+  "align": "left"
+ },
+ "sections": [
+  {
+   "type": "hero",
+   "variant": "text",
+   "headline": "Migrate for free",
+   "sub": "Switch by April 30, 2027 and we migrate your books for free.",
+   "eyebrow": "Offer"
+  },
+  {
+   "type": "pricing",
+   "items": [
+    {
+     "name": "Basic",
+     "price": "$59 per month",
+     "note": "Plans start at $59 per month",
+     "featured": false
+    },
+    {
+     "name": "Free migration",
+     "price": "Free",
+     "note": "Our team handles the import.",
+     "featured": true
+    }
+   ]
+  },
+  {
+   "type": "callout",
+   "tone": "warn",
+   "text": "Cancel anytime."
+  }
+ ],
+ "cta": {
+  "primary": "Start free migration"
+ }
+}

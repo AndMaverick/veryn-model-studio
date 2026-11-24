@@ -1,0 +1,29 @@
+{
+ "name": "V20_r16_s8_l16_lr1e5_it600_prefix_v20",
+ "returncode": 0,
+ "args": {
+  "name": "V20_r16_s8_l16_lr1e5_it600_prefix_v20",
+  "data": "data/ft_v20",
+  "rank": 16,
+  "scale": 8.0,
+  "dropout": 0.05,
+  "layers": 16,
+  "lr": 1e-05,
+  "iters": 600,
+  "batch": 1,
+  "max_seq": 3584,
+  "wd": 0.0,
+  "eval_every": 200,
+  "save_every": 200,
+  "seed": 5,
+  "model_key": "primary"
+ },
+ "seconds": 7731.6,
+ "train_curve": [],
+ "val_curve": [],
+ "peak_mem_gb": null,
+ "platform": "macOS-26.6-arm64-arm-64bit",
+ "base_model": "mlx-community/Ministral-3-3B-Instruct-2512-4bit",
+ "revision": null,
+ "note": "val loss is next-token loss on completion tokens only (mask_prompt)"
+}

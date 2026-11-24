@@ -1,0 +1,38 @@
+{
+ "pattern": "announcement",
+ "subject": "Evening pickups start August 9",
+ "preheader": "5:00 PM to 8:00 PM, $4 extra.",
+ "theme": {
+  "primary": "#5b2155",
+  "accent": "#fbd34d",
+  "page": "warm",
+  "surface": "white",
+  "font": "serif_headline",
+  "density": "comfortable",
+  "corners": "soft",
+  "button": "pill",
+  "align": "center"
+ },
+ "sections": [
+  {
+   "type": "hero",
+   "variant": "minimal",
+   "headline": "Evening pickups start August 9, 2027",
+   "eyebrow": "New",
+   "headline_em": "August 9, 2027",
+   "em_style": "color"
+  },
+  {
+   "type": "list",
+   "heading": "The window",
+   "items": [
+    "5:00 PM to 8:00 PM",
+    "$4 extra"
+   ],
+   "bg": "dark"
+  }
+ ],
+ "cta": {
+  "primary": "Book evening pickup"
+ }
+}

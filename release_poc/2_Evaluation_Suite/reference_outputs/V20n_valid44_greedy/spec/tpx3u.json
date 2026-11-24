@@ -1,0 +1,47 @@
+{
+ "pattern": "promo",
+ "subject": "Priority recovery: evaluation in 24 hours",
+ "preheader": "Evaluation is $0 and a quote follows.",
+ "theme": {
+  "primary": "#6d28d9",
+  "accent": "#db2777",
+  "page": "light",
+  "surface": "white",
+  "font": "serif_headline",
+  "density": "comfortable",
+  "corners": "soft",
+  "button": "solid",
+  "align": "left"
+ },
+ "sections": [
+  {
+   "type": "hero",
+   "variant": "split",
+   "headline": "Priority recovery package",
+   "eyebrow": "Offer",
+   "image": {
+    "art": "collage",
+    "shape": "arch",
+    "alt": "Flat shape collage",
+    "side": "left"
+   },
+   "button": false,
+   "edge": "curve",
+   "headline_em": "Priority recovery package",
+   "em_style": "color"
+  },
+  {
+   "type": "quote",
+   "text": "They told us exactly what could and could not be recovered before we approved anything.",
+   "who": "Daniel Mercer, IT Director at Hallmark Freight"
+  },
+  {
+   "type": "callout",
+   "tone": "warn",
+   "text": "Evaluation is $0 and a quote follows. Recovery work starts only after you approve the quote. Recovery is not guaranteed."
+  }
+ ],
+ "cta": {
+  "primary": "Request an evaluation"
+ }
+}

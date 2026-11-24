@@ -1,0 +1,48 @@
+{
+ "pattern": "roundup",
+ "subject": "Three spring arrivals",
+ "preheader": "Monstera, Calathea and Peace lily are new.",
+ "theme": {
+  "primary": "#529900",
+  "accent": "#fed7aa",
+  "page": "light",
+  "surface": "white",
+  "font": "serif_headline",
+  "density": "airy",
+  "corners": "soft",
+  "button": "solid",
+  "align": "center"
+ },
+ "sections": [
+  {
+   "type": "hero",
+   "variant": "minimal",
+   "headline": "New this spring",
+   "eyebrow": "Arrivals"
+  },
+  {
+   "type": "cards",
+   "cols": 3,
+   "items": [
+    {
+     "title": "Monstera",
+     "body": "$38",
+     "label": "New"
+    },
+    {
+     "title": "Calathea",
+     "body": "$26",
+     "label": "New"
+    },
+    {
+     "title": "Peace lily",
+     "body": "$22",
+     "label": "New"
+    }
+   ]
+  }
+ ],
+ "cta": {
+  "primary": "Shop spring plants"
+ }
+}

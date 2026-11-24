@@ -1,0 +1,39 @@
+{
+ "pattern": "roundup",
+ "subject": "Four recipes this week",
+ "preheader": "Lemon pasta, chickpea bowls, a peach crisp and a one-pan chicken dinner.",
+ "theme": {
+  "primary": "#d64933",
+  "accent": "#9caf88",
+  "page": "warm",
+  "surface": "white",
+  "font": "serif_headline",
+  "density": "comfortable",
+  "corners": "soft",
+  "button": "pill",
+  "align": "left"
+ },
+ "sections": [
+  {
+   "type": "hero",
+   "variant": "minimal",
+   "headline": "Four recipes this week",
+   "eyebrow": "The latest",
+   "headline_em": "this week",
+   "em_style": "italic"
+  },
+  {
+   "type": "list",
+   "heading": "Recipes",
+   "items": [
+    "A 20 minute lemon pasta",
+    "Crispy chickpea bowls",
+    "A make-ahead peach crisp",
+    "A one-pan chicken dinner"
+   ]
+  }
+ ],
+ "cta": {
+  "primary": "Get the recipes"
+ }
+}

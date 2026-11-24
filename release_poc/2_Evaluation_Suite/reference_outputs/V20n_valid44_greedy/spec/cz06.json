@@ -1,0 +1,39 @@
+{
+ "pattern": "notice",
+ "subject": "Holiday closure on November 26, 2026",
+ "preheader": "Branches close at 9:00 AM on November 27.",
+ "theme": {
+  "primary": "#1f4fb8",
+  "accent": "#fde68a",
+  "page": "light",
+  "surface": "white",
+  "font": "serif_headline",
+  "density": "comfortable",
+  "corners": "soft",
+  "button": "solid",
+  "align": "left"
+ },
+ "sections": [
+  {
+   "type": "hero",
+   "variant": "minimal",
+   "headline": "Holiday hours: November 26, 2026",
+   "eyebrow": "Please note",
+   "headline_em": "November 26, 2026",
+   "em_style": "color"
+  },
+  {
+   "type": "list",
+   "heading": "What changes",
+   "items": [
+    "All branches are closed on November 26, 2026",
+    "Branches reopen at 9:00 AM on November 27, 2026",
+    "Online borrowing stays available",
+    "Books due on November 26 are due on November 27 instead"
+   ]
+  }
+ ],
+ "cta": {
+  "primary": "See branch hours"
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "pattern": "promo",
+ "subject": "A free coverage review for your small business policy",
+ "preheader": "A broker reviews your current policy documents in about 30 minutes.",
+ "theme": {
+  "primary": "#0f4c4a",
+  "accent": "#2563eb",
+  "page": "light",
+  "surface": "white",
+  "font": "serif_headline",
+  "density": "comfortable",
+  "corners": "soft",
+  "button": "pill",
+  "align": "left"
+ },
+ "sections": [
+  {
+   "type": "hero",
+   "variant": "minimal",
+   "headline": "A free coverage review for small businesses",
+   "eyebrow": "Offer",
+   "headline_em": "coverage review",
+   "em_style": "color",
+   "edge": "slant"
+  },
+  {
+   "type": "steps",
+   "heading": "How it works",
+   "items": [
+    {
+     "title": "A broker reviews your current policy documents",
+     "body": ""
+    },
+    {
+     "title": "The review takes about 30 minutes",
+     "body": ""
+    },
+    {
+     "title": "There is no obligation to change providers",
+     "body": ""
+    }
+   ]
+  }
+ ],
+ "cta": {
+  "primary": "Book a review"
+ }
+}

@@ -1,0 +1,49 @@
+{
+ "pattern": "lifecycle",
+ "subject": "Welcome to the Atlas Learning Portal",
+ "preheader": "Workplace Basics is your first course.",
+ "theme": {
+  "primary": "#15803d",
+  "accent": "#bbf7d0",
+  "page": "warm",
+  "surface": "white",
+  "font": "serif_headline",
+  "density": "comfortable",
+  "corners": "soft",
+  "button": "pill",
+  "align": "left"
+ },
+ "sections": [
+  {
+   "type": "hero",
+   "variant": "minimal",
+   "headline": "Welcome to the Atlas Learning Portal",
+   "eyebrow": "Getting started",
+   "headline_em": "Atlas Learning Portal",
+   "em_style": "color"
+  },
+  {
+   "type": "cards",
+   "cols": 2,
+   "items": [
+    {
+     "title": "Workplace Basics",
+     "body": "5 lessons, about 40 minutes.",
+     "label": "First course"
+    },
+    {
+     "title": "Your progress is saved automatically.",
+     "body": "Saved automatically.",
+     "label": "For you"
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "body": "Your first course is Workplace Basics."
+  }
+ ],
+ "cta": {
+  "primary": "Start Workplace Basics"
+ }
+}

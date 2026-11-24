@@ -1,0 +1,58 @@
+{
+ "pattern": "event",
+ "subject": "Accessible forms: three sessions in June",
+ "preheader": "Labels, errors, keyboard focus and screen reader testing.",
+ "theme": {
+  "primary": "#14214a",
+  "accent": "#6ee7b7",
+  "page": "light",
+  "surface": "white",
+  "font": "serif_headline",
+  "density": "comfortable",
+  "corners": "soft",
+  "button": "pill",
+  "align": "left"
+ },
+ "sections": [
+  {
+   "type": "hero",
+   "variant": "split",
+   "headline": "Accessible forms, in three sessions",
+   "eyebrow": "Online workshop",
+   "image": {
+    "art": "dots",
+    "shape": "rounded",
+    "alt": "Decorative illustration of halftone dots",
+    "side": "right"
+   },
+   "button": false,
+   "chip": true,
+   "headline_em": "three sessions",
+   "edge": "wave"
+  },
+  {
+   "type": "event",
+   "date": "Tuesday, June 8, 2027",
+   "time": "2:00 PM Eastern",
+   "format": "Online",
+   "label": "Session 1: Labels and errors"
+  },
+  {
+   "type": "event",
+   "date": "Tuesday, June 15, 2027",
+   "time": "2:00 PM Eastern",
+   "format": "Online",
+   "label": "Session 2: Keyboard focus"
+  },
+  {
+   "type": "event",
+   "date": "Tuesday, June 22, 2027",
+   "time": "2:00 PM Eastern",
+   "format": "Online",
+   "label": "Session 3: Testing with screen readers"
+  }
+ ],
+ "cta": {
+  "primary": "Register for the series"
+ }
+}

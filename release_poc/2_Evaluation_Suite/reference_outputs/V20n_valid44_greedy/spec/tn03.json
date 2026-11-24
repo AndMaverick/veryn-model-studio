@@ -1,0 +1,41 @@
+{
+ "pattern": "notice",
+ "subject": "A second admin must approve payroll runs over $50,000 from December 1, 2026",
+ "preheader": "Runs under $50,000 are not affected.",
+ "theme": {
+  "primary": "#14532d",
+  "accent": "#9caf88",
+  "page": "light",
+  "surface": "white",
+  "font": "serif_headline",
+  "density": "comfortable",
+  "corners": "soft",
+  "button": "solid",
+  "align": "left"
+ },
+ "sections": [
+  {
+   "type": "hero",
+   "variant": "minimal",
+   "headline": "A second admin must approve payroll runs over $50,000",
+   "eyebrow": "Important update",
+   "headline_em": "over $50,000",
+   "em_style": "color"
+  },
+  {
+   "type": "list",
+   "heading": "What changes",
+   "items": [
+    "From December 1, 2026, a second admin must approve payroll runs over $50,000",
+    "Runs under $50,000 are not affected"
+   ]
+  },
+  {
+   "type": "text",
+   "body": "Admins can add approvers in Settings under People. The change helps teams review large runs before they are sent."
+  }
+ ],
+ "cta": {
+  "primary": "Add an approver"
+ }
+}

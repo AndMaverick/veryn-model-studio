@@ -1,0 +1,57 @@
+{
+ "pattern": "promo",
+ "subject": "Dash launch weekend, April 24",
+ "preheader": "Test rides 10 AM to 4 PM. First 50 buyers get a free helmet.",
+ "theme": {
+  "primary": "#10b981",
+  "accent": "#111827",
+  "page": "dark",
+  "surface": "white",
+  "font": "serif_headline",
+  "density": "comfortable",
+  "corners": "round",
+  "button": "pill",
+  "align": "left"
+ },
+ "sections": [
+  {
+   "type": "hero",
+   "variant": "stage",
+   "eyebrow": "Launch weekend",
+   "headline": "Meet Dash",
+   "headline_em": "Dash",
+   "em_style": "color",
+   "scale": "display",
+   "sub": "Saturday, April 24, 2027.",
+   "button": true,
+   "image": {
+    "art": "aurora",
+    "shape": "plain",
+    "side": "right",
+    "alt": ""
+   },
+   "edge": "slant"
+  },
+  {
+   "type": "stats",
+   "items": [
+    {
+     "value": "$1,899",
+     "label": "Dash e-bike"
+    },
+    {
+     "value": "50",
+     "label": "buyers get a free helmet"
+    }
+   ]
+  },
+  {
+   "type": "callout",
+   "tone": "good",
+   "text": "Test rides run from 10:00 AM to 4:00 PM."
+  }
+ ],
+ "cta": {
+  "primary": "Book a test ride"
+ }
+}

@@ -1,0 +1,40 @@
+{
+ "pattern": "lifecycle",
+ "subject": "We would like your feedback after 30 days",
+ "preheader": "A 3 question survey takes about 2 minutes.",
+ "theme": {
+  "primary": "#4b5563",
+  "accent": "#6ee7b7",
+  "page": "light",
+  "surface": "white",
+  "font": "serif_headline",
+  "density": "comfortable",
+  "corners": "soft",
+  "button": "pill",
+  "align": "left"
+ },
+ "sections": [
+  {
+   "type": "hero",
+   "variant": "minimal",
+   "headline": "We would like your feedback",
+   "headline_em": "your feedback",
+   "eyebrow": "Your account",
+   "edge": "curve"
+  },
+  {
+   "type": "list",
+   "heading": "The survey",
+   "items": [
+    "You have used Lantern for 30 days",
+    "We would like your feedback in a 3 question survey",
+    "The survey takes about 2 minutes",
+    "Responses are used by the product team"
+   ],
+   "bg": "dark"
+  }
+ ],
+ "cta": {
+  "primary": "Take the survey"
+ }
+}

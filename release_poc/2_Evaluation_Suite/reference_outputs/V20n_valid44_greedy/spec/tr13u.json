@@ -1,0 +1,43 @@
+{
+ "pattern": "roundup",
+ "subject": "Three seasonal items to highlight",
+ "preheader": "Roasted squash, a winter citrus mix and smoked paprika.",
+ "theme": {
+  "primary": "#5b2155",
+  "accent": "#fbf6e9",
+  "page": "warm",
+  "surface": "white",
+  "font": "serif_headline",
+  "density": "comfortable",
+  "corners": "soft",
+  "button": "pill",
+  "align": "left"
+ },
+ "sections": [
+  {
+   "type": "hero",
+   "variant": "text",
+   "headline": "Seasonal highlights",
+   "headline_em": "highlights",
+   "edge": "curve",
+   "eyebrow": "Update"
+  },
+  {
+   "type": "list",
+   "heading": "From our portfolio",
+   "items": [
+    "Roasted squash, case of 12",
+    "Winter citrus mix, case of 10",
+    "Smoked paprika, 1 kilogram tin"
+   ],
+   "bg": "dark"
+  },
+  {
+   "type": "text",
+   "body": "Prices are listed in the portal. Ordering opens in the portal."
+  }
+ ],
+ "cta": {
+  "primary": "Open the order portal"
+ }
+}

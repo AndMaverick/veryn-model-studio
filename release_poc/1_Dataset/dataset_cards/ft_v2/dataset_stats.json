@@ -1,0 +1,188 @@
+{
+ "examples": 180,
+ "train": 150,
+ "valid": 30,
+ "rows_train": 300,
+ "rows_valid": 60,
+ "per_pattern_train": {
+  "notice": 25,
+  "announcement": 25,
+  "roundup": 25,
+  "event": 25,
+  "lifecycle": 25,
+  "promo": 25
+ },
+ "per_pattern_valid": {
+  "notice": 5,
+  "announcement": 5,
+  "roundup": 5,
+  "event": 5,
+  "lifecycle": 5,
+  "promo": 5
+ },
+ "section_type_coverage(examples using type)": {
+  "hero": 180,
+  "callout": 53,
+  "text": 74,
+  "event": 30,
+  "list": 21,
+  "cards": 58,
+  "pricing": 15,
+  "steps": 20,
+  "stats": 11,
+  "alternating": 12,
+  "mock": 8,
+  "offer": 10,
+  "fine": 3,
+  "quote": 4
+ },
+ "hero_variants": {
+  "minimal": 41,
+  "text": 86,
+  "band": 26,
+  "banner": 10,
+  "stat": 17
+ },
+ "theme_choices": {
+  "page": {
+   "light": 79,
+   "warm": 60,
+   "cool": 21,
+   "dark": 20
+  },
+  "font": {
+   "sans": 145,
+   "editorial": 1,
+   "serif_headline": 34
+  },
+  "corners": {
+   "soft": 102,
+   "square": 43,
+   "round": 35
+  },
+  "button": {
+   "solid": 149,
+   "outline": 1,
+   "pill": 30
+  },
+  "density": {
+   "comfortable": 144,
+   "compact": 24,
+   "airy": 12
+  }
+ },
+ "sections_per_email": {
+  "2": 60,
+  "3": 101,
+  "4": 16,
+  "5": 3
+ },
+ "distinct_primary_colors": 61,
+ "most_common_first_two_sections": [
+  [
+   [
+    "hero",
+    "cards"
+   ],
+   50
+  ],
+  [
+   [
+    "hero",
+    "event"
+   ],
+   26
+  ],
+  [
+   [
+    "hero",
+    "steps"
+   ],
+   17
+  ],
+  [
+   [
+    "hero",
+    "list"
+   ],
+   16
+  ],
+  [
+   [
+    "hero",
+    "pricing"
+   ],
+   15
+  ]
+ ],
+ "duplicate_brands": [],
+ "leaks": [
+  [
+   "tn12",
+   "5-gram overlap: is included in current plans"
+  ],
+  [
+   "ta01",
+   "5-gram overlap: available on team and business; is available on team and"
+  ],
+  [
+   "te02",
+   "5-gram overlap: from 9 00 am to"
+  ],
+  [
+   "te05",
+   "5-gram overlap: 2027 at 9 00 am"
+  ],
+  [
+   "te06",
+   "5-gram overlap: 2027 at 12 00 pm"
+  ],
+  [
+   "te11",
+   "5-gram overlap: 00 am to 3 00; am to 3 00 pm"
+  ],
+  [
+   "te14",
+   "5-gram overlap: 00 am to 4 00; 9 00 am to 4"
+  ],
+  [
+   "te20",
+   "5-gram overlap: 2027 at 12 00 pm"
+  ],
+  [
+   "tax1",
+   "5-gram overlap: available on growth and scale; on growth and scale plans"
+  ],
+  [
+   "tax2",
+   "5-gram overlap: is included on all plans"
+  ],
+  [
+   "tax3",
+   "5-gram overlap: customers do not need to"
+  ],
+  [
+   "trx1",
+   "5-gram overlap: 2 2026 at 1 00; 2026 at 1 00 pm"
+  ],
+  [
+   "tex2",
+   "5-gram overlap: tuesday may 18 2027 at"
+  ],
+  [
+   "tpx4",
+   "5-gram overlap: card is required to start; credit card is required to"
+  ],
+  [
+   "trv3",
+   "5-gram overlap: 2027 at 9 00 am"
+  ]
+ ],
+ "prompt_chars_mean": 4974,
+ "completion_chars_mean": 803,
+ "completion_chars_max": 1307,
+ "with_secondary_cta": 7,
+ "with_missing_info": 3,
+ "with_block_links": 20,
+ "bench_sha256_16": "08ffeb7df7f1467c"
+}

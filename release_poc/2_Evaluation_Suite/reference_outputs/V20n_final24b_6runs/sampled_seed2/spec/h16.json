@@ -1,0 +1,46 @@
+{
+ "pattern": "event",
+ "subject": "Copperline Fest, July 17",
+ "preheader": "Five bands. Tickets are $48.",
+ "theme": {
+  "primary": "#b4691f",
+  "accent": "#ec4899",
+  "page": "dark",
+  "surface": "white",
+  "font": "serif_headline",
+  "density": "comfortable",
+  "corners": "square",
+  "button": "pill",
+  "align": "center"
+ },
+ "sections": [
+  {
+   "type": "hero",
+   "variant": "stage",
+   "eyebrow": "Saturday, July 17, 2027",
+   "chip": true,
+   "headline": "Copperline Fest",
+   "headline_em": "Fest",
+   "em_style": "color",
+   "scale": "display",
+   "sub": "Five bands on two stages.",
+   "badge": "$48",
+   "button": true,
+   "image": {
+    "art": "aurora",
+    "shape": "plain",
+    "side": "right",
+    "alt": ""
+   },
+   "edge": "slant"
+  },
+  {
+   "type": "callout",
+   "tone": "info",
+   "text": "Tickets are $48. Doors open at 6:00 PM."
+  }
+ ],
+ "cta": {
+  "primary": "Get tickets"
+ }
+}

@@ -1,0 +1,7 @@
+Veryn Specialized AI Model Proof of Concept: handover notice
+
+This package contains the work commissioned under the Assignment Sheet dated October 13, 2026 between Veryn Corporation and AndMaverick LLC, delivered under that Assignment Sheet and the Standard Terms and Conditions that form part of it.
+
+It does not transfer ownership of AndMaverick's underlying model development capability, methods or general tooling. The package has not been published publicly, including on any model hosting service.
+
+Third party components: the base model is Mistral's Ministral 3 3B Instruct 2512 (4-bit conversion from mlx-community), used under its own license (listed by Mistral as Apache 2.0; confirm on the conversion's page). MLX, mlx-lm and the other Python libraries are used under their own licenses.

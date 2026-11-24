@@ -1,0 +1,54 @@
+{
+ "definition": "see 3_Adapter/scripts/palette_match.py",
+ "set": "final24b",
+ "tolerance_results": {
+  "20": {
+   "claude_reference": 0.722,
+   "V20n_runs": {
+    "greedy": 0.583,
+    "sampled_seed1": 0.597,
+    "sampled_seed2": 0.507,
+    "sampled_seed3": 0.507,
+    "sampled_seed4": 0.576,
+    "sampled_seed5": 0.562
+   },
+   "V20n_pooled": 0.555
+  },
+  "25": {
+   "claude_reference": 0.826,
+   "V20n_runs": {
+    "greedy": 0.722,
+    "sampled_seed1": 0.681,
+    "sampled_seed2": 0.625,
+    "sampled_seed3": 0.646,
+    "sampled_seed4": 0.667,
+    "sampled_seed5": 0.625
+   },
+   "V20n_pooled": 0.661
+  },
+  "30": {
+   "claude_reference": 0.861,
+   "V20n_runs": {
+    "greedy": 0.771,
+    "sampled_seed1": 0.694,
+    "sampled_seed2": 0.674,
+    "sampled_seed3": 0.722,
+    "sampled_seed4": 0.743,
+    "sampled_seed5": 0.639
+   },
+   "V20n_pooled": 0.707
+  },
+  "35": {
+   "claude_reference": 0.875,
+   "V20n_runs": {
+    "greedy": 0.868,
+    "sampled_seed1": 0.833,
+    "sampled_seed2": 0.792,
+    "sampled_seed3": 0.812,
+    "sampled_seed4": 0.819,
+    "sampled_seed5": 0.771
+   },
+   "V20n_pooled": 0.816
+  }
+ }
+}

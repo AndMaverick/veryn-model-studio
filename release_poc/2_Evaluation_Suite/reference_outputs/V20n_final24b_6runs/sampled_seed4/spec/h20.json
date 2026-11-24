@@ -1,0 +1,43 @@
+{
+ "pattern": "lifecycle",
+ "subject": "We saved your lesson notes",
+ "preheader": "14 lessons. A beginner guitar course is ready.",
+ "theme": {
+  "primary": "#f97316",
+  "accent": "#1e40af",
+  "page": "warm",
+  "surface": "white",
+  "font": "editorial",
+  "density": "comfortable",
+  "corners": "soft",
+  "button": "pill",
+  "align": "center"
+ },
+ "sections": [
+  {
+   "type": "hero",
+   "variant": "minimal",
+   "headline": "We saved your lesson notes",
+   "eyebrow": "Welcome back",
+   "headline_em": "lesson notes",
+   "em_style": "italic"
+  },
+  {
+   "type": "stats",
+   "items": [
+    {
+     "value": "14",
+     "label": "lessons you finished"
+    }
+   ]
+  },
+  {
+   "type": "callout",
+   "tone": "good",
+   "text": "A new beginner guitar course is ready. Your free week is still available until December 12."
+  }
+ ],
+ "cta": {
+  "primary": "Resume lessons"
+ }
+}

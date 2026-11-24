@@ -1,0 +1,55 @@
+{
+ "pattern": "announcement",
+ "subject": "Share the year in numbers",
+ "preheader": "Members logged 2.4 million workouts and lifted 18 million pounds.",
+ "theme": {
+  "primary": "#c01d2a",
+  "accent": "#333",
+  "page": "dark",
+  "surface": "white",
+  "font": "serif_headline",
+  "density": "comfortable",
+  "corners": "soft",
+  "button": "solid",
+  "align": "center"
+ },
+ "sections": [
+  {
+   "type": "hero",
+   "variant": "stat2",
+   "headline": "Share the year",
+   "stat": {
+    "value": "2.4 million",
+    "label": "workouts logged by members"
+   },
+   "edge": "slant",
+   "image": {
+    "art": "aurora",
+    "shape": "plain",
+    "alt": "Decorative layered background"
+   },
+   "eyebrow": "Announcement"
+  },
+  {
+   "type": "stats",
+   "items": [
+    {
+     "value": "18 million",
+     "label": "pounds lifted by our community"
+    },
+    {
+     "value": "6",
+     "label": "new studios opened"
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "heading": "Thank you",
+   "body": "Thank you for showing up."
+  }
+ ],
+ "cta": {
+  "primary": "See the year"
+ }
+}

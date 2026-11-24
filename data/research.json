@@ -1,0 +1,142 @@
+{
+ "title": "Research results",
+ "intro": "Every figure on this page was measured earlier and is recorded here with the conditions it was measured under. These are historical results, not results from your computer. To reproduce the headline comparison yourself, run the Original 44 benchmark in the Evaluation Center.",
+ "recorded_results": {
+  "label": "Recorded: measured during the proof of concept, shipped with the research",
+  "items": [
+   {
+    "id": "valid44_first",
+    "title": "Held out 44 briefs, first attempt",
+    "original": {
+     "n": 1,
+     "of": 44
+    },
+    "specialized": {
+     "n": 38,
+     "of": 44
+    },
+    "conditions": "Greedy decoding, seed 1234, model chooses the pattern, current validators. The cleanest test in the package: first scored for the V22 against V20n decision.",
+    "evidence": "4_Comparative_Assessment.docx, section 1; 2_Evaluation_Suite/run_logs/230_V20n_valid44.log and base_valid44_nov22.log"
+   },
+   {
+    "id": "valid44_final",
+    "title": "Held out 44 briefs, after up to 3 attempts",
+    "original": {
+     "n": 2,
+     "of": 44
+    },
+    "specialized": {
+     "n": 43,
+     "of": 44
+    },
+    "conditions": "Same run. About 5% for the untuned model against about 98% for the specialized model.",
+    "evidence": "4_Comparative_Assessment.docx, section 1"
+   },
+   {
+    "id": "valid44_pooled",
+    "title": "Specialized model, three runs pooled, 44 briefs",
+    "specialized_first": {
+     "n": 112,
+     "of": 132
+    },
+    "specialized_final": {
+     "n": 130,
+     "of": 132
+    },
+    "conditions": "Greedy plus two further runs. First attempt about 85%, final about 98%.",
+    "evidence": "4_Comparative_Assessment.docx, section 1"
+   },
+   {
+    "id": "final24b",
+    "title": "Final 24 benchmark, specialized model, six runs",
+    "specialized_first": {
+     "n": 136,
+     "of": 144
+    },
+    "specialized_final": {
+     "n": 144,
+     "of": 144
+    },
+    "conditions": "These briefs were used to choose between versions, so the figures are optimistic. They are not a clean test.",
+    "evidence": "2_Evaluation_Suite/reference_outputs/V20n_final24b_6runs"
+   }
+  ]
+ },
+ "claude_comparisons": {
+  "label": "Comparisons with a frontier model (Claude), recorded earlier",
+  "warning": "These come from earlier model variants and different conditions. They are not attributed to the shipped adapter unless the row says so. Claude was never run on the 44 held out briefs, so the shipped adapter and Claude have not been compared on them.",
+  "rows": [
+   {
+    "set": "60 briefs (bench60)",
+    "measure": "Valid first attempt",
+    "specialized": "L10 adapter: 57/60",
+    "claude": "57/60",
+    "reading": "Equal. The 60 briefs informed adapter choice.",
+    "variant": "L10, not the shipped adapter"
+   },
+   {
+    "set": "30 briefs",
+    "measure": "Valid first attempt",
+    "specialized": "L14c350 adapter: 30/30",
+    "claude": "23/30 (all valid after one correction)",
+    "reading": "Specialized model ahead. The Claude arm had the task context supplied directly and no retry loop; 12 of the 30 briefs come from a familiar benchmark.",
+    "variant": "L14c350, not the shipped adapter"
+   },
+   {
+    "set": "final24b",
+    "measure": "Valid after retries",
+    "specialized": "Shipped adapter: 144/144",
+    "claude": "24/24 pass current validators (first attempt not recorded)",
+    "reading": "Comparable on final validity.",
+    "variant": "Shipped adapter"
+   },
+   {
+    "set": "final24b",
+    "measure": "Palette match (one automated test)",
+    "specialized": "0.71 pooled over six runs",
+    "claude": "0.86",
+    "reading": "Claude ahead on this measure at every tolerance tested. It measures color-word agreement, not how an email looks.",
+    "variant": "Shipped adapter"
+   }
+  ]
+ },
+ "non_claims": [
+  "Creative quality has not been independently rated for either model.",
+  "Sticker use and color agreement are usage and agreement counts, not proof of creative superiority.",
+  "Validity is judged by automated validators written by the same author as the data; a human review is outstanding."
+ ],
+ "performance": {
+  "label": "Recorded performance on Apple silicon",
+  "rows": [
+   {
+    "measure": "Peak memory",
+    "value": "3.1 to 3.5 GB",
+    "note": "The adapter adds 60.8 MB."
+   },
+   {
+    "measure": "Specialized, per attempt",
+    "value": "median about 8.8 s (greedy run 8.3 s)",
+    "note": "44 held out briefs, three runs pooled"
+   },
+   {
+    "measure": "Specialized, per brief including retries",
+    "value": "about 11 s (greedy run 9.9 s)",
+    "note": ""
+   },
+   {
+    "measure": "Untuned, per attempt and per brief",
+    "value": "18.2 s and 70 s median",
+    "note": "It writes much longer output."
+   }
+  ]
+ },
+ "reproducibility": "Greedy decoding with a fixed seed, a pinned base model revision and a hash-verified adapter. The Original 44 benchmark can be rerun from the Evaluation Center and its outputs compared with the recorded reference specifications; the result of that comparison for this installation is shown in the run's notes.",
+ "documents": [
+  "0_SOW_Completion_Summary.docx",
+  "1_Dataset_and_Preparation_Process.docx",
+  "2_Baseline_Evaluation_Suite_and_Scoring_Criteria.docx",
+  "3_Adapter_Training_Configuration_and_Results.docx",
+  "4_Comparative_Assessment.docx",
+  "5_Technical_Documentation_Inference_Requirements_and_Recommendations.docx"
+ ]
+}

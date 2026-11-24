@@ -1,0 +1,48 @@
+{
+ "pattern": "roundup",
+ "subject": "Five short reads for shipping managers",
+ "preheader": "Packing slips, pallet labeling, carriers for fragile goods, a dock scheduling checklist and a returns template.",
+ "theme": {
+  "primary": "#4b7099",
+  "accent": "#1d6ff2",
+  "page": "light",
+  "surface": "white",
+  "font": "serif_headline",
+  "density": "comfortable",
+  "corners": "round",
+  "button": "pill",
+  "align": "left"
+ },
+ "sections": [
+  {
+   "type": "hero",
+   "variant": "split",
+   "headline": "Five short items for you",
+   "image": {
+    "art": "aurora",
+    "shape": "circle",
+    "alt": "",
+    "side": "right"
+   },
+   "button": false,
+   "edge": "curve",
+   "eyebrow": "Update",
+   "headline_em": "for you",
+   "em_style": "color"
+  },
+  {
+   "type": "list",
+   "heading": "Items",
+   "items": [
+    "Packing slips explained. 3 minute read",
+    "Pallet labeling basics. 4 minute read",
+    "Choosing a carrier for fragile goods. 6 minute read",
+    "Dock scheduling checklist",
+    "Returns processing template"
+   ]
+  }
+ ],
+ "cta": {
+  "primary": "See all five items"
+ }
+}

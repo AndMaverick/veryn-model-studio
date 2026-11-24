@@ -1,0 +1,59 @@
+{
+ "pattern": "roundup",
+ "subject": "Three reports on freight, automation and port congestion",
+ "preheader": "Findings are embargoed until October 12, 2027 at 9:00 AM Eastern.",
+ "theme": {
+  "primary": "#5f3c06",
+  "accent": "#38bdf8",
+  "page": "light",
+  "surface": "white",
+  "font": "serif_headline",
+  "density": "comfortable",
+  "corners": "soft",
+  "button": "solid",
+  "align": "left"
+ },
+ "sections": [
+  {
+   "type": "hero",
+   "variant": "framed",
+   "headline": "Reports from Basalt Research Digest",
+   "image": {
+    "art": "tiles8",
+    "shape": "rounded",
+    "alt": "Mosaic of portrait and card tiles"
+   },
+   "button": false,
+   "edge": "curve",
+   "headline_em": "Basalt Research Digest",
+   "em_style": "color"
+  },
+  {
+   "type": "cards",
+   "cols": 3,
+   "items": [
+    {
+     "title": "Regional Freight Rates, Q3 2027 Edition",
+     "body": "42 pages",
+     "label": "Freight",
+     "link": "Open the freight report"
+    },
+    {
+     "title": "Warehouse Automation Adoption Survey",
+     "body": "28 pages",
+     "label": "Automation",
+     "link": "Open the automation survey"
+    },
+    {
+     "title": "Port Congestion Indicators",
+     "body": "6 pages",
+     "label": "Ports",
+     "link": "Open the port brief"
+    }
+   ]
+  }
+ ],
+ "cta": {
+  "primary": "Browse the reports"
+ }
+}

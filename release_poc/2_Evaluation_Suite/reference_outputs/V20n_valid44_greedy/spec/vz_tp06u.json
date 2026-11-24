@@ -1,0 +1,51 @@
+{
+ "pattern": "event",
+ "subject": "A half-day online workshop on November 20",
+ "preheader": "Up to 40 people. Each attendee gets a workbook.",
+ "theme": {
+  "primary": "#c2410c",
+  "accent": "#fed7aa",
+  "page": "warm",
+  "surface": "white",
+  "font": "serif_headline",
+  "density": "comfortable",
+  "corners": "soft",
+  "button": "pill",
+  "align": "left"
+ },
+ "sections": [
+  {
+   "type": "hero",
+   "variant": "stage",
+   "headline": "A half-day workshop for people managers",
+   "eyebrow": "Online",
+   "image": {
+    "art": "aurora",
+    "shape": "plain",
+    "alt": ""
+   },
+   "button": false,
+   "edge": "curve",
+   "scale": "display"
+  },
+  {
+   "type": "event",
+   "date": "November 20",
+   "time": "",
+   "location": "Online for up to 40 people",
+   "format": "Half day",
+   "edge": "curve"
+  },
+  {
+   "type": "list",
+   "heading": "What is included",
+   "items": [
+    "Each attendee gets a workbook",
+    "Seats are first come, first served"
+   ]
+  }
+ ],
+ "cta": {
+  "primary": "Save a seat"
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "pattern": "event",
+ "subject": "Founders breakfast: Friday, June 25, 2027",
+ "preheader": "14 seats at Caf\u00e9 Linden in San Francisco.",
+ "theme": {
+  "primary": "#d64933",
+  "accent": "#ff7f6e",
+  "page": "warm",
+  "surface": "white",
+  "font": "serif_headline",
+  "density": "comfortable",
+  "corners": "soft",
+  "button": "pill",
+  "align": "left"
+ },
+ "sections": [
+  {
+   "type": "hero",
+   "variant": "minimal",
+   "headline": "Founders breakfast",
+   "eyebrow": "San Francisco",
+   "edge": "curve",
+   "headline_em": "Founders breakfast",
+   "em_style": "color"
+  },
+  {
+   "type": "event",
+   "date": "Friday, June 25, 2027",
+   "time": "8:00 AM",
+   "format": "Caf\u00e9 Linden, 42 Union Street, San Francisco",
+   "edge": "curve"
+  },
+  {
+   "type": "callout",
+   "tone": "info",
+   "text": "Seats: 14. Please reply by June 18, 2027."
+  }
+ ],
+ "cta": {
+  "primary": "Reply to attend"
+ }
+}

@@ -1,0 +1,54 @@
+{
+ "pattern": "roundup",
+ "subject": "Three spring arrivals",
+ "preheader": "Monstera at $38, Calathea at $26 and Peace lily at $22.",
+ "theme": {
+  "primary": "#529903",
+  "accent": "#fbcfe8",
+  "page": "light",
+  "surface": "white",
+  "font": "serif_headline",
+  "density": "comfortable",
+  "corners": "soft",
+  "button": "solid",
+  "align": "left"
+ },
+ "sections": [
+  {
+   "type": "hero",
+   "variant": "text",
+   "headline": "Spring arrivals",
+   "sub": "New plants to brighten your home.",
+   "eyebrow": "New arrivals"
+  },
+  {
+   "type": "cards",
+   "cols": 3,
+   "items": [
+    {
+     "title": "Monstera",
+     "body": "$38",
+     "label": "New"
+    },
+    {
+     "title": "Calathea",
+     "body": "$26",
+     "label": "New"
+    },
+    {
+     "title": "Peace lily",
+     "body": "$22",
+     "label": "New"
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "heading": "The new arrivals",
+   "body": "Monstera, Calathea and Peace lily are here."
+  }
+ ],
+ "cta": {
+  "primary": "Shop spring plants"
+ }
+}

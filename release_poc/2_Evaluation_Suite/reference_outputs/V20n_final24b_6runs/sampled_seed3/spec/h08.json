@@ -1,0 +1,62 @@
+{
+ "pattern": "announcement",
+ "subject": "25 years of bikes, one ride",
+ "preheader": "Anniversary tune-ups are $25.",
+ "theme": {
+  "primary": "#f97316",
+  "accent": "#14532d",
+  "page": "light",
+  "surface": "white",
+  "font": "serif_headline",
+  "density": "comfortable",
+  "corners": "square",
+  "button": "pill",
+  "align": "center"
+ },
+ "sections": [
+  {
+   "type": "hero",
+   "variant": "stat2",
+   "eyebrow": "25 years",
+   "headline": "25 years of bikes",
+   "headline_em": "bikes",
+   "em_style": "underline",
+   "scale": "display",
+   "stat": {
+    "value": "40,000",
+    "label": "bikes fixed"
+   },
+   "button": false,
+   "edge": "wave",
+   "image": {
+    "art": "aurora",
+    "shape": "plain",
+    "alt": "Decorative layered background"
+   }
+  },
+  {
+   "type": "cards",
+   "cols": 2,
+   "items": [
+    {
+     "title": "Tune-up",
+     "body": "Anniversary tune-ups are $25.",
+     "label": "Offer"
+    },
+    {
+     "title": "Community ride",
+     "body": "A free community ride starts at 9:00 AM.",
+     "label": "Event"
+    }
+   ]
+  },
+  {
+   "type": "callout",
+   "tone": "good",
+   "text": "Riverbend Cycles turns 25 on May 22, 2027."
+  }
+ ],
+ "cta": {
+  "primary": "Join the ride"
+ }
+}

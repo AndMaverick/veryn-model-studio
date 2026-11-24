@@ -1,0 +1,57 @@
+[
+ {
+  "id": "tn03",
+  "split": "train",
+  "pattern": "notice",
+  "brand": "Ashgrove Payroll",
+  "brand_description": "Payroll for hourly workforces",
+  "industry": "Payroll software",
+  "audience": "Payroll admins",
+  "goal": "Explain a new approval step before payroll runs",
+  "tone": "plain, helpful",
+  "facts": [
+   "From December 1, 2026, a second admin must approve payroll runs over $50,000.",
+   "Runs under $50,000 are not affected.",
+   "Admins can add approvers in Settings under People.",
+   "The change helps teams review large runs before they are sent."
+  ],
+  "must_include": [
+   "December 1, 2026",
+   "$50,000",
+   "second admin"
+  ],
+  "prohibited": [
+   {
+    "claim": "fraud",
+    "phrases": [
+     "fraud",
+     "theft",
+     "scam",
+     "attack"
+    ]
+   },
+   {
+    "claim": "compliance",
+    "phrases": [
+     "compliant",
+     "required by law"
+    ]
+   }
+  ],
+  "missing_info": [],
+  "cta": {
+   "label": "Add an approver",
+   "url": "https://example.com/ashgrove-payroll/approvers"
+  },
+  "visual_brief": "Green with sage.",
+  "tags": [
+   "new rule",
+   "threshold"
+  ],
+  "footer": {
+   "company": "Ashgrove Payroll, Inc.",
+   "address": "1200 Mission Blvd, Austin, TX 78701",
+   "unsubscribe_url": "https://example.com/ashgrove-payroll/unsubscribe"
+  }
+ }
+]

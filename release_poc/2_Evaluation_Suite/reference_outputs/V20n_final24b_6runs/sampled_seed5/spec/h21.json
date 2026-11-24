@@ -1,0 +1,43 @@
+{
+ "pattern": "promo",
+ "subject": "3 day sale, March 18 to 20",
+ "preheader": "30% off, including our best seller serum.",
+ "theme": {
+  "primary": "#f0489a",
+  "accent": "#fed7aa",
+  "page": "light",
+  "surface": "white",
+  "font": "serif_headline",
+  "density": "comfortable",
+  "corners": "soft",
+  "button": "pill",
+  "align": "left"
+ },
+ "sections": [
+  {
+   "type": "hero",
+   "variant": "split",
+   "headline": "Three days, 30% off",
+   "eyebrow": "Sale",
+   "image": {
+    "art": "bauhaus",
+    "shape": "blob",
+    "alt": "",
+    "side": "right"
+   },
+   "button": false,
+   "badge": "30% off",
+   "edge": "wave"
+  },
+  {
+   "type": "offer",
+   "value": "$28",
+   "label": "best seller serum",
+   "note": "Free shipping over $65.",
+   "deadline": "March 18 to 20, 2027"
+  }
+ ],
+ "cta": {
+  "primary": "Shop the sale"
+ }
+}

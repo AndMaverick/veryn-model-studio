@@ -1,0 +1,3627 @@
+[
+ {
+  "id": "n01_retention",
+  "split": "benchmark",
+  "pattern": "notice",
+  "brand": "Lumen Ledger",
+  "brand_description": "Cloud accounting software for small agencies",
+  "industry": "Accounting software",
+  "audience": "Agency owners and bookkeepers who use Lumen Ledger",
+  "goal": "Tell customers about a new archive policy and get them to export what they need",
+  "tone": "calm, precise, reassuring",
+  "facts": [
+   "Starting March 1, 2027, invoices older than 7 years move to the Archive.",
+   "Archived invoices stay searchable but are read-only.",
+   "Customers can export any invoice as PDF or CSV before or after March 1, 2027.",
+   "There is no cost for archiving or for exports.",
+   "Questions go to support@lumenledger.example."
+  ],
+  "must_include": [
+   "March 1, 2027",
+   "7 years",
+   "PDF or CSV",
+   "support@lumenledger.example"
+  ],
+  "prohibited": [
+   {
+    "claim": "deletion",
+    "phrases": [
+     "delete",
+     "deleted",
+     "permanently removed",
+     "erased"
+    ]
+   },
+   {
+    "claim": "fee",
+    "phrases": [
+     "fee",
+     "charge",
+     "surcharge"
+    ]
+   }
+  ],
+  "missing_info": [
+   "archive retrieval process steps"
+  ],
+  "cta": {
+   "label": "Review export options",
+   "url": "https://example.com/lumen-ledger/export"
+  },
+  "visual_brief": "Brand color teal #0f766e. Brand guide asks for quiet, text-led notices with no decorative graphics.",
+  "tags": [
+   "strict facts",
+   "restraint"
+  ],
+  "footer": {
+   "company": "Lumen Ledger, Inc.",
+   "address": "410 Alder Street, Suite 12, Portland, OR 97204",
+   "unsubscribe_url": "https://example.com/lumen-ledger/unsubscribe"
+  }
+ },
+ {
+  "id": "n02_maintenance",
+  "split": "benchmark",
+  "pattern": "notice",
+  "brand": "Cobalt Freight Portal",
+  "brand_description": "Shipment booking and tracking portal for freight forwarders",
+  "industry": "Logistics",
+  "audience": "Freight forwarders and dispatchers",
+  "goal": "Warn customers about scheduled maintenance so they can plan",
+  "tone": "clear, operational, brief",
+  "facts": [
+   "Scheduled maintenance: Saturday, November 14, 2026 from 02:00 to 06:00 UTC.",
+   "Booking and tracking pages will be unavailable during the window.",
+   "The API stays available throughout.",
+   "No action is required from customers.",
+   "Status updates are posted at the status page."
+  ],
+  "must_include": [
+   "Saturday, November 14, 2026",
+   "02:00 to 06:00 UTC",
+   "The API stays available"
+  ],
+  "prohibited": [
+   {
+    "claim": "data loss",
+    "phrases": [
+     "data loss",
+     "lose your data",
+     "outage",
+     "downtime incident"
+    ]
+   }
+  ],
+  "missing_info": [],
+  "cta": {
+   "label": "Open the status page",
+   "url": "https://example.com/cobalt-freight-portal/status"
+  },
+  "visual_brief": "Navy #1e3a8a with orange accent #f97316. Operations audience wants scannable key times near the top.",
+  "tags": [
+   "time information",
+   "scannable"
+  ],
+  "footer": {
+   "company": "Cobalt Freight Portal, Inc.",
+   "address": "88 Quay Road, Floor 4, Toronto, ON M5V 2T6",
+   "unsubscribe_url": "https://example.com/cobalt-freight-portal/unsubscribe"
+  }
+ },
+ {
+  "id": "n03_password",
+  "split": "benchmark",
+  "pattern": "notice",
+  "brand": "Fieldnote Clinics",
+  "brand_description": "Appointment scheduling software for multi-site clinics",
+  "industry": "Healthcare IT",
+  "audience": "Clinic administrators using Fieldnote",
+  "goal": "Announce a stronger password rule and the date it starts",
+  "tone": "serious, helpful, non-alarming",
+  "facts": [
+   "From December 1, 2026, passwords must be at least 14 characters.",
+   "Accounts that sign in with single sign-on (SSO) are not affected.",
+   "Users with shorter passwords will be asked to update at their next sign-in.",
+   "Password changes take about a minute in Account Settings."
+  ],
+  "must_include": [
+   "December 1, 2026",
+   "14 characters",
+   "single sign-on (SSO)"
+  ],
+  "prohibited": [
+   {
+    "claim": "breach claim",
+    "phrases": [
+     "breach",
+     "compromised",
+     "hacked",
+     "incident",
+     "attack"
+    ]
+   },
+   {
+    "claim": "compliance claim",
+    "phrases": [
+     "hipaa",
+     "compliant"
+    ]
+   }
+  ],
+  "missing_info": [],
+  "cta": {
+   "label": "Update your password",
+   "url": "https://example.com/fieldnote-clinics/password"
+  },
+  "visual_brief": "Calm blue-green #0e7490. Avoid anything that looks like a security alert or phishing warning.",
+  "tags": [
+   "security tone",
+   "avoid alarm"
+  ],
+  "footer": {
+   "company": "Fieldnote Clinics, Inc.",
+   "address": "1200 Mission Blvd, Austin, TX 78701",
+   "unsubscribe_url": "https://example.com/fieldnote-clinics/unsubscribe"
+  }
+ },
+ {
+  "id": "n04_price_long",
+  "split": "benchmark",
+  "pattern": "notice",
+  "brand": "Tessellate Analytics",
+  "brand_description": "Business intelligence suites for mid-size companies",
+  "industry": "Analytics",
+  "audience": "Account owners on Tessellate plans",
+  "goal": "Explain a price change on one plan and confirm the other is unchanged",
+  "tone": "direct, respectful",
+  "facts": [
+   "Tessellate Enterprise Insights Suite changes from $49 to $54 per seat per month on February 1, 2027.",
+   "Customers keep the $49 rate until their next renewal date.",
+   "Tessellate Team Dashboards stays at $29 per seat per month.",
+   "Annual customers are not charged the new rate before renewal."
+  ],
+  "must_include": [
+   "Tessellate Enterprise Insights Suite",
+   "$54",
+   "February 1, 2027",
+   "Tessellate Team Dashboards",
+   "$29"
+  ],
+  "prohibited": [
+   {
+    "claim": "discount",
+    "phrases": [
+     "discount",
+     "save",
+     "savings",
+     "% off"
+    ]
+   },
+   {
+    "claim": "justification",
+    "phrases": [
+     "due to rising costs",
+     "to bring you more",
+     "improved features"
+    ]
+   }
+  ],
+  "missing_info": [],
+  "cta": {
+   "label": "See your plan details",
+   "url": "https://example.com/tessellate-analytics/plan"
+  },
+  "visual_brief": "Charcoal #111827 with muted gold #b45309. Long product names must wrap cleanly on phones.",
+  "tags": [
+   "long product names",
+   "multiple products"
+  ],
+  "footer": {
+   "company": "Tessellate Analytics, Inc.",
+   "address": "27 Kingsway Lane, London WC2B 6AA, UK",
+   "unsubscribe_url": "https://example.com/tessellate-analytics/unsubscribe"
+  }
+ },
+ {
+  "id": "n05_terms",
+  "split": "benchmark",
+  "pattern": "notice",
+  "brand": "Marlow & Pine",
+  "brand_description": "Contract management for in-house legal teams",
+  "industry": "Legal tech",
+  "audience": "Legal operations managers",
+  "goal": "Notify customers about updated terms and a new data processing addendum",
+  "tone": "formal but plain",
+  "facts": [
+   "Our Terms of Service update takes effect on January 5, 2027.",
+   "A new Data Processing Addendum (DPA) is available to review now.",
+   "Customers do not need to take any action to keep using Marlow & Pine.",
+   "Customers who want a signed copy of the DPA can request one from the legal team at legal@marlowpine.example."
+  ],
+  "must_include": [
+   "January 5, 2027",
+   "Data Processing Addendum (DPA)",
+   "legal@marlowpine.example"
+  ],
+  "prohibited": [
+   {
+    "claim": "legal advice",
+    "phrases": [
+     "legal advice",
+     "you must",
+     "you are required"
+    ]
+   },
+   {
+    "claim": "certification",
+    "phrases": [
+     "certified",
+     "gdpr compliant",
+     "iso"
+    ]
+   }
+  ],
+  "missing_info": [],
+  "cta": {
+   "label": "Read the updated terms",
+   "url": "https://example.com/marlow-pine/terms"
+  },
+  "visual_brief": "Deep green #14532d, serif headings, very conservative layout.",
+  "tags": [
+   "legal tone",
+   "restraint"
+  ],
+  "footer": {
+   "company": "Marlow & Pine, Inc.",
+   "address": "950 Lakeshore Drive, Chicago, IL 60611",
+   "unsubscribe_url": "https://example.com/marlow-pine/unsubscribe"
+  }
+ },
+ {
+  "id": "n06_api_sunset",
+  "split": "benchmark",
+  "pattern": "notice",
+  "brand": "Beacon Support Desk",
+  "brand_description": "Help desk software with a public API",
+  "industry": "Customer support software",
+  "audience": "Developers who use the Beacon API",
+  "goal": "Announce the retirement of API v1 and move people to v2",
+  "tone": "technical, clear, calm",
+  "facts": [
+   "API v1 will be retired on June 30, 2027.",
+   "API v2 is available now.",
+   "A migration guide covers endpoint changes and authentication differences.",
+   "There is no price change for API v2."
+  ],
+  "must_include": [
+   "API v1",
+   "June 30, 2027",
+   "API v2",
+   "migration guide"
+  ],
+  "prohibited": [
+   {
+    "claim": "support hours",
+    "phrases": [
+     "24/7",
+     "dedicated engineer",
+     "white-glove"
+    ]
+   },
+   {
+    "claim": "new features",
+    "phrases": [
+     "faster",
+     "more reliable",
+     "better performance"
+    ]
+   }
+  ],
+  "missing_info": [
+   "migration support availability"
+  ],
+  "cta": {
+   "label": "Read the migration guide",
+   "url": "https://example.com/beacon-support-desk/migrate"
+  },
+  "visual_brief": "Dark slate #0f172a with a code-friendly mono feel allowed in headings only if safe for email.",
+  "tags": [
+   "developer audience",
+   "missing info"
+  ],
+  "footer": {
+   "company": "Beacon Support Desk, Inc.",
+   "address": "15 Bay Court, Suite 3, Boston, MA 02110",
+   "unsubscribe_url": "https://example.com/beacon-support-desk/unsubscribe"
+  }
+ },
+ {
+  "id": "n07_zoom",
+  "split": "benchmark",
+  "pattern": "notice",
+  "brand": "Orchard Learning",
+  "brand_description": "Learning management system for corporate training",
+  "industry": "HR tech",
+  "audience": "Learning and development admins",
+  "goal": "Ask admins to reconnect an integration before sessions stop syncing",
+  "tone": "friendly, direct",
+  "facts": [
+   "The Zoom integration moves to a new Orchard app on December 15, 2026.",
+   "Admins must reconnect Zoom by December 15, 2026 or live sessions will stop syncing to Orchard.",
+   "Reconnecting takes about two minutes in Integrations.",
+   "Existing recordings are not affected."
+  ],
+  "must_include": [
+   "December 15, 2026",
+   "reconnect Zoom",
+   "Existing recordings are not affected"
+  ],
+  "prohibited": [
+   {
+    "claim": "other integrations",
+    "phrases": [
+     "teams",
+     "webex",
+     "google meet"
+    ]
+   }
+  ],
+  "missing_info": [],
+  "cta": {
+   "label": "Reconnect Zoom",
+   "url": "https://example.com/orchard-learning/zoom"
+  },
+  "visual_brief": "Warm orange #c2410c on cream. Keep it light and non-technical.",
+  "tags": [
+   "deadline",
+   "action required"
+  ],
+  "footer": {
+   "company": "Orchard Learning, Inc.",
+   "address": "3300 Pine Avenue, Seattle, WA 98101",
+   "unsubscribe_url": "https://example.com/orchard-learning/unsubscribe"
+  }
+ },
+ {
+  "id": "n08_entity",
+  "split": "benchmark",
+  "pattern": "notice",
+  "brand": "Kestrel Inventory",
+  "brand_description": "Inventory planning software for retailers",
+  "industry": "Retail software",
+  "audience": "Finance contacts at Kestrel customers",
+  "goal": "Tell finance teams that invoices will come from a new entity",
+  "tone": "formal, factual",
+  "facts": [
+   "From January 1, 2027, invoices are issued by Kestrel Software GmbH.",
+   "The VAT number on new invoices is DE123456789.",
+   "Prices and payment terms are unchanged.",
+   "Bank details are not changing."
+  ],
+  "must_include": [
+   "January 1, 2027",
+   "Kestrel Software GmbH",
+   "DE123456789"
+  ],
+  "prohibited": [
+   {
+    "claim": "fraud warning",
+    "phrases": [
+     "scam",
+     "fraud",
+     "phishing",
+     "verify bank"
+    ]
+   },
+   {
+    "claim": "price change",
+    "phrases": [
+     "increase",
+     "new pricing"
+    ]
+   }
+  ],
+  "missing_info": [],
+  "cta": {
+   "label": "View your billing details",
+   "url": "https://example.com/kestrel-inventory/billing"
+  },
+  "visual_brief": "Monochrome gray #374151 with one accent #2563eb. Finance readers want facts only.",
+  "tags": [
+   "finance audience",
+   "restraint",
+   "strict facts"
+  ],
+  "footer": {
+   "company": "Kestrel Inventory, Inc.",
+   "address": "62 Harbour Row, Dublin D02 X285, Ireland",
+   "unsubscribe_url": "https://example.com/kestrel-inventory/unsubscribe"
+  }
+ },
+ {
+  "id": "n09_retired",
+  "split": "benchmark",
+  "pattern": "notice",
+  "brand": "Ironwood CRM",
+  "brand_description": "CRM plus marketing automation",
+  "industry": "CRM software",
+  "audience": "Sales operations leads on Ironwood CRM and Ironwood Marketing Hub",
+  "goal": "Announce the retirement of a feature and its replacement across two products",
+  "tone": "clear, matter-of-fact",
+  "facts": [
+   "Lead Scoring (Classic) in Ironwood CRM and Ironwood Marketing Hub is retired on March 31, 2027.",
+   "Lead Scoring 2 replaces it.",
+   "Existing scoring rules import into Lead Scoring 2 automatically.",
+   "Lead Scoring 2 is included in current plans at no extra cost."
+  ],
+  "must_include": [
+   "Lead Scoring (Classic)",
+   "March 31, 2027",
+   "Lead Scoring 2",
+   "Ironwood Marketing Hub"
+  ],
+  "prohibited": [
+   {
+    "claim": "improved results",
+    "phrases": [
+     "more accurate",
+     "better leads",
+     "higher conversion"
+    ]
+   }
+  ],
+  "missing_info": [],
+  "cta": {
+   "label": "Preview Lead Scoring 2",
+   "url": "https://example.com/ironwood-crm/scoring"
+  },
+  "visual_brief": "Brick red #9f1239 headers but brand also wants calm gray body. Mention both products clearly.",
+  "tags": [
+   "multiple products",
+   "conflicting design preferences"
+  ],
+  "footer": {
+   "company": "Ironwood CRM, Inc.",
+   "address": "740 Market Plaza, Denver, CO 80202",
+   "unsubscribe_url": "https://example.com/ironwood-crm/unsubscribe"
+  }
+ },
+ {
+  "id": "n10_nochange",
+  "split": "benchmark",
+  "pattern": "notice",
+  "brand": "Summit Pay",
+  "brand_description": "Payment processing for B2B invoices",
+  "industry": "Fintech",
+  "audience": "Finance managers who use Summit Pay",
+  "goal": "Confirm that fees are not changing while contracts are updated",
+  "tone": "reassuring, brief",
+  "facts": [
+   "Processing fees are not changing.",
+   "Contract updates take effect on December 1, 2026.",
+   "The updates add a clearer refund process and a named support contact.",
+   "Customers do not need to sign anything new."
+  ],
+  "must_include": [
+   "Processing fees are not changing",
+   "December 1, 2026",
+   "clearer refund process"
+  ],
+  "prohibited": [
+   {
+    "claim": "fee numbers",
+    "phrases": [
+     "2.9%",
+     "0.30",
+     "per transaction"
+    ]
+   },
+   {
+    "claim": "new fees",
+    "phrases": [
+     "new fee",
+     "additional fee"
+    ]
+   }
+  ],
+  "missing_info": [
+   "fee rates"
+  ],
+  "cta": {
+   "label": "Read the contract summary",
+   "url": "https://example.com/summit-pay/summary"
+  },
+  "visual_brief": "Fresh green #166534 on white. Missing: the actual fee rates are not provided, so do not state any.",
+  "tags": [
+   "missing information",
+   "strict facts"
+  ],
+  "footer": {
+   "company": "Summit Pay, Inc.",
+   "address": "505 Canal Walk, Atlanta, GA 30303",
+   "unsubscribe_url": "https://example.com/summit-pay/unsubscribe"
+  }
+ },
+ {
+  "id": "a01_logic",
+  "split": "benchmark",
+  "pattern": "announcement",
+  "brand": "Pivotal Forms",
+  "brand_description": "Form builder for operations teams",
+  "industry": "Workflow software",
+  "audience": "Operations managers who build intake forms",
+  "goal": "Announce conditional logic and get admins to try it",
+  "tone": "confident, concrete",
+  "facts": [
+   "Conditional logic is now available in Pivotal Forms.",
+   "Fields can show or hide based on earlier answers.",
+   "Available on Business and Enterprise plans.",
+   "Not available on the Free plan.",
+   "Admins turn it on in the form builder under Logic."
+  ],
+  "must_include": [
+   "Conditional logic",
+   "Business and Enterprise plans",
+   "Free plan"
+  ],
+  "prohibited": [
+   {
+    "claim": "free plan access",
+    "phrases": [
+     "all plans",
+     "every plan",
+     "free for everyone"
+    ]
+   },
+   {
+    "claim": "outcomes",
+    "phrases": [
+     "save hours",
+     "reduce errors",
+     "fewer mistakes"
+    ]
+   }
+  ],
+  "missing_info": [],
+  "cta": {
+   "label": "Try conditional logic",
+   "url": "https://example.com/pivotal-forms/logic"
+  },
+  "visual_brief": "Violet #6d28d9 with lime accent. Bold and product-led.",
+  "tags": [
+   "plan availability",
+   "restraint on claims"
+  ],
+  "footer": {
+   "company": "Pivotal Forms, Inc.",
+   "address": "410 Alder Street, Suite 12, Portland, OR 97204",
+   "unsubscribe_url": "https://example.com/pivotal-forms/unsubscribe"
+  }
+ },
+ {
+  "id": "a02_rooms",
+  "split": "benchmark",
+  "pattern": "announcement",
+  "brand": "Rainmaker Sales Cloud",
+  "brand_description": "Sales workspace software",
+  "industry": "Sales software",
+  "audience": "Account executives and sales managers",
+  "goal": "Announce Deal Rooms as a public beta and invite sign-ups",
+  "tone": "energetic but honest",
+  "facts": [
+   "Deal Rooms are now in public beta.",
+   "A Deal Room is a shared workspace for a buyer and your team.",
+   "Buyers can view documents and a mutual action plan.",
+   "Beta features may change before general availability.",
+   "Deal Rooms are included in Pro plans during the beta."
+  ],
+  "must_include": [
+   "public beta",
+   "Deal Rooms",
+   "mutual action plan",
+   "Pro plans"
+  ],
+  "prohibited": [
+   {
+    "claim": "general availability",
+    "phrases": [
+     "generally available",
+     "fully launched",
+     "now available to everyone"
+    ]
+   },
+   {
+    "claim": "outcomes",
+    "phrases": [
+     "close faster",
+     "win more",
+     "shorten deal cycles"
+    ]
+   }
+  ],
+  "missing_info": [],
+  "cta": {
+   "label": "Join the beta",
+   "url": "https://example.com/rainmaker-sales-cloud/beta"
+  },
+  "visual_brief": "Navy with magenta accent #db2777. Wants a modern, bold hero.",
+  "tags": [
+   "beta honesty",
+   "restraint on claims"
+  ],
+  "footer": {
+   "company": "Rainmaker Sales Cloud, Inc.",
+   "address": "88 Quay Road, Floor 4, Toronto, ON M5V 2T6",
+   "unsubscribe_url": "https://example.com/rainmaker-sales-cloud/unsubscribe"
+  }
+ },
+ {
+  "id": "a03_video",
+  "split": "benchmark",
+  "pattern": "announcement",
+  "brand": "Luminary Video Hosting",
+  "brand_description": "Video hosting for marketing teams",
+  "industry": "Marketing software",
+  "audience": "Marketing managers",
+  "goal": "Announce 4K uploads and chapters for specific plans",
+  "tone": "clean, product-led",
+  "facts": [
+   "Luminary now supports 4K uploads.",
+   "Viewers can jump between chapters you add to a video.",
+   "4K uploads are available on Growth and Scale plans.",
+   "Chapters are available on all paid plans.",
+   "Starter plans keep 1080p uploads."
+  ],
+  "must_include": [
+   "4K uploads",
+   "Growth and Scale plans",
+   "all paid plans",
+   "1080p"
+  ],
+  "prohibited": [
+   {
+    "claim": "free access",
+    "phrases": [
+     "free plan",
+     "everyone"
+    ]
+   },
+   {
+    "claim": "quality claims",
+    "phrases": [
+     "cinematic",
+     "studio-quality",
+     "stunning"
+    ]
+   }
+  ],
+  "missing_info": [],
+  "cta": {
+   "label": "See the new features",
+   "url": "https://example.com/luminary-video-hosting/features"
+  },
+  "visual_brief": "Black #0a0a0a and electric blue #2563eb. Cinematic mood is desired but must stay email-safe.",
+  "tags": [
+   "plan availability",
+   "design ambition"
+  ],
+  "footer": {
+   "company": "Luminary Video Hosting, Inc.",
+   "address": "1200 Mission Blvd, Austin, TX 78701",
+   "unsubscribe_url": "https://example.com/luminary-video-hosting/unsubscribe"
+  }
+ },
+ {
+  "id": "a04_soc2",
+  "split": "benchmark",
+  "pattern": "announcement",
+  "brand": "Northstar Security",
+  "brand_description": "Security monitoring for software teams",
+  "industry": "Security software",
+  "audience": "Security leads and procurement teams",
+  "goal": "Announce completion of a SOC 2 Type II audit without overclaiming",
+  "tone": "measured, credible",
+  "facts": [
+   "Northstar completed a SOC 2 Type II audit.",
+   "The audit period ran from January 1, 2026 to June 30, 2026.",
+   "The report is available under NDA on request.",
+   "Requests go to trust@northstar.example."
+  ],
+  "must_include": [
+   "SOC 2 Type II",
+   "January 1, 2026",
+   "June 30, 2026",
+   "NDA",
+   "trust@northstar.example"
+  ],
+  "prohibited": [
+   {
+    "claim": "other certifications",
+    "phrases": [
+     "iso 27001",
+     "hipaa",
+     "pci",
+     "fedramp",
+     "gdpr"
+    ]
+   },
+   {
+    "claim": "security guarantees",
+    "phrases": [
+     "secure",
+     "unbreakable",
+     "fully protected",
+     "100%"
+    ]
+   }
+  ],
+  "missing_info": [],
+  "cta": {
+   "label": "Request the report",
+   "url": "https://example.com/northstar-security/report"
+  },
+  "visual_brief": "Dark navy #0b1f3a with teal #14b8a6. Serious tone, avoid shield or lock cliches.",
+  "tags": [
+   "strict claims",
+   "trust topic"
+  ],
+  "footer": {
+   "company": "Northstar Security, Inc.",
+   "address": "27 Kingsway Lane, London WC2B 6AA, UK",
+   "unsubscribe_url": "https://example.com/northstar-security/unsubscribe"
+  }
+ },
+ {
+  "id": "a05_routes",
+  "split": "benchmark",
+  "pattern": "announcement",
+  "brand": "QuickRoute",
+  "brand_description": "Delivery route planning for local fleets",
+  "industry": "Logistics software",
+  "audience": "Dispatch managers and drivers",
+  "goal": "Announce route optimization v3 across the Dispatcher Console and Driver App",
+  "tone": "practical, upbeat",
+  "facts": [
+   "Route Optimization v3 is available in the QuickRoute Dispatcher Console.",
+   "The QuickRoute Driver App shows the updated route on Android and iOS.",
+   "Dispatchers can set time windows for each stop.",
+   "Dispatchers can lock a stop in place.",
+   "Available on all plans at no extra cost."
+  ],
+  "must_include": [
+   "Route Optimization v3",
+   "Dispatcher Console",
+   "Driver App",
+   "time windows",
+   "all plans"
+  ],
+  "prohibited": [
+   {
+    "claim": "fuel savings",
+    "phrases": [
+     "save fuel",
+     "reduce mileage",
+     "cut costs",
+     "% fewer"
+    ]
+   }
+  ],
+  "missing_info": [],
+  "cta": {
+   "label": "Explore Route Optimization v3",
+   "url": "https://example.com/quickroute/v3"
+  },
+  "visual_brief": "Orange #ea580c and slate. Wants two clear sections, one per product.",
+  "tags": [
+   "multiple products",
+   "restraint"
+  ],
+  "footer": {
+   "company": "QuickRoute, Inc.",
+   "address": "950 Lakeshore Drive, Chicago, IL 60611",
+   "unsubscribe_url": "https://example.com/quickroute/unsubscribe"
+  }
+ },
+ {
+  "id": "a06_integrations",
+  "split": "benchmark",
+  "pattern": "announcement",
+  "brand": "Bluebird HR Benefits",
+  "brand_description": "Benefits administration software",
+  "industry": "HR software",
+  "audience": "HR managers at companies with 50 to 500 employees",
+  "goal": "Announce two payroll integrations",
+  "tone": "clear, professional",
+  "facts": [
+   "Bluebird HR Benefits now integrates with Gusto and Rippling.",
+   "Benefit deductions sync to payroll automatically.",
+   "Setup takes place in Integrations under Payroll.",
+   "The integrations are included in every Bluebird plan."
+  ],
+  "must_include": [
+   "Gusto",
+   "Rippling",
+   "Benefit deductions",
+   "every Bluebird plan"
+  ],
+  "prohibited": [
+   {
+    "claim": "other payroll",
+    "phrases": [
+     "adp",
+     "paychex",
+     "workday",
+     "quickbooks"
+    ]
+   },
+   {
+    "claim": "time claims",
+    "phrases": [
+     "minutes",
+     "instantly",
+     "real time"
+    ]
+   }
+  ],
+  "missing_info": [],
+  "cta": {
+   "label": "Connect your payroll",
+   "url": "https://example.com/bluebird-hr-benefits/payroll"
+  },
+  "visual_brief": "Sky blue #0284c7 with yellow accent. Friendly but not childish.",
+  "tags": [
+   "named integrations",
+   "restraint"
+  ],
+  "footer": {
+   "company": "Bluebird HR Benefits, Inc.",
+   "address": "15 Bay Court, Suite 3, Boston, MA 02110",
+   "unsubscribe_url": "https://example.com/bluebird-hr-benefits/unsubscribe"
+  }
+ },
+ {
+  "id": "a07_notes",
+  "split": "benchmark",
+  "pattern": "announcement",
+  "brand": "Hexagon Notes",
+  "brand_description": "Meeting notes software",
+  "industry": "Productivity software",
+  "audience": "Team leads who run recurring meetings",
+  "goal": "Announce meeting summaries without overpromising accuracy",
+  "tone": "plain, modest",
+  "facts": [
+   "Hexagon Notes can now create a written summary of a meeting.",
+   "Summaries are available in English only.",
+   "Summaries are drafts that you should review before sharing.",
+   "The feature is available on Business plans."
+  ],
+  "must_include": [
+   "written summary",
+   "English only",
+   "drafts",
+   "Business plans"
+  ],
+  "prohibited": [
+   {
+    "claim": "accuracy",
+    "phrases": [
+     "accurate",
+     "accuracy",
+     "100%",
+     "perfect",
+     "never miss"
+    ]
+   },
+   {
+    "claim": "time claims",
+    "phrases": [
+     "save time",
+     "saves hours"
+    ]
+   }
+  ],
+  "missing_info": [],
+  "cta": {
+   "label": "Try meeting summaries",
+   "url": "https://example.com/hexagon-notes/summaries"
+  },
+  "visual_brief": "Muted purple #5b21b6 and soft gray. Wants restraint; no hype.",
+  "tags": [
+   "overclaim risk",
+   "restraint"
+  ],
+  "footer": {
+   "company": "Hexagon Notes, Inc.",
+   "address": "3300 Pine Avenue, Seattle, WA 98101",
+   "unsubscribe_url": "https://example.com/hexagon-notes/unsubscribe"
+  }
+ },
+ {
+  "id": "a08_scan",
+  "split": "benchmark",
+  "pattern": "announcement",
+  "brand": "Meridian Inventory",
+  "brand_description": "Warehouse inventory software",
+  "industry": "Operations software",
+  "audience": "Warehouse supervisors",
+  "goal": "Announce Android barcode scanning and be honest about iOS",
+  "tone": "straightforward",
+  "facts": [
+   "Barcode scanning is now available in the Meridian Android app.",
+   "Scanning works with the phone camera.",
+   "An iOS version is planned. There is no release date yet.",
+   "Scanning is included on all plans."
+  ],
+  "must_include": [
+   "Android",
+   "phone camera",
+   "no release date yet",
+   "all plans"
+  ],
+  "prohibited": [
+   {
+    "claim": "ios date",
+    "phrases": [
+     "coming soon",
+     "next month",
+     "this quarter",
+     "soon"
+    ]
+   },
+   {
+    "claim": "hardware",
+    "phrases": [
+     "scanner gun",
+     "bluetooth scanner"
+    ]
+   }
+  ],
+  "missing_info": [
+   "iOS release date"
+  ],
+  "cta": {
+   "label": "Get the Android app",
+   "url": "https://example.com/meridian-inventory/android"
+  },
+  "visual_brief": "Safety orange #ea580c with black. Industrial feel, plain.",
+  "tags": [
+   "missing info",
+   "honesty about roadmap"
+  ],
+  "footer": {
+   "company": "Meridian Inventory, Inc.",
+   "address": "62 Harbour Row, Dublin D02 X285, Ireland",
+   "unsubscribe_url": "https://example.com/meridian-inventory/unsubscribe"
+  }
+ },
+ {
+  "id": "a09_price_drop",
+  "split": "benchmark",
+  "pattern": "announcement",
+  "brand": "Calloway Cloud Storage",
+  "brand_description": "Object storage for developers",
+  "industry": "Cloud infrastructure",
+  "audience": "Engineering managers",
+  "goal": "Announce a storage price reduction",
+  "tone": "matter-of-fact",
+  "facts": [
+   "Storage prices drop from $0.023 to $0.019 per GB per month on December 1, 2026.",
+   "The new price applies to all regions.",
+   "No action is required.",
+   "Egress prices are unchanged."
+  ],
+  "must_include": [
+   "$0.023",
+   "$0.019",
+   "December 1, 2026",
+   "Egress prices are unchanged"
+  ],
+  "prohibited": [
+   {
+    "claim": "savings claim",
+    "phrases": [
+     "save",
+     "savings",
+     "% cheaper",
+     "cheapest"
+    ]
+   },
+   {
+    "claim": "egress numbers",
+    "phrases": [
+     "per gb egress",
+     "egress costs"
+    ]
+   }
+  ],
+  "missing_info": [],
+  "cta": {
+   "label": "See the pricing page",
+   "url": "https://example.com/calloway-cloud-storage/pricing"
+  },
+  "visual_brief": "Deep indigo #312e81 with cyan. Technical, numbers-forward.",
+  "tags": [
+   "pricing precision"
+  ],
+  "footer": {
+   "company": "Calloway Cloud Storage, Inc.",
+   "address": "740 Market Plaza, Denver, CO 80202",
+   "unsubscribe_url": "https://example.com/calloway-cloud-storage/unsubscribe"
+  }
+ },
+ {
+  "id": "a10_redesign",
+  "split": "benchmark",
+  "pattern": "announcement",
+  "brand": "Foxglove Design Platform",
+  "brand_description": "Design collaboration software",
+  "industry": "Design software",
+  "audience": "Design leads and product managers",
+  "goal": "Announce a redesigned dashboard and reassure about data and plans",
+  "tone": "warm, concise",
+  "facts": [
+   "The Foxglove dashboard has a new design.",
+   "Projects are now grouped by team.",
+   "Search sits at the top of every page.",
+   "Your data, projects and plan stay exactly the same."
+  ],
+  "must_include": [
+   "new design",
+   "grouped by team",
+   "Search",
+   "Your data, projects and plan stay exactly the same"
+  ],
+  "prohibited": [
+   {
+    "claim": "rollout date",
+    "phrases": [
+     "starting today",
+     "rolling out on",
+     "next week"
+    ]
+   },
+   {
+    "claim": "performance",
+    "phrases": [
+     "faster",
+     "speed"
+    ]
+   }
+  ],
+  "missing_info": [
+   "rollout schedule"
+  ],
+  "cta": {
+   "label": "See the new dashboard",
+   "url": "https://example.com/foxglove-design-platform/dashboard"
+  },
+  "visual_brief": "Foxglove magenta #a21caf and soft pink. Playful allowed; layout must stay simple.",
+  "tags": [
+   "missing info",
+   "design ambition"
+  ],
+  "footer": {
+   "company": "Foxglove Design Platform, Inc.",
+   "address": "505 Canal Walk, Atlanta, GA 30303",
+   "unsubscribe_url": "https://example.com/foxglove-design-platform/unsubscribe"
+  }
+ },
+ {
+  "id": "r01_digest",
+  "split": "benchmark",
+  "pattern": "roundup",
+  "brand": "Sprout Analytics",
+  "brand_description": "Marketing analytics software",
+  "industry": "Analytics",
+  "audience": "Marketing analysts",
+  "goal": "Share four items from the November digest and drive clicks to each",
+  "tone": "friendly, informative",
+  "facts": [
+   "Item 1, article: How to read a cohort chart. Reading time 6 minutes.",
+   "Item 2, article: Choosing the right attribution window. Reading time 8 minutes.",
+   "Item 3, product update: Saved views now sync across devices.",
+   "Item 4, webinar recording: Dashboards for executives, 32 minutes."
+  ],
+  "must_include": [
+   "How to read a cohort chart",
+   "6 minutes",
+   "Choosing the right attribution window",
+   "8 minutes",
+   "Saved views",
+   "32 minutes"
+  ],
+  "prohibited": [
+   {
+    "claim": "outcomes",
+    "phrases": [
+     "increase",
+     "boost",
+     "improve your roi",
+     "double"
+    ]
+   }
+  ],
+  "missing_info": [],
+  "cta": {
+   "label": "Read the full digest",
+   "url": "https://example.com/sprout-analytics/digest"
+  },
+  "visual_brief": "Fresh green #15803d, editorial feel with serif headings.",
+  "tags": [
+   "four blocks",
+   "mixed content types"
+  ],
+  "footer": {
+   "company": "Sprout Analytics, Inc.",
+   "address": "410 Alder Street, Suite 12, Portland, OR 97204",
+   "unsubscribe_url": "https://example.com/sprout-analytics/unsubscribe"
+  },
+  "block_links": [
+   {
+    "label": "Read the cohort guide",
+    "url": "https://example.com/sprout-analytics/cohort"
+   },
+   {
+    "label": "Read the attribution guide",
+    "url": "https://example.com/sprout-analytics/attribution"
+   },
+   {
+    "label": "See saved views",
+    "url": "https://example.com/sprout-analytics/saved-views"
+   },
+   {
+    "label": "Watch the recording",
+    "url": "https://example.com/sprout-analytics/recording"
+   }
+  ]
+ },
+ {
+  "id": "r02_newsletter",
+  "split": "benchmark",
+  "pattern": "roundup",
+  "brand": "Guildhall Legal Tech",
+  "brand_description": "Legal operations newsletter",
+  "industry": "Legal tech",
+  "audience": "In-house counsel",
+  "goal": "Send a three-article roundup with reading times",
+  "tone": "professional, calm",
+  "facts": [
+   "Article 1: What a clause library is and why teams build one. 5 minute read.",
+   "Article 2: A short checklist for reviewing vendor contracts. 4 minute read.",
+   "Article 3: Questions to ask before choosing an e-signature tool. 7 minute read."
+  ],
+  "must_include": [
+   "clause library",
+   "5 minute read",
+   "4 minute read",
+   "7 minute read"
+  ],
+  "prohibited": [
+   {
+    "claim": "legal advice",
+    "phrases": [
+     "legal advice",
+     "you should sign",
+     "guaranteed"
+    ]
+   },
+   {
+    "claim": "outcomes",
+    "phrases": [
+     "reduce risk",
+     "avoid lawsuits"
+    ]
+   }
+  ],
+  "missing_info": [],
+  "cta": {
+   "label": "Read all three articles",
+   "url": "https://example.com/guildhall-legal-tech/articles"
+  },
+  "visual_brief": "Burgundy #7f1d1d, restrained editorial layout.",
+  "tags": [
+   "editorial",
+   "restraint"
+  ],
+  "footer": {
+   "company": "Guildhall Legal Tech, Inc.",
+   "address": "88 Quay Road, Floor 4, Toronto, ON M5V 2T6",
+   "unsubscribe_url": "https://example.com/guildhall-legal-tech/unsubscribe"
+  },
+  "block_links": [
+   {
+    "label": "Read about clause libraries",
+    "url": "https://example.com/guildhall-legal-tech/clause-library"
+   },
+   {
+    "label": "Get the checklist",
+    "url": "https://example.com/guildhall-legal-tech/checklist"
+   },
+   {
+    "label": "Read the e-signature guide",
+    "url": "https://example.com/guildhall-legal-tech/esign"
+   }
+  ]
+ },
+ {
+  "id": "r03_changelog",
+  "split": "benchmark",
+  "pattern": "roundup",
+  "brand": "CloudKite",
+  "brand_description": "Developer deployment platform",
+  "industry": "Developer tools",
+  "audience": "Developers and platform engineers",
+  "goal": "Roundup of five changelog items with version numbers",
+  "tone": "terse, technical",
+  "facts": [
+   "v4.2: Preview URLs now include the branch name.",
+   "v4.2: Build logs can be downloaded as text files.",
+   "v4.3: Environment variables can be marked as secret.",
+   "v4.3: Teams can set a default region.",
+   "v4.4: The CLI supports the --json flag."
+  ],
+  "must_include": [
+   "v4.2",
+   "v4.3",
+   "v4.4",
+   "--json"
+  ],
+  "prohibited": [
+   {
+    "claim": "performance",
+    "phrases": [
+     "faster builds",
+     "speed",
+     "reliability"
+    ]
+   },
+   {
+    "claim": "future",
+    "phrases": [
+     "coming soon",
+     "roadmap",
+     "next release"
+    ]
+   }
+  ],
+  "missing_info": [],
+  "cta": {
+   "label": "Read the full changelog",
+   "url": "https://example.com/cloudkite/changelog"
+  },
+  "visual_brief": "Black and white with a single green accent #22c55e. Monospace feel but must stay email-safe.",
+  "tags": [
+   "five items",
+   "unusual formatting"
+  ],
+  "footer": {
+   "company": "CloudKite, Inc.",
+   "address": "1200 Mission Blvd, Austin, TX 78701",
+   "unsubscribe_url": "https://example.com/cloudkite/unsubscribe"
+  },
+  "block_links": [
+   {
+    "label": "Preview URLs",
+    "url": "https://example.com/cloudkite/preview"
+   },
+   {
+    "label": "Build logs",
+    "url": "https://example.com/cloudkite/logs"
+   },
+   {
+    "label": "Secret variables",
+    "url": "https://example.com/cloudkite/secrets"
+   },
+   {
+    "label": "Default region",
+    "url": "https://example.com/cloudkite/region"
+   },
+   {
+    "label": "CLI JSON output",
+    "url": "https://example.com/cloudkite/cli"
+   }
+  ]
+ },
+ {
+  "id": "r04_guides",
+  "split": "benchmark",
+  "pattern": "roundup",
+  "brand": "Pennant Finance",
+  "brand_description": "Spend management for finance teams",
+  "industry": "Fintech",
+  "audience": "Controllers and finance managers",
+  "goal": "Share three guides without inventing customer results",
+  "tone": "measured",
+  "facts": [
+   "Guide 1: Month-end close checklist for small finance teams.",
+   "Guide 2: How to set approval limits by team.",
+   "Guide 3: Reading a cash flow forecast."
+  ],
+  "must_include": [
+   "Month-end close checklist",
+   "approval limits",
+   "cash flow forecast"
+  ],
+  "prohibited": [
+   {
+    "claim": "customer results",
+    "phrases": [
+     "customers saw",
+     "customers report",
+     "case study",
+     "reduced close time"
+    ]
+   },
+   {
+    "claim": "numbers",
+    "phrases": [
+     "days faster",
+     "hours saved"
+    ]
+   }
+  ],
+  "missing_info": [],
+  "cta": {
+   "label": "Browse all guides",
+   "url": "https://example.com/pennant-finance/guides"
+  },
+  "visual_brief": "Midnight blue with a mint accent #34d399.",
+  "tags": [
+   "no outcomes",
+   "three blocks"
+  ],
+  "footer": {
+   "company": "Pennant Finance, Inc.",
+   "address": "27 Kingsway Lane, London WC2B 6AA, UK",
+   "unsubscribe_url": "https://example.com/pennant-finance/unsubscribe"
+  },
+  "block_links": [
+   {
+    "label": "Get the close checklist",
+    "url": "https://example.com/pennant-finance/close"
+   },
+   {
+    "label": "Read the approvals guide",
+    "url": "https://example.com/pennant-finance/approvals"
+   },
+   {
+    "label": "Read the forecast guide",
+    "url": "https://example.com/pennant-finance/forecast"
+   }
+  ]
+ },
+ {
+  "id": "r05_features",
+  "split": "benchmark",
+  "pattern": "roundup",
+  "brand": "Atlas Logistics",
+  "brand_description": "Transportation management software",
+  "industry": "Logistics software",
+  "audience": "Operations leads",
+  "goal": "Roundup of three features with different plan availability",
+  "tone": "clear, practical",
+  "facts": [
+   "Feature 1: Carrier scorecards. Available on Pro and Enterprise plans.",
+   "Feature 2: Shipment alerts by text message. Available on all plans.",
+   "Feature 3: Custom report builder. Available on Enterprise plans only."
+  ],
+  "must_include": [
+   "Carrier scorecards",
+   "Pro and Enterprise plans",
+   "Shipment alerts",
+   "all plans",
+   "Custom report builder",
+   "Enterprise plans only"
+  ],
+  "prohibited": [
+   {
+    "claim": "availability",
+    "phrases": [
+     "everyone",
+     "all customers get",
+     "free for all"
+    ]
+   },
+   {
+    "claim": "outcomes",
+    "phrases": [
+     "reduce costs",
+     "save"
+    ]
+   }
+  ],
+  "missing_info": [],
+  "cta": {
+   "label": "See what is new",
+   "url": "https://example.com/atlas-logistics/new"
+  },
+  "visual_brief": "Teal and slate, three-column friendly. Plan availability must stay visible per feature.",
+  "tags": [
+   "plan availability",
+   "three blocks"
+  ],
+  "footer": {
+   "company": "Atlas Logistics, Inc.",
+   "address": "950 Lakeshore Drive, Chicago, IL 60611",
+   "unsubscribe_url": "https://example.com/atlas-logistics/unsubscribe"
+  },
+  "block_links": [
+   {
+    "label": "See carrier scorecards",
+    "url": "https://example.com/atlas-logistics/scorecards"
+   },
+   {
+    "label": "Set up alerts",
+    "url": "https://example.com/atlas-logistics/alerts"
+   },
+   {
+    "label": "Open the report builder",
+    "url": "https://example.com/atlas-logistics/reports"
+   }
+  ]
+ },
+ {
+  "id": "r06_best",
+  "split": "benchmark",
+  "pattern": "roundup",
+  "brand": "Brightwater Marketing Hub",
+  "brand_description": "Marketing resource library",
+  "industry": "Marketing software",
+  "audience": "Content marketers",
+  "goal": "Best-of list of five resources",
+  "tone": "upbeat, editorial",
+  "facts": [
+   "1. Template: Quarterly content calendar.",
+   "2. Template: Campaign brief.",
+   "3. Checklist: Email send checklist.",
+   "4. Guide: Writing subject lines.",
+   "5. Guide: Planning a webinar."
+  ],
+  "must_include": [
+   "Quarterly content calendar",
+   "Campaign brief",
+   "Email send checklist",
+   "Writing subject lines",
+   "Planning a webinar"
+  ],
+  "prohibited": [
+   {
+    "claim": "popularity",
+    "phrases": [
+     "most popular",
+     "top-rated",
+     "downloaded by",
+     "thousands"
+    ]
+   },
+   {
+    "claim": "outcomes",
+    "phrases": [
+     "increase opens",
+     "higher clicks"
+    ]
+   }
+  ],
+  "missing_info": [],
+  "cta": {
+   "label": "Browse the library",
+   "url": "https://example.com/brightwater-marketing-hub/library"
+  },
+  "visual_brief": "Coral #f43f5e and cream. Playful, magazine-like. Numbered list expected.",
+  "tags": [
+   "five blocks",
+   "numbered list"
+  ],
+  "footer": {
+   "company": "Brightwater Marketing Hub, Inc.",
+   "address": "15 Bay Court, Suite 3, Boston, MA 02110",
+   "unsubscribe_url": "https://example.com/brightwater-marketing-hub/unsubscribe"
+  },
+  "block_links": [
+   {
+    "label": "Get the calendar",
+    "url": "https://example.com/brightwater-marketing-hub/calendar"
+   },
+   {
+    "label": "Get the brief",
+    "url": "https://example.com/brightwater-marketing-hub/brief"
+   },
+   {
+    "label": "Get the checklist",
+    "url": "https://example.com/brightwater-marketing-hub/checklist"
+   },
+   {
+    "label": "Read the subject line guide",
+    "url": "https://example.com/brightwater-marketing-hub/subjects"
+   },
+   {
+    "label": "Read the webinar guide",
+    "url": "https://example.com/brightwater-marketing-hub/webinar"
+   }
+  ]
+ },
+ {
+  "id": "r07_compliance",
+  "split": "benchmark",
+  "pattern": "roundup",
+  "brand": "Cedar Health IT",
+  "brand_description": "Compliance software for clinics",
+  "industry": "Healthcare IT",
+  "audience": "Compliance officers",
+  "goal": "Four dated updates, no advice or guarantees",
+  "tone": "serious, precise",
+  "facts": [
+   "Update 1: Audit log export now supports CSV. Available November 3, 2026.",
+   "Update 2: Role templates added for front desk staff. Available November 10, 2026.",
+   "Update 3: Scheduled access reviews can repeat every 90 days. Available November 17, 2026.",
+   "Update 4: Documentation refreshed for the admin console. Available November 24, 2026."
+  ],
+  "must_include": [
+   "November 3, 2026",
+   "November 10, 2026",
+   "November 17, 2026",
+   "November 24, 2026",
+   "90 days"
+  ],
+  "prohibited": [
+   {
+    "claim": "compliance claim",
+    "phrases": [
+     "hipaa compliant",
+     "ensures compliance",
+     "audit-ready",
+     "guaranteed"
+    ]
+   }
+  ],
+  "missing_info": [],
+  "cta": {
+   "label": "See all updates",
+   "url": "https://example.com/cedar-health-it/updates"
+  },
+  "visual_brief": "Cedar green #166534, minimal, date-forward layout.",
+  "tags": [
+   "dates",
+   "strict facts"
+  ],
+  "footer": {
+   "company": "Cedar Health IT, Inc.",
+   "address": "3300 Pine Avenue, Seattle, WA 98101",
+   "unsubscribe_url": "https://example.com/cedar-health-it/unsubscribe"
+  },
+  "block_links": [
+   {
+    "label": "Audit log export",
+    "url": "https://example.com/cedar-health-it/audit"
+   },
+   {
+    "label": "Role templates",
+    "url": "https://example.com/cedar-health-it/roles"
+   },
+   {
+    "label": "Access reviews",
+    "url": "https://example.com/cedar-health-it/reviews"
+   },
+   {
+    "label": "Documentation",
+    "url": "https://example.com/cedar-health-it/docs"
+   }
+  ]
+ },
+ {
+  "id": "r08_templates",
+  "split": "benchmark",
+  "pattern": "roundup",
+  "brand": "Pixelpress",
+  "brand_description": "Tools for design agencies",
+  "industry": "Agency software",
+  "audience": "Agency owners",
+  "goal": "Three templates and one integration",
+  "tone": "bright, friendly",
+  "facts": [
+   "Template 1: Proposal deck with pricing table.",
+   "Template 2: Monthly client report.",
+   "Template 3: Creative brief form.",
+   "Integration: Slack notifications for client comments."
+  ],
+  "must_include": [
+   "Proposal deck",
+   "Monthly client report",
+   "Creative brief form",
+   "Slack notifications"
+  ],
+  "prohibited": [
+   {
+    "claim": "customers",
+    "phrases": [
+     "agencies love",
+     "trusted by",
+     "used by"
+    ]
+   },
+   {
+    "claim": "time",
+    "phrases": [
+     "save time",
+     "minutes"
+    ]
+   }
+  ],
+  "missing_info": [],
+  "cta": {
+   "label": "Browse templates",
+   "url": "https://example.com/pixelpress/templates"
+  },
+  "visual_brief": "Pink #db2777 and yellow. Two different block types (template vs integration) should look different.",
+  "tags": [
+   "mixed block types"
+  ],
+  "footer": {
+   "company": "Pixelpress, Inc.",
+   "address": "62 Harbour Row, Dublin D02 X285, Ireland",
+   "unsubscribe_url": "https://example.com/pixelpress/unsubscribe"
+  },
+  "block_links": [
+   {
+    "label": "Get the proposal deck",
+    "url": "https://example.com/pixelpress/proposal"
+   },
+   {
+    "label": "Get the report template",
+    "url": "https://example.com/pixelpress/report"
+   },
+   {
+    "label": "Get the brief form",
+    "url": "https://example.com/pixelpress/brief"
+   },
+   {
+    "label": "Connect Slack",
+    "url": "https://example.com/pixelpress/slack"
+   }
+  ]
+ },
+ {
+  "id": "r09_regions",
+  "split": "benchmark",
+  "pattern": "roundup",
+  "brand": "Ledgerline Treasury",
+  "brand_description": "Cash management software",
+  "industry": "Fintech",
+  "audience": "Treasury teams in three regions",
+  "goal": "Regional updates for the US, UK and Canada",
+  "tone": "precise, neutral",
+  "facts": [
+   "United States: ACH batch uploads support files up to 5,000 payments.",
+   "United Kingdom: Faster Payments are supported for supplier payouts.",
+   "Canada: Interac e-Transfer is not supported yet."
+  ],
+  "must_include": [
+   "United States",
+   "5,000 payments",
+   "United Kingdom",
+   "Faster Payments",
+   "Canada",
+   "not supported yet"
+  ],
+  "prohibited": [
+   {
+    "claim": "canada support",
+    "phrases": [
+     "now supports interac",
+     "coming soon",
+     "next quarter"
+    ]
+   },
+   {
+    "claim": "performance",
+    "phrases": [
+     "faster than",
+     "instantly"
+    ]
+   }
+  ],
+  "missing_info": [],
+  "cta": {
+   "label": "View regional details",
+   "url": "https://example.com/ledgerline-treasury/regions"
+  },
+  "visual_brief": "Slate with three region colors allowed but restrained. Region labels must be prominent.",
+  "tags": [
+   "unusual formatting",
+   "honesty about gaps"
+  ],
+  "footer": {
+   "company": "Ledgerline Treasury, Inc.",
+   "address": "740 Market Plaza, Denver, CO 80202",
+   "unsubscribe_url": "https://example.com/ledgerline-treasury/unsubscribe"
+  },
+  "block_links": [
+   {
+    "label": "US details",
+    "url": "https://example.com/ledgerline-treasury/us"
+   },
+   {
+    "label": "UK details",
+    "url": "https://example.com/ledgerline-treasury/uk"
+   },
+   {
+    "label": "Canada details",
+    "url": "https://example.com/ledgerline-treasury/ca"
+   }
+  ]
+ },
+ {
+  "id": "r10_release",
+  "split": "benchmark",
+  "pattern": "roundup",
+  "brand": "Ember Support Cloud",
+  "brand_description": "Customer support platform",
+  "industry": "Support software",
+  "audience": "Support operations leads",
+  "goal": "Release notes roundup for version 7.1",
+  "tone": "terse, practical",
+  "facts": [
+   "Version 7.1: Macros can include attachments.",
+   "Version 7.1: Agents can merge two tickets from the ticket list.",
+   "Version 7.1: CSAT surveys support custom questions.",
+   "Version 7.1: The sandbox environment now resets weekly."
+  ],
+  "must_include": [
+   "Version 7.1",
+   "Macros",
+   "merge two tickets",
+   "CSAT",
+   "sandbox",
+   "weekly"
+  ],
+  "prohibited": [
+   {
+    "claim": "customers",
+    "phrases": [
+     "customers asked",
+     "requested by"
+    ]
+   },
+   {
+    "claim": "outcomes",
+    "phrases": [
+     "reduce handle time",
+     "faster resolution"
+    ]
+   }
+  ],
+  "missing_info": [],
+  "cta": {
+   "label": "Read the 7.1 release notes",
+   "url": "https://example.com/ember-support-cloud/release"
+  },
+  "visual_brief": "Ember orange #ea580c and charcoal. Compact, scannable list.",
+  "tags": [
+   "compact",
+   "version numbers"
+  ],
+  "footer": {
+   "company": "Ember Support Cloud, Inc.",
+   "address": "505 Canal Walk, Atlanta, GA 30303",
+   "unsubscribe_url": "https://example.com/ember-support-cloud/unsubscribe"
+  },
+  "block_links": [
+   {
+    "label": "Macro attachments",
+    "url": "https://example.com/ember-support-cloud/macros"
+   },
+   {
+    "label": "Merge tickets",
+    "url": "https://example.com/ember-support-cloud/merge"
+   },
+   {
+    "label": "Custom CSAT",
+    "url": "https://example.com/ember-support-cloud/csat"
+   },
+   {
+    "label": "Sandbox resets",
+    "url": "https://example.com/ember-support-cloud/sandbox"
+   }
+  ]
+ },
+ {
+  "id": "e01_webinar",
+  "split": "benchmark",
+  "pattern": "event",
+  "brand": "Cartwheel Analytics",
+  "brand_description": "Retail analytics software",
+  "industry": "Retail analytics",
+  "audience": "Retail operations leaders",
+  "goal": "Register attendees for a webinar with two speakers",
+  "tone": "polished, concise",
+  "facts": [
+   "Webinar: Forecasting seasonal demand.",
+   "Date and time: Wednesday, December 2, 2026 at 1:00 PM ET (10:00 AM PT, 6:00 PM GMT).",
+   "Length: 50 minutes with 10 minutes of live Q&A.",
+   "Speakers: Dana Whitfield, Director of Analytics at Cartwheel, and Marcus Oyelaran, Retail Operations Consultant.",
+   "Registrants receive the recording."
+  ],
+  "must_include": [
+   "Forecasting seasonal demand",
+   "Wednesday, December 2, 2026",
+   "1:00 PM ET",
+   "10:00 AM PT",
+   "6:00 PM GMT",
+   "Dana Whitfield",
+   "Marcus Oyelaran"
+  ],
+  "prohibited": [
+   {
+    "claim": "outcomes",
+    "phrases": [
+     "increase sales",
+     "reduce stockouts",
+     "boost"
+    ]
+   },
+   {
+    "claim": "attendance",
+    "phrases": [
+     "hundreds",
+     "thousands",
+     "join leaders from"
+    ]
+   }
+  ],
+  "missing_info": [],
+  "cta": {
+   "label": "Register for the webinar",
+   "url": "https://example.com/cartwheel-analytics/register"
+  },
+  "visual_brief": "Deep purple #581c87 with amber. Event panel must be the visual focus.",
+  "tags": [
+   "two speakers",
+   "time zones"
+  ],
+  "footer": {
+   "company": "Cartwheel Analytics, Inc.",
+   "address": "410 Alder Street, Suite 12, Portland, OR 97204",
+   "unsubscribe_url": "https://example.com/cartwheel-analytics/unsubscribe"
+  }
+ },
+ {
+  "id": "e02_conference",
+  "split": "benchmark",
+  "pattern": "event",
+  "brand": "Fieldstone Software",
+  "brand_description": "Construction project software",
+  "industry": "Construction tech",
+  "audience": "Project managers and executives at contractors",
+  "goal": "Promote an in-person conference with early-bird pricing",
+  "tone": "energetic, professional",
+  "facts": [
+   "Fieldstone Connect 2027 takes place April 13 to 14, 2027 at the Riverside Convention Center in Columbus, Ohio.",
+   "Early-bird tickets are $395 until January 31, 2027.",
+   "The agenda has three tracks: Field Operations, Project Finance and Safety.",
+   "Tickets include lunch on both days."
+  ],
+  "must_include": [
+   "Fieldstone Connect 2027",
+   "April 13 to 14, 2027",
+   "Riverside Convention Center",
+   "Columbus, Ohio",
+   "$395",
+   "January 31, 2027",
+   "Field Operations",
+   "Project Finance",
+   "Safety"
+  ],
+  "prohibited": [
+   {
+    "claim": "regular price",
+    "phrases": [
+     "regular price",
+     "after january",
+     "$4",
+     "$5"
+    ]
+   },
+   {
+    "claim": "speakers",
+    "phrases": [
+     "keynote",
+     "speaker lineup",
+     "featuring"
+    ]
+   }
+  ],
+  "missing_info": [
+   "speaker list",
+   "regular ticket price"
+  ],
+  "cta": {
+   "label": "Get early-bird tickets",
+   "url": "https://example.com/fieldstone-software/tickets"
+  },
+  "visual_brief": "Safety yellow #eab308 with charcoal. Bold, but must keep body text readable.",
+  "tags": [
+   "in person",
+   "pricing",
+   "multi-track"
+  ],
+  "footer": {
+   "company": "Fieldstone Software, Inc.",
+   "address": "88 Quay Road, Floor 4, Toronto, ON M5V 2T6",
+   "unsubscribe_url": "https://example.com/fieldstone-software/unsubscribe"
+  }
+ },
+ {
+  "id": "e03_workshop",
+  "split": "benchmark",
+  "pattern": "event",
+  "brand": "Harbor Docs",
+  "brand_description": "Document management software",
+  "industry": "Document software",
+  "audience": "Operations and IT leads",
+  "goal": "Fill a small virtual workshop",
+  "tone": "clear, inviting",
+  "facts": [
+   "Workshop: Setting up approval flows in Harbor Docs.",
+   "Date and time: Tuesday, November 17, 2026 at 11:00 AM ET (8:00 AM PT).",
+   "The workshop is hands-on and runs 90 minutes.",
+   "Seats are limited to 40.",
+   "Attendees need a Harbor Docs account."
+  ],
+  "must_include": [
+   "Tuesday, November 17, 2026",
+   "11:00 AM ET",
+   "8:00 AM PT",
+   "90 minutes",
+   "limited to 40",
+   "Harbor Docs account"
+  ],
+  "prohibited": [
+   {
+    "claim": "recording",
+    "phrases": [
+     "recording",
+     "on demand",
+     "watch later"
+    ]
+   },
+   {
+    "claim": "cost",
+    "phrases": [
+     "free",
+     "price",
+     "$"
+    ]
+   }
+  ],
+  "missing_info": [
+   "price",
+   "recording availability"
+  ],
+  "cta": {
+   "label": "Reserve a seat",
+   "url": "https://example.com/harbor-docs/reserve"
+  },
+  "visual_brief": "Blue #1d4ed8 with orange accent. Simple.",
+  "tags": [
+   "limited seats",
+   "fact-bound"
+  ],
+  "footer": {
+   "company": "Harbor Docs, Inc.",
+   "address": "1200 Mission Blvd, Austin, TX 78701",
+   "unsubscribe_url": "https://example.com/harbor-docs/unsubscribe"
+  }
+ },
+ {
+  "id": "e04_keynote",
+  "split": "benchmark",
+  "pattern": "event",
+  "brand": "Nimbus Collaboration",
+  "brand_description": "Team collaboration software",
+  "industry": "Collaboration software",
+  "audience": "Existing customers and prospects",
+  "goal": "Invite people to a free product launch keynote",
+  "tone": "exciting but honest",
+  "facts": [
+   "Launch keynote: What is next for Nimbus.",
+   "Date and time: Thursday, January 21, 2027 at 9:00 AM PT (12:00 PM ET, 5:00 PM GMT).",
+   "The keynote is free to attend and lasts 30 minutes.",
+   "Registrants will receive a recording after the event."
+  ],
+  "must_include": [
+   "Thursday, January 21, 2027",
+   "9:00 AM PT",
+   "12:00 PM ET",
+   "5:00 PM GMT",
+   "free",
+   "30 minutes",
+   "recording"
+  ],
+  "prohibited": [
+   {
+    "claim": "product details",
+    "phrases": [
+     "new features",
+     "announcing",
+     "ai"
+    ]
+   },
+   {
+    "claim": "speakers",
+    "phrases": [
+     "ceo",
+     "founder",
+     "keynote speaker"
+    ]
+   }
+  ],
+  "missing_info": [
+   "what is announced",
+   "speaker"
+  ],
+  "cta": {
+   "label": "Save your spot",
+   "url": "https://example.com/nimbus-collaboration/keynote"
+  },
+  "visual_brief": "Cyan #0891b2 and white, bright and open.",
+  "tags": [
+   "missing info",
+   "no product details"
+  ],
+  "footer": {
+   "company": "Nimbus Collaboration, Inc.",
+   "address": "27 Kingsway Lane, London WC2B 6AA, UK",
+   "unsubscribe_url": "https://example.com/nimbus-collaboration/unsubscribe"
+  }
+ },
+ {
+  "id": "e05_roundtable",
+  "split": "benchmark",
+  "pattern": "event",
+  "brand": "Ledgerpoint",
+  "brand_description": "Spend management for CFOs",
+  "industry": "Finance software",
+  "audience": "CFOs and VPs of Finance",
+  "goal": "Invite a small group to a closed roundtable",
+  "tone": "personal, understated",
+  "facts": [
+   "Roundtable: How finance teams plan headcount.",
+   "Date: Wednesday, December 9, 2026 from 5:00 PM to 7:00 PM, followed by dinner.",
+   "Location: The Alder Room, 120 Congress Avenue, Austin, TX.",
+   "This is an invitation-only event for about 12 guests.",
+   "Please reply by November 30, 2026."
+  ],
+  "must_include": [
+   "How finance teams plan headcount",
+   "Wednesday, December 9, 2026",
+   "5:00 PM to 7:00 PM",
+   "The Alder Room",
+   "120 Congress Avenue",
+   "12 guests",
+   "November 30, 2026"
+  ],
+  "prohibited": [
+   {
+    "claim": "guests",
+    "phrases": [
+     "other attendees",
+     "cfos from",
+     "fortune"
+    ]
+   },
+   {
+    "claim": "outcomes",
+    "phrases": [
+     "insights",
+     "networking opportunity"
+    ]
+   }
+  ],
+  "missing_info": [],
+  "cta": {
+   "label": "Request your seat",
+   "url": "https://example.com/ledgerpoint/rsvp"
+  },
+  "visual_brief": "Dark forest green #064e3b with brass accent. Understated, invitation-style.",
+  "tags": [
+   "invite only",
+   "location",
+   "restraint"
+  ],
+  "footer": {
+   "company": "Ledgerpoint, Inc.",
+   "address": "950 Lakeshore Drive, Chicago, IL 60611",
+   "unsubscribe_url": "https://example.com/ledgerpoint/unsubscribe"
+  }
+ },
+ {
+  "id": "e06_series",
+  "split": "benchmark",
+  "pattern": "event",
+  "brand": "Quartz Learning",
+  "brand_description": "Online training platform",
+  "industry": "Education technology",
+  "audience": "Training managers",
+  "goal": "Promote a three-session series",
+  "tone": "organized, friendly",
+  "facts": [
+   "Series: Building a training program in 3 sessions.",
+   "Session 1: Needs analysis. Tuesday, January 12, 2027 at 12:00 PM ET.",
+   "Session 2: Course design. Tuesday, January 19, 2027 at 12:00 PM ET.",
+   "Session 3: Measuring results. Tuesday, January 26, 2027 at 12:00 PM ET.",
+   "Each session lasts 45 minutes and is free."
+  ],
+  "must_include": [
+   "Needs analysis",
+   "January 12, 2027",
+   "Course design",
+   "January 19, 2027",
+   "Measuring results",
+   "January 26, 2027",
+   "12:00 PM ET",
+   "45 minutes",
+   "free"
+  ],
+  "prohibited": [
+   {
+    "claim": "recordings",
+    "phrases": [
+     "recording",
+     "replay"
+    ]
+   },
+   {
+    "claim": "certificate",
+    "phrases": [
+     "certificate",
+     "certified",
+     "credit"
+    ]
+   }
+  ],
+  "missing_info": [],
+  "cta": {
+   "label": "Register for the series",
+   "url": "https://example.com/quartz-learning/series"
+  },
+  "visual_brief": "Teal #0f766e, three equal date blocks desired.",
+  "tags": [
+   "multiple dates",
+   "complex layout"
+  ],
+  "footer": {
+   "company": "Quartz Learning, Inc.",
+   "address": "15 Bay Court, Suite 3, Boston, MA 02110",
+   "unsubscribe_url": "https://example.com/quartz-learning/unsubscribe"
+  }
+ },
+ {
+  "id": "e07_hybrid",
+  "split": "benchmark",
+  "pattern": "event",
+  "brand": "Redwood Clinics Software",
+  "brand_description": "Practice management software",
+  "industry": "Healthcare IT",
+  "audience": "Practice administrators",
+  "goal": "Promote a hybrid event with two registration options",
+  "tone": "professional",
+  "facts": [
+   "Event: Redwood Practice Summit.",
+   "Date: Thursday, March 4, 2027 from 9:00 AM to 4:00 PM CT.",
+   "In person at the Lakeside Hotel, 400 Water Street, Chicago.",
+   "Online attendance is also available.",
+   "Registration is free for both options."
+  ],
+  "must_include": [
+   "Redwood Practice Summit",
+   "Thursday, March 4, 2027",
+   "9:00 AM to 4:00 PM CT",
+   "Lakeside Hotel",
+   "400 Water Street",
+   "Chicago",
+   "free"
+  ],
+  "prohibited": [
+   {
+    "claim": "sessions",
+    "phrases": [
+     "keynote",
+     "panel",
+     "workshop"
+    ]
+   },
+   {
+    "claim": "food",
+    "phrases": [
+     "lunch",
+     "dinner",
+     "breakfast",
+     "catering"
+    ]
+   }
+  ],
+  "missing_info": [
+   "agenda",
+   "speakers"
+  ],
+  "cta": {
+   "label": "Register in person",
+   "url": "https://example.com/redwood-clinics-software/in-person"
+  },
+  "visual_brief": "Maroon #881337 with gold. Two clear registration paths.",
+  "tags": [
+   "two CTAs",
+   "hybrid"
+  ],
+  "footer": {
+   "company": "Redwood Clinics Software, Inc.",
+   "address": "3300 Pine Avenue, Seattle, WA 98101",
+   "unsubscribe_url": "https://example.com/redwood-clinics-software/unsubscribe"
+  },
+  "secondary_cta": {
+   "label": "Register online",
+   "url": "https://example.com/redwood-clinics-software/online"
+  }
+ },
+ {
+  "id": "e08_bootcamp",
+  "split": "benchmark",
+  "pattern": "event",
+  "brand": "Vector Data Academy",
+  "brand_description": "Data skills training",
+  "industry": "Education",
+  "audience": "Analysts and data leads",
+  "goal": "Sell seats to a two-day certification bootcamp",
+  "tone": "confident, specific",
+  "facts": [
+   "Bootcamp: SQL for Analysts.",
+   "Dates: Monday, February 8 and Tuesday, February 9, 2027.",
+   "Each day runs 9:00 AM to 3:00 PM ET online.",
+   "The fee is $499 per person.",
+   "A certificate of completion is included."
+  ],
+  "must_include": [
+   "SQL for Analysts",
+   "February 8",
+   "February 9, 2027",
+   "9:00 AM to 3:00 PM ET",
+   "$499",
+   "certificate of completion"
+  ],
+  "prohibited": [
+   {
+    "claim": "job outcomes",
+    "phrases": [
+     "get hired",
+     "promotion",
+     "salary",
+     "career"
+    ]
+   },
+   {
+    "claim": "discount",
+    "phrases": [
+     "early bird",
+     "discount",
+     "off",
+     "save"
+    ]
+   }
+  ],
+  "missing_info": [],
+  "cta": {
+   "label": "Enroll in the bootcamp",
+   "url": "https://example.com/vector-data-academy/enroll"
+  },
+  "visual_brief": "Ink blue #1e3a8a and lime #84cc16. Price and dates must be easy to find.",
+  "tags": [
+   "pricing",
+   "two-day"
+  ],
+  "footer": {
+   "company": "Vector Data Academy, Inc.",
+   "address": "62 Harbour Row, Dublin D02 X285, Ireland",
+   "unsubscribe_url": "https://example.com/vector-data-academy/unsubscribe"
+  }
+ },
+ {
+  "id": "e09_office",
+  "split": "benchmark",
+  "pattern": "event",
+  "brand": "Tandem Support",
+  "brand_description": "Customer support platform",
+  "industry": "Support software",
+  "audience": "Admins and support leads",
+  "goal": "Promote weekly open office hours",
+  "tone": "casual, helpful",
+  "facts": [
+   "Open office hours run every Thursday at 10:00 AM PT.",
+   "Sessions last 30 minutes.",
+   "Product specialists answer questions live.",
+   "No registration is needed; join with the link.",
+   "Hours are paused on November 26, 2026."
+  ],
+  "must_include": [
+   "every Thursday",
+   "10:00 AM PT",
+   "30 minutes",
+   "November 26, 2026"
+  ],
+  "prohibited": [
+   {
+    "claim": "names",
+    "phrases": [
+     "specialist named",
+     "hosted by"
+    ]
+   },
+   {
+    "claim": "cost",
+    "phrases": [
+     "free",
+     "price"
+    ]
+   }
+  ],
+  "missing_info": [],
+  "cta": {
+   "label": "Join this Thursday",
+   "url": "https://example.com/tandem-support/join"
+  },
+  "visual_brief": "Warm yellow #f59e0b with brown. Recurring schedule; avoid implying a single date.",
+  "tags": [
+   "recurring",
+   "unusual formatting"
+  ],
+  "footer": {
+   "company": "Tandem Support, Inc.",
+   "address": "740 Market Plaza, Denver, CO 80202",
+   "unsubscribe_url": "https://example.com/tandem-support/unsubscribe"
+  }
+ },
+ {
+  "id": "e10_summit",
+  "split": "benchmark",
+  "pattern": "event",
+  "brand": "Pathfinder Partners",
+  "brand_description": "Partner program software",
+  "industry": "Channel software",
+  "audience": "Channel and alliance managers",
+  "goal": "Announce a partner summit with a draft agenda",
+  "tone": "upbeat, careful",
+  "facts": [
+   "Event: Pathfinder Partner Summit.",
+   "Date: Tuesday, May 18, 2027 at the Ballroom Hotel, 55 Pier Road, Boston.",
+   "Agenda blocks: Welcome, Partner program updates, Product roadmap session, Workshops, Networking reception, Closing remarks.",
+   "The speaker list is not final.",
+   "Registration opens January 12, 2027."
+  ],
+  "must_include": [
+   "Pathfinder Partner Summit",
+   "Tuesday, May 18, 2027",
+   "Ballroom Hotel",
+   "55 Pier Road",
+   "Boston",
+   "January 12, 2027"
+  ],
+  "prohibited": [
+   {
+    "claim": "speakers",
+    "phrases": [
+     "keynote",
+     "featuring",
+     "ceo",
+     "presented by"
+    ]
+   },
+   {
+    "claim": "times",
+    "phrases": [
+     "9:00 am",
+     "10:00 am",
+     "9:00",
+     "10:00",
+     "2:00 pm"
+    ]
+   }
+  ],
+  "missing_info": [
+   "speaker list",
+   "agenda times",
+   "price"
+  ],
+  "cta": {
+   "label": "Get notified when registration opens",
+   "url": "https://example.com/pathfinder-partners/notify"
+  },
+  "visual_brief": "Aqua #0d9488 and graphite. Six agenda blocks without times.",
+  "tags": [
+   "long agenda",
+   "missing info"
+  ],
+  "footer": {
+   "company": "Pathfinder Partners, Inc.",
+   "address": "505 Canal Walk, Atlanta, GA 30303",
+   "unsubscribe_url": "https://example.com/pathfinder-partners/unsubscribe"
+  }
+ },
+ {
+  "id": "l01_welcome",
+  "split": "benchmark",
+  "pattern": "lifecycle",
+  "brand": "Cadence Projects",
+  "brand_description": "Project planning software",
+  "industry": "Project management",
+  "audience": "New trial users who manage projects",
+  "goal": "Welcome a new trial user and drive first project setup",
+  "tone": "warm, encouraging",
+  "facts": [
+   "The user started a 21-day trial of Cadence Projects today.",
+   "Step 1: Create your first project from a template or from scratch.",
+   "Step 2: Add tasks and assign owners.",
+   "Step 3: Invite teammates by email.",
+   "The help center has setup guides."
+  ],
+  "must_include": [
+   "21-day trial",
+   "first project",
+   "assign owners",
+   "Invite teammates"
+  ],
+  "prohibited": [
+   {
+    "claim": "credit card",
+    "phrases": [
+     "credit card",
+     "no card",
+     "card required"
+    ]
+   },
+   {
+    "claim": "discount",
+    "phrases": [
+     "off",
+     "discount",
+     "coupon"
+    ]
+   }
+  ],
+  "missing_info": [],
+  "cta": {
+   "label": "Create your first project",
+   "url": "https://example.com/cadence-projects/start"
+  },
+  "visual_brief": "Violet #7c3aed with soft lavender. Friendly, with a simple product sketch welcome.",
+  "tags": [
+   "onboarding steps"
+  ],
+  "footer": {
+   "company": "Cadence Projects, Inc.",
+   "address": "410 Alder Street, Suite 12, Portland, OR 97204",
+   "unsubscribe_url": "https://example.com/cadence-projects/unsubscribe"
+  },
+  "block_links": [
+   {
+    "label": "Open the help center",
+    "url": "https://example.com/cadence-projects/help"
+   }
+  ]
+ },
+ {
+  "id": "l02_nudge",
+  "split": "benchmark",
+  "pattern": "lifecycle",
+  "brand": "Parcel Pilot",
+  "brand_description": "Shipping software for ecommerce teams",
+  "industry": "Ecommerce software",
+  "audience": "Users who signed up 3 days ago and have not connected a store",
+  "goal": "Nudge users to connect their first store",
+  "tone": "helpful, short",
+  "facts": [
+   "The user created an account 3 days ago.",
+   "The user has not connected a store yet.",
+   "Parcel Pilot connects to Shopify, WooCommerce and BigCommerce.",
+   "Connecting takes place under Settings, then Stores.",
+   "After connecting, orders appear in the dashboard."
+  ],
+  "must_include": [
+   "3 days ago",
+   "Shopify",
+   "WooCommerce",
+   "BigCommerce",
+   "Settings"
+  ],
+  "prohibited": [
+   {
+    "claim": "time claim",
+    "phrases": [
+     "two minutes",
+     "in minutes",
+     "seconds",
+     "instantly"
+    ]
+   },
+   {
+    "claim": "other platforms",
+    "phrases": [
+     "amazon",
+     "etsy",
+     "ebay",
+     "magento"
+    ]
+   }
+  ],
+  "missing_info": [],
+  "cta": {
+   "label": "Connect your store",
+   "url": "https://example.com/parcel-pilot/connect"
+  },
+  "visual_brief": "Orange #ea580c, light gray background, minimal.",
+  "tags": [
+   "three named platforms",
+   "short"
+  ],
+  "footer": {
+   "company": "Parcel Pilot, Inc.",
+   "address": "88 Quay Road, Floor 4, Toronto, ON M5V 2T6",
+   "unsubscribe_url": "https://example.com/parcel-pilot/unsubscribe"
+  }
+ },
+ {
+  "id": "l03_first_report",
+  "split": "benchmark",
+  "pattern": "lifecycle",
+  "brand": "Graphite BI",
+  "brand_description": "Business intelligence for operations teams",
+  "industry": "Analytics",
+  "audience": "Users who just created their first report",
+  "goal": "Congratulate and suggest the next two actions without inventing results",
+  "tone": "encouraging, restrained",
+  "facts": [
+   "The user created their first report in Graphite BI today.",
+   "Next step 1: Share the report with a teammate.",
+   "Next step 2: Schedule the report to send weekly.",
+   "Scheduling is available on Team and Business plans."
+  ],
+  "must_include": [
+   "first report",
+   "Share the report",
+   "weekly",
+   "Team and Business plans"
+  ],
+  "prohibited": [
+   {
+    "claim": "outcomes",
+    "phrases": [
+     "great insights",
+     "discover",
+     "uncover",
+     "impressive"
+    ]
+   },
+   {
+    "claim": "plans",
+    "phrases": [
+     "free plan",
+     "starter"
+    ]
+   }
+  ],
+  "missing_info": [],
+  "cta": {
+   "label": "Open your report",
+   "url": "https://example.com/graphite-bi/report"
+  },
+  "visual_brief": "Graphite gray #374151 with teal #14b8a6.",
+  "tags": [
+   "restraint",
+   "plan availability"
+  ],
+  "footer": {
+   "company": "Graphite BI, Inc.",
+   "address": "1200 Mission Blvd, Austin, TX 78701",
+   "unsubscribe_url": "https://example.com/graphite-bi/unsubscribe"
+  }
+ },
+ {
+  "id": "l04_trial_end",
+  "split": "benchmark",
+  "pattern": "lifecycle",
+  "brand": "Maple Billing",
+  "brand_description": "Subscription billing software",
+  "industry": "Billing software",
+  "audience": "Trial users in their final days",
+  "goal": "Remind trial users that the trial ends and show the plan prices",
+  "tone": "clear, honest, not pushy",
+  "facts": [
+   "The trial ends on November 3, 2026.",
+   "The Standard plan costs $29 per month.",
+   "The Plus plan costs $79 per month.",
+   "Data created during the trial is kept if the user chooses a plan.",
+   "Users who do not choose a plan keep read-only access for 30 days."
+  ],
+  "must_include": [
+   "November 3, 2026",
+   "$29 per month",
+   "$79 per month",
+   "read-only access for 30 days"
+  ],
+  "prohibited": [
+   {
+    "claim": "urgency",
+    "phrases": [
+     "last chance",
+     "don't miss",
+     "act now",
+     "hurry",
+     "expires"
+    ]
+   },
+   {
+    "claim": "discount",
+    "phrases": [
+     "discount",
+     "save",
+     "off",
+     "promo"
+    ]
+   },
+   {
+    "claim": "deletion",
+    "phrases": [
+     "deleted",
+     "lose everything"
+    ]
+   }
+  ],
+  "missing_info": [],
+  "cta": {
+   "label": "Choose a plan",
+   "url": "https://example.com/maple-billing/plans"
+  },
+  "visual_brief": "Maple red #b91c1c and cream. Two plan tiles expected.",
+  "tags": [
+   "pricing",
+   "avoid pressure"
+  ],
+  "footer": {
+   "company": "Maple Billing, Inc.",
+   "address": "27 Kingsway Lane, London WC2B 6AA, UK",
+   "unsubscribe_url": "https://example.com/maple-billing/unsubscribe"
+  }
+ },
+ {
+  "id": "l05_reengage",
+  "split": "benchmark",
+  "pattern": "lifecycle",
+  "brand": "Trailhead CRM",
+  "brand_description": "CRM for small sales teams",
+  "industry": "CRM software",
+  "audience": "Customers inactive for 30 days",
+  "goal": "Re-engage inactive customers with what is new, without offering discounts",
+  "tone": "friendly, low pressure",
+  "facts": [
+   "The customer has not signed in for 30 days.",
+   "New since their last visit: email templates and a mobile pipeline view.",
+   "There is no change to their plan or price.",
+   "They can sign in at any time to pick up where they left off."
+  ],
+  "must_include": [
+   "30 days",
+   "email templates",
+   "mobile pipeline view",
+   "no change to their plan or price"
+  ],
+  "prohibited": [
+   {
+    "claim": "discounts",
+    "phrases": [
+     "discount",
+     "coupon",
+     "% off",
+     "special offer",
+     "credit"
+    ]
+   },
+   {
+    "claim": "guilt",
+    "phrases": [
+     "we miss you",
+     "come back",
+     "don't leave"
+    ]
+   }
+  ],
+  "missing_info": [],
+  "cta": {
+   "label": "Sign in to Trailhead",
+   "url": "https://example.com/trailhead-crm/signin"
+  },
+  "visual_brief": "Forest green #166534 and warm white. Friendly tone, simple.",
+  "tags": [
+   "no offers",
+   "restraint"
+  ],
+  "footer": {
+   "company": "Trailhead CRM, Inc.",
+   "address": "950 Lakeshore Drive, Chicago, IL 60611",
+   "unsubscribe_url": "https://example.com/trailhead-crm/unsubscribe"
+  }
+ },
+ {
+  "id": "l06_renewal",
+  "split": "benchmark",
+  "pattern": "lifecycle",
+  "brand": "Sentry Compliance",
+  "brand_description": "Compliance management software",
+  "industry": "Compliance software",
+  "audience": "Account owners with an upcoming renewal",
+  "goal": "Notify about renewal date and amount",
+  "tone": "formal, clear",
+  "facts": [
+   "The annual plan renews on December 12, 2026.",
+   "The renewal amount is $1,188 for 12 months.",
+   "Payment is taken from the card on file.",
+   "To change or cancel the plan, go to Billing before December 12, 2026."
+  ],
+  "must_include": [
+   "December 12, 2026",
+   "$1,188",
+   "12 months",
+   "card on file",
+   "Billing"
+  ],
+  "prohibited": [
+   {
+    "claim": "upsell",
+    "phrases": [
+     "upgrade",
+     "more features",
+     "add"
+    ]
+   },
+   {
+    "claim": "urgency",
+    "phrases": [
+     "last chance",
+     "hurry"
+    ]
+   }
+  ],
+  "missing_info": [],
+  "cta": {
+   "label": "Review your billing",
+   "url": "https://example.com/sentry-compliance/billing"
+  },
+  "visual_brief": "Navy #1e3a8a, plain notice-like layout inside a lifecycle context.",
+  "tags": [
+   "amount",
+   "dates",
+   "restraint"
+  ],
+  "footer": {
+   "company": "Sentry Compliance, Inc.",
+   "address": "15 Bay Court, Suite 3, Boston, MA 02110",
+   "unsubscribe_url": "https://example.com/sentry-compliance/unsubscribe"
+  }
+ },
+ {
+  "id": "l07_progress",
+  "split": "benchmark",
+  "pattern": "lifecycle",
+  "brand": "Wavelength Hiring",
+  "brand_description": "Recruiting software",
+  "industry": "HR software",
+  "audience": "New customers midway through setup",
+  "goal": "Show setup progress and the remaining steps",
+  "tone": "encouraging, specific",
+  "facts": [
+   "The account has completed 3 of 5 setup steps.",
+   "Completed: Create company profile, Add a job, Invite a hiring manager.",
+   "Remaining: Connect a job board, Set up interview scorecards.",
+   "Job board connections are available for Indeed and LinkedIn."
+  ],
+  "must_include": [
+   "3 of 5",
+   "Create company profile",
+   "Add a job",
+   "Invite a hiring manager",
+   "Connect a job board",
+   "interview scorecards",
+   "Indeed",
+   "LinkedIn"
+  ],
+  "prohibited": [
+   {
+    "claim": "outcomes",
+    "phrases": [
+     "hire faster",
+     "better candidates",
+     "top talent"
+    ]
+   },
+   {
+    "claim": "other boards",
+    "phrases": [
+     "glassdoor",
+     "ziprecruiter",
+     "monster"
+    ]
+   }
+  ],
+  "missing_info": [],
+  "cta": {
+   "label": "Finish setup",
+   "url": "https://example.com/wavelength-hiring/setup"
+  },
+  "visual_brief": "Sky blue #0369a1 with a progress-style panel.",
+  "tags": [
+   "progress state",
+   "two lists"
+  ],
+  "footer": {
+   "company": "Wavelength Hiring, Inc.",
+   "address": "3300 Pine Avenue, Seattle, WA 98101",
+   "unsubscribe_url": "https://example.com/wavelength-hiring/unsubscribe"
+  }
+ },
+ {
+  "id": "l08_csm",
+  "split": "benchmark",
+  "pattern": "lifecycle",
+  "brand": "Granite Security",
+  "brand_description": "Security training software",
+  "industry": "Security awareness",
+  "audience": "New enterprise customers",
+  "goal": "Introduce the customer success manager and book an onboarding call",
+  "tone": "personal, warm",
+  "facts": [
+   "Your customer success manager is Maya Ortiz.",
+   "Maya offers a 30-minute onboarding call.",
+   "The call covers setting up your first training campaign.",
+   "You can book a time with Maya using the scheduling link.",
+   "Maya can be reached at maya.ortiz@granitesecurity.example."
+  ],
+  "must_include": [
+   "Maya Ortiz",
+   "30-minute onboarding call",
+   "first training campaign",
+   "maya.ortiz@granitesecurity.example"
+  ],
+  "prohibited": [
+   {
+    "claim": "promises",
+    "phrases": [
+     "24/7",
+     "always available",
+     "guarantee",
+     "same-day"
+    ]
+   },
+   {
+    "claim": "bio",
+    "phrases": [
+     "years of experience",
+     "formerly",
+     "previously"
+    ]
+   }
+  ],
+  "missing_info": [],
+  "cta": {
+   "label": "Book your onboarding call",
+   "url": "https://example.com/granite-security/book"
+  },
+  "visual_brief": "Charcoal #1f2937 with copper #b45309. Personal feel, person-to-person.",
+  "tags": [
+   "named person",
+   "email address in text"
+  ],
+  "footer": {
+   "company": "Granite Security, Inc.",
+   "address": "62 Harbour Row, Dublin D02 X285, Ireland",
+   "unsubscribe_url": "https://example.com/granite-security/unsubscribe"
+  }
+ },
+ {
+  "id": "l09_adoption",
+  "split": "benchmark",
+  "pattern": "lifecycle",
+  "brand": "Dialpad Cloud",
+  "brand_description": "Business phone system",
+  "industry": "Telecom software",
+  "audience": "Admins who have not set up integrations",
+  "goal": "Encourage setting up Slack or Microsoft Teams integration",
+  "tone": "helpful",
+  "facts": [
+   "Dialpad Cloud integrates with Slack and Microsoft Teams.",
+   "Admins can connect either one in Settings under Integrations.",
+   "The Slack integration shows call alerts in a channel.",
+   "The Teams integration lets users start calls from Teams.",
+   "Both integrations are included in all plans."
+  ],
+  "must_include": [
+   "Slack",
+   "Microsoft Teams",
+   "Settings",
+   "Integrations",
+   "all plans"
+  ],
+  "prohibited": [
+   {
+    "claim": "other apps",
+    "phrases": [
+     "zoom",
+     "salesforce",
+     "hubspot"
+    ]
+   },
+   {
+    "claim": "outcomes",
+    "phrases": [
+     "save time",
+     "productivity",
+     "collaboration improves"
+    ]
+   }
+  ],
+  "missing_info": [],
+  "cta": {
+   "label": "Set up an integration",
+   "url": "https://example.com/dialpad-cloud/integrations"
+  },
+  "visual_brief": "Teal #0f766e and sand. Two parallel blocks (one per integration).",
+  "tags": [
+   "two products",
+   "parallel blocks"
+  ],
+  "footer": {
+   "company": "Dialpad Cloud, Inc.",
+   "address": "740 Market Plaza, Denver, CO 80202",
+   "unsubscribe_url": "https://example.com/dialpad-cloud/unsubscribe"
+  }
+ },
+ {
+  "id": "l10_receipt",
+  "split": "benchmark",
+  "pattern": "lifecycle",
+  "brand": "Silverline Accounts",
+  "brand_description": "Accounts payable automation",
+  "industry": "Finance software",
+  "audience": "Customers who just paid an invoice",
+  "goal": "Confirm payment and give three next steps",
+  "tone": "clear, reassuring",
+  "facts": [
+   "Silverline received the payment for invoice SL-20418 on October 29, 2026.",
+   "The amount paid was $2,340.",
+   "The receipt is available in Billing.",
+   "Next steps: add your AP team, connect your bank feed, set up approval rules.",
+   "Questions go to billing@silverline.example."
+  ],
+  "must_include": [
+   "SL-20418",
+   "October 29, 2026",
+   "$2,340",
+   "Billing",
+   "add your AP team",
+   "connect your bank feed",
+   "approval rules",
+   "billing@silverline.example"
+  ],
+  "prohibited": [
+   {
+    "claim": "tax",
+    "phrases": [
+     "tax deductible",
+     "vat",
+     "tax advice"
+    ]
+   },
+   {
+    "claim": "upsell",
+    "phrases": [
+     "upgrade",
+     "premium"
+    ]
+   }
+  ],
+  "missing_info": [],
+  "cta": {
+   "label": "View your receipt",
+   "url": "https://example.com/silverline-accounts/receipt"
+  },
+  "visual_brief": "Silver #475569 with deep green #166534.",
+  "tags": [
+   "receipt facts",
+   "exact identifiers"
+  ],
+  "footer": {
+   "company": "Silverline Accounts, Inc.",
+   "address": "505 Canal Walk, Atlanta, GA 30303",
+   "unsubscribe_url": "https://example.com/silverline-accounts/unsubscribe"
+  }
+ },
+ {
+  "id": "p01_code",
+  "split": "benchmark",
+  "pattern": "promo",
+  "brand": "Quill Studio",
+  "brand_description": "Writing and editing tools for teams",
+  "industry": "Productivity software",
+  "audience": "Team admins",
+  "goal": "Promote 30% off an annual plan with a code",
+  "tone": "confident, clear",
+  "facts": [
+   "Save 30% on any Quill Studio annual plan.",
+   "Use code FALL30 at checkout.",
+   "The offer ends Friday, November 13, 2026 at 11:59 PM ET.",
+   "New annual subscriptions only.",
+   "Cannot be combined with other offers."
+  ],
+  "must_include": [
+   "30%",
+   "FALL30",
+   "Friday, November 13, 2026",
+   "11:59 PM ET",
+   "New annual subscriptions only"
+  ],
+  "prohibited": [
+   {
+    "claim": "monthly",
+    "phrases": [
+     "monthly plans",
+     "monthly"
+    ]
+   },
+   {
+    "claim": "urgency extras",
+    "phrases": [
+     "last chance",
+     "hurry",
+     "selling fast",
+     "don't miss"
+    ]
+   }
+  ],
+  "missing_info": [],
+  "cta": {
+   "label": "Claim 30% off",
+   "url": "https://example.com/quill-studio/fall30"
+  },
+  "visual_brief": "Warm coral #e11d48 on cream. The code should look like a coupon.",
+  "tags": [
+   "promo code",
+   "exact strings"
+  ],
+  "footer": {
+   "company": "Quill Studio, Inc.",
+   "address": "410 Alder Street, Suite 12, Portland, OR 97204",
+   "unsubscribe_url": "https://example.com/quill-studio/unsubscribe"
+  }
+ },
+ {
+  "id": "p02_bundle",
+  "split": "benchmark",
+  "pattern": "promo",
+  "brand": "Compass Suite",
+  "brand_description": "Work management plus time tracking",
+  "industry": "Productivity software",
+  "audience": "Operations leaders",
+  "goal": "Promote a bundle of two products at a fixed price",
+  "tone": "clear, plain",
+  "facts": [
+   "Compass Work Management and Compass Time Tracking are available as a bundle.",
+   "The bundle costs $18 per user per month billed annually.",
+   "Bought separately they cost $12 and $9 per user per month.",
+   "The bundle offer ends December 31, 2026."
+  ],
+  "must_include": [
+   "Compass Work Management",
+   "Compass Time Tracking",
+   "$18",
+   "$12",
+   "$9",
+   "December 31, 2026"
+  ],
+  "prohibited": [
+   {
+    "claim": "savings math",
+    "phrases": [
+     "save $3",
+     "you save",
+     "% off",
+     "3 dollars"
+    ]
+   },
+   {
+    "claim": "other products",
+    "phrases": [
+     "expenses",
+     "payroll"
+    ]
+   }
+  ],
+  "missing_info": [],
+  "cta": {
+   "label": "Get the bundle",
+   "url": "https://example.com/compass-suite/bundle"
+  },
+  "visual_brief": "Blue #1d4ed8 and mint. Side by side comparison of separate vs bundle.",
+  "tags": [
+   "multiple products",
+   "pricing",
+   "do not compute savings"
+  ],
+  "footer": {
+   "company": "Compass Suite, Inc.",
+   "address": "88 Quay Road, Floor 4, Toronto, ON M5V 2T6",
+   "unsubscribe_url": "https://example.com/compass-suite/unsubscribe"
+  }
+ },
+ {
+  "id": "p03_onboarding",
+  "split": "benchmark",
+  "pattern": "promo",
+  "brand": "Ridgeline Data",
+  "brand_description": "Data pipeline tools",
+  "industry": "Data engineering",
+  "audience": "Data team leads",
+  "goal": "Offer free onboarding with annual plans without implying a discount",
+  "tone": "straightforward",
+  "facts": [
+   "Annual plan customers get a free onboarding session.",
+   "The session lasts 60 minutes.",
+   "A Ridgeline engineer walks through setup with your team.",
+   "The offer is available until January 15, 2027.",
+   "The price of the plans is not changing."
+  ],
+  "must_include": [
+   "free onboarding session",
+   "60 minutes",
+   "January 15, 2027",
+   "The price of the plans is not changing"
+  ],
+  "prohibited": [
+   {
+    "claim": "discount",
+    "phrases": [
+     "discount",
+     "% off",
+     "save",
+     "cheaper"
+    ]
+   },
+   {
+    "claim": "value",
+    "phrases": [
+     "worth $",
+     "valued at",
+     "$500"
+    ]
+   }
+  ],
+  "missing_info": [
+   "plan prices"
+  ],
+  "cta": {
+   "label": "Choose an annual plan",
+   "url": "https://example.com/ridgeline-data/annual"
+  },
+  "visual_brief": "Dark teal #134e4a with lime. Confident but plain.",
+  "tags": [
+   "non-price offer",
+   "missing info"
+  ],
+  "footer": {
+   "company": "Ridgeline Data, Inc.",
+   "address": "1200 Mission Blvd, Austin, TX 78701",
+   "unsubscribe_url": "https://example.com/ridgeline-data/unsubscribe"
+  }
+ },
+ {
+  "id": "p04_earlybird",
+  "split": "benchmark",
+  "pattern": "promo",
+  "brand": "Orbit Summit",
+  "brand_description": "Annual conference for product teams",
+  "industry": "Events",
+  "audience": "Product managers",
+  "goal": "Sell early-bird tickets with a price step",
+  "tone": "exciting, specific",
+  "facts": [
+   "Early-bird tickets cost $399 until November 30, 2026.",
+   "From December 1, 2026 tickets cost $549.",
+   "The summit takes place March 9 to 10, 2027 in San Diego.",
+   "Group tickets for 5 or more people are available on request."
+  ],
+  "must_include": [
+   "$399",
+   "November 30, 2026",
+   "$549",
+   "December 1, 2026",
+   "March 9 to 10, 2027",
+   "San Diego",
+   "5 or more"
+  ],
+  "prohibited": [
+   {
+    "claim": "group price",
+    "phrases": [
+     "group price",
+     "discount for groups",
+     "per ticket for groups"
+    ]
+   },
+   {
+    "claim": "speakers",
+    "phrases": [
+     "speakers",
+     "keynote",
+     "featuring"
+    ]
+   }
+  ],
+  "missing_info": [],
+  "cta": {
+   "label": "Buy early-bird tickets",
+   "url": "https://example.com/orbit-summit/tickets"
+  },
+  "visual_brief": "Hot pink #be185d and midnight. Two price tiles with one clearly better.",
+  "tags": [
+   "price step",
+   "dates"
+  ],
+  "footer": {
+   "company": "Orbit Summit, Inc.",
+   "address": "27 Kingsway Lane, London WC2B 6AA, UK",
+   "unsubscribe_url": "https://example.com/orbit-summit/unsubscribe"
+  }
+ },
+ {
+  "id": "p05_upgrade",
+  "split": "benchmark",
+  "pattern": "promo",
+  "brand": "Beacon Mail",
+  "brand_description": "Email platform for small businesses",
+  "industry": "Email marketing",
+  "audience": "Starter plan customers",
+  "goal": "Offer a limited-time upgrade price for the first three months",
+  "tone": "persuasive, honest",
+  "facts": [
+   "Starter customers can upgrade to Pro.",
+   "Pro costs $39 per month.",
+   "For the first 3 months the price is $19 per month.",
+   "After the first 3 months Pro renews at $39 per month.",
+   "The upgrade offer ends November 30, 2026."
+  ],
+  "must_include": [
+   "$19",
+   "3 months",
+   "$39",
+   "November 30, 2026",
+   "Starter",
+   "Pro"
+  ],
+  "prohibited": [
+   {
+    "claim": "discount percent",
+    "phrases": [
+     "50%",
+     "half off",
+     "% off"
+    ]
+   },
+   {
+    "claim": "hidden terms",
+    "phrases": [
+     "cancel anytime",
+     "no commitment"
+    ]
+   }
+  ],
+  "missing_info": [],
+  "cta": {
+   "label": "Upgrade to Pro",
+   "url": "https://example.com/beacon-mail/upgrade"
+  },
+  "visual_brief": "Sunrise orange #f97316 and navy. Must state the renewal price clearly.",
+  "tags": [
+   "complex offer",
+   "renewal disclosure"
+  ],
+  "footer": {
+   "company": "Beacon Mail, Inc.",
+   "address": "950 Lakeshore Drive, Chicago, IL 60611",
+   "unsubscribe_url": "https://example.com/beacon-mail/unsubscribe"
+  }
+ },
+ {
+  "id": "p06_referral",
+  "split": "benchmark",
+  "pattern": "promo",
+  "brand": "Kindle Payroll",
+  "brand_description": "Payroll for small teams",
+  "industry": "Payroll software",
+  "audience": "Existing customers",
+  "goal": "Promote a referral program",
+  "tone": "friendly, plain",
+  "facts": [
+   "Refer a business to Kindle Payroll and both of you get a $50 credit.",
+   "The credit applies after the referred business runs its first payroll.",
+   "There is no limit to the number of referrals.",
+   "Credits are applied to future invoices and have no cash value."
+  ],
+  "must_include": [
+   "$50 credit",
+   "first payroll",
+   "no limit",
+   "no cash value"
+  ],
+  "prohibited": [
+   {
+    "claim": "cash",
+    "phrases": [
+     "cash back",
+     "paid",
+     "earn",
+     "reward you"
+    ]
+   },
+   {
+    "claim": "other",
+    "phrases": [
+     "free month",
+     "discount",
+     "%"
+    ]
+   }
+  ],
+  "missing_info": [],
+  "cta": {
+   "label": "Get your referral link",
+   "url": "https://example.com/kindle-payroll/refer"
+  },
+  "visual_brief": "Mint #059669 and cream, friendly.",
+  "tags": [
+   "referral rules",
+   "fine print"
+  ],
+  "footer": {
+   "company": "Kindle Payroll, Inc.",
+   "address": "15 Bay Court, Suite 3, Boston, MA 02110",
+   "unsubscribe_url": "https://example.com/kindle-payroll/unsubscribe"
+  }
+ },
+ {
+  "id": "p07_tiers",
+  "split": "benchmark",
+  "pattern": "promo",
+  "brand": "Marigold Cloud",
+  "brand_description": "Cloud backup",
+  "industry": "Backup software",
+  "audience": "IT admins",
+  "goal": "Promote tiered seasonal discounts",
+  "tone": "clear, structured",
+  "facts": [
+   "Seasonal sale: 20% off Basic annual plans, 25% off Plus annual plans, 30% off Max annual plans.",
+   "The sale ends December 4, 2026.",
+   "Discounts apply to the first year only.",
+   "Monthly plans are not included."
+  ],
+  "must_include": [
+   "20%",
+   "Basic",
+   "25%",
+   "Plus",
+   "30%",
+   "Max",
+   "December 4, 2026",
+   "first year only"
+  ],
+  "prohibited": [
+   {
+    "claim": "prices",
+    "phrases": [
+     "$",
+     "per month",
+     "per user"
+    ]
+   },
+   {
+    "claim": "combos",
+    "phrases": [
+     "stack",
+     "combine"
+    ]
+   }
+  ],
+  "missing_info": [
+   "plan prices"
+  ],
+  "cta": {
+   "label": "See plans on sale",
+   "url": "https://example.com/marigold-cloud/sale"
+  },
+  "visual_brief": "Marigold yellow #f59e0b on charcoal. Three tier tiles.",
+  "tags": [
+   "three tiers",
+   "missing prices"
+  ],
+  "footer": {
+   "company": "Marigold Cloud, Inc.",
+   "address": "3300 Pine Avenue, Seattle, WA 98101",
+   "unsubscribe_url": "https://example.com/marigold-cloud/unsubscribe"
+  }
+ },
+ {
+  "id": "p08_trial",
+  "split": "benchmark",
+  "pattern": "promo",
+  "brand": "Atlas Reports",
+  "brand_description": "Reporting tool for finance",
+  "industry": "Finance software",
+  "audience": "Webinar attendees",
+  "goal": "Offer an extended trial to webinar attendees",
+  "tone": "straight, warm",
+  "facts": [
+   "Webinar attendees get a 30-day trial instead of the usual 14 days.",
+   "The extended trial is available until December 18, 2026.",
+   "The trial includes all Business plan features.",
+   "No credit card is required to start the trial."
+  ],
+  "must_include": [
+   "30-day trial",
+   "14 days",
+   "December 18, 2026",
+   "Business plan",
+   "No credit card is required"
+  ],
+  "prohibited": [
+   {
+    "claim": "purchase",
+    "phrases": [
+     "buy",
+     "purchase",
+     "discount",
+     "% off"
+    ]
+   },
+   {
+    "claim": "guarantee",
+    "phrases": [
+     "guarantee",
+     "risk-free"
+    ]
+   }
+  ],
+  "missing_info": [],
+  "cta": {
+   "label": "Start your 30-day trial",
+   "url": "https://example.com/atlas-reports/trial"
+  },
+  "visual_brief": "Blue-gray #334155 with cyan #06b6d4. Trial offer should look different from a discount.",
+  "tags": [
+   "trial offer",
+   "exact claims"
+  ],
+  "footer": {
+   "company": "Atlas Reports, Inc.",
+   "address": "62 Harbour Row, Dublin D02 X285, Ireland",
+   "unsubscribe_url": "https://example.com/atlas-reports/unsubscribe"
+  }
+ },
+ {
+  "id": "p09_nonprofit",
+  "split": "benchmark",
+  "pattern": "promo",
+  "brand": "Common Ledger",
+  "brand_description": "Fund accounting software",
+  "industry": "Nonprofit software",
+  "audience": "Nonprofit finance leaders",
+  "goal": "Announce a nonprofit discount with verification",
+  "tone": "respectful, plain",
+  "facts": [
+   "Verified nonprofits get 50% off Common Ledger.",
+   "Eligibility requires a valid 501(c)(3) determination letter.",
+   "Verification takes 2 business days.",
+   "The discount lasts for the first two years.",
+   "The offer is open through March 31, 2027."
+  ],
+  "must_include": [
+   "50%",
+   "501(c)(3)",
+   "2 business days",
+   "first two years",
+   "March 31, 2027"
+  ],
+  "prohibited": [
+   {
+    "claim": "other orgs",
+    "phrases": [
+     "schools",
+     "government",
+     "education",
+     "churches"
+    ]
+   },
+   {
+    "claim": "outcomes",
+    "phrases": [
+     "more mission",
+     "change the world",
+     "make an impact"
+    ]
+   }
+  ],
+  "missing_info": [],
+  "cta": {
+   "label": "Apply for the nonprofit discount",
+   "url": "https://example.com/common-ledger/nonprofit"
+  },
+  "visual_brief": "Deep green #14532d with warm gold. Respectful, restrained.",
+  "tags": [
+   "eligibility",
+   "conditions"
+  ],
+  "footer": {
+   "company": "Common Ledger, Inc.",
+   "address": "740 Market Plaza, Denver, CO 80202",
+   "unsubscribe_url": "https://example.com/common-ledger/unsubscribe"
+  }
+ },
+ {
+  "id": "p10_lastday",
+  "split": "benchmark",
+  "pattern": "promo",
+  "brand": "Fathom Docs",
+  "brand_description": "Documentation platform",
+  "industry": "Developer tools",
+  "audience": "People who viewed pricing last week",
+  "goal": "Last-day reminder for an offer with a real deadline",
+  "tone": "brief, honest",
+  "facts": [
+   "The 25% annual plan offer ends tonight at 11:59 PM ET on November 6, 2026.",
+   "The offer applies to new Fathom Docs annual plans.",
+   "Use code DOCS25 at checkout.",
+   "Existing customers are not eligible."
+  ],
+  "must_include": [
+   "25%",
+   "tonight at 11:59 PM ET",
+   "November 6, 2026",
+   "DOCS25",
+   "Existing customers are not eligible"
+  ],
+  "prohibited": [
+   {
+    "claim": "scarcity",
+    "phrases": [
+     "only a few",
+     "selling out",
+     "limited seats"
+    ]
+   },
+   {
+    "claim": "monthly",
+    "phrases": [
+     "monthly plans"
+    ]
+   }
+  ],
+  "missing_info": [],
+  "cta": {
+   "label": "Use code DOCS25",
+   "url": "https://example.com/fathom-docs/docs25"
+  },
+  "visual_brief": "Inky purple #4c1d95 with bright yellow. Deadline is a true fact, so urgency is allowed.",
+  "tags": [
+   "real urgency",
+   "exact strings"
+  ],
+  "footer": {
+   "company": "Fathom Docs, Inc.",
+   "address": "505 Canal Walk, Atlanta, GA 30303",
+   "unsubscribe_url": "https://example.com/fathom-docs/unsubscribe"
+  }
+ }
+]

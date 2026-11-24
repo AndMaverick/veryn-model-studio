@@ -1,0 +1,45 @@
+{
+ "pattern": "lifecycle",
+ "subject": "Sable Ledger stops applying the old tax setting on January 4, 2027",
+ "preheader": "Choose a tax region in Settings under Taxes.",
+ "theme": {
+  "primary": "#6d28d9",
+  "accent": "#c4b5f4",
+  "page": "light",
+  "surface": "white",
+  "font": "serif_headline",
+  "density": "comfortable",
+  "corners": "soft",
+  "button": "pill",
+  "align": "left"
+ },
+ "sections": [
+  {
+   "type": "hero",
+   "variant": "minimal",
+   "headline": "The old tax setting stops applying on January 4, 2027",
+   "eyebrow": "Your account"
+  },
+  {
+   "type": "steps",
+   "heading": "What to do",
+   "items": [
+    {
+     "title": "Choose a tax region",
+     "body": "Customers must choose a tax region in Settings under Taxes."
+    },
+    {
+     "title": "No selection",
+     "body": "Without a selection, invoices are created without tax."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "body": "Selecting a region takes place once per business."
+  }
+ ],
+ "cta": {
+  "primary": "Choose your tax region"
+ }
+}

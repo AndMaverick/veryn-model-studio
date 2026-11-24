@@ -1,0 +1,40 @@
+{
+ "pattern": "announcement",
+ "subject": "Spring recital: April 25, 2027",
+ "preheader": "Brahms and Faur\u00e9 at St. Anne's Hall.",
+ "theme": {
+  "primary": "#5b2155",
+  "accent": "#fcd34d",
+  "page": "warm",
+  "surface": "white",
+  "font": "serif_headline",
+  "density": "comfortable",
+  "corners": "soft",
+  "button": "pill",
+  "align": "center"
+ },
+ "sections": [
+  {
+   "type": "hero",
+   "variant": "minimal",
+   "eyebrow": "Spring recital",
+   "headline": "Brahms and Faur\u00e9",
+   "headline_em": "Faur\u00e9",
+   "em_style": "color",
+   "sub": "Sunday, April 25, 2027 at 3:00 PM at St. Anne's Hall.",
+   "button": true
+  },
+  {
+   "type": "stats",
+   "items": [
+    {
+     "value": "$38",
+     "label": "tickets"
+    }
+   ]
+  }
+ ],
+ "cta": {
+  "primary": "Reserve seats"
+ }
+}

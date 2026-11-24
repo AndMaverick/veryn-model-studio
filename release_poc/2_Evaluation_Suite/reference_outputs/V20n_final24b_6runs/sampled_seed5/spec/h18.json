@@ -1,0 +1,46 @@
+{
+ "pattern": "lifecycle",
+ "subject": "Your policy renews on November 30, 2027",
+ "preheader": "Your new premium is $184 per month.",
+ "theme": {
+  "primary": "#1e3a5f",
+  "accent": "#f5b7a0",
+  "page": "light",
+  "surface": "white",
+  "font": "serif_headline",
+  "density": "comfortable",
+  "corners": "soft",
+  "button": "pill",
+  "align": "left"
+ },
+ "sections": [
+  {
+   "type": "hero",
+   "variant": "minimal",
+   "eyebrow": "Renewal reminder",
+   "headline": "Your policy renews on November 30, 2027",
+   "headline_em": "November 30, 2027",
+   "em_style": "color"
+  },
+  {
+   "type": "stats",
+   "items": [
+    {
+     "value": "$184",
+     "label": "per month premium"
+    },
+    {
+     "value": "15",
+     "label": "days to change coverage"
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "body": "You can change coverage until November 15. Questions go to 555-0167."
+  }
+ ],
+ "cta": {
+  "primary": "Review my renewal"
+ }
+}

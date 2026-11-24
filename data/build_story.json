@@ -1,0 +1,81 @@
+{
+ "title": "How the model was built",
+ "summary": "A small open model (Ministral 3B, 4-bit) was adapted with a small add-on file (a LoRA adapter) so it writes valid email design specifications. The original model is unchanged; the adapter is loaded on top of it.",
+ "steps": [
+  {
+   "n": 1,
+   "title": "Research",
+   "inputs": "About 22 publicly viewable B2B marketing emails from 11 brands (Stripe, Atlassian, DocuSign, monday.com, Klaviyo, Zoom, Adobe, Shopify, HubSpot, Intuit, Samsung), plus subject line listings.",
+   "process": "Each email was studied one at a time and each brand's coverage graded A to D.",
+   "outputs": "Original design principles, writing guidelines, layout specifications and evaluation criteria.",
+   "why": "A good email has patterns. Writing them down first gives the later steps a vocabulary to work from without copying anyone's email."
+  },
+  {
+   "n": 2,
+   "title": "Extraction",
+   "inputs": "The research notes.",
+   "process": "The recurring structure was pulled out: six email patterns (announcement, notice, roundup, event, lifecycle, promo) and a set of layout building blocks (hero, text, cards, stats, steps, offer, event, quote and others).",
+   "outputs": "A design specification format: one JSON object holding subject line, preheader, theme, ordered sections, copy and button label.",
+   "why": "The model does not draw. It writes a specification and a deterministic renderer draws the HTML, so the output is checkable."
+  },
+  {
+   "n": 3,
+   "title": "Create briefs and ideal specifications",
+   "inputs": "The design vocabulary.",
+   "process": "Briefs and matching ideal specifications were written from scratch, one at a time, with fictional brands. Each brief lists facts, required strings, prohibited claims, link labels and a visual direction.",
+   "outputs": "Roughly 60 to 80 original designs.",
+   "why": "The originals carry the creative variety. A brief and its specification have to agree with each other or the model learns to ignore the brief."
+  },
+  {
+   "n": 4,
+   "title": "Expand into controlled variations",
+   "inputs": "The originals.",
+   "process": "Each original was re-expressed with a different brand, copy and palette so each design idea appears in many contexts. Brief and specification agreement was audited and the data rebuilt when derived examples disagreed (color agreement 0.28 before, 0.98 after).",
+   "outputs": "900 pairs from 310 fictional brands: 856 for training and 44 held out and never trained on.",
+   "why": "Variation teaches the model the idea rather than one example. The held out pairs give an honest test."
+  },
+  {
+   "n": 5,
+   "title": "Validate",
+   "inputs": "Every pair.",
+   "process": "Each pair had to pass the schema check (structure, allowed values, text limits, link labels) and the fact check (no invented numbers, prices, offers or statistics; every required string present exactly; no prohibited phrase; no fabricated quote). A leakage check kept brands, goals and five word runs of facts out of the held out set.",
+   "outputs": "A clean training set and a clean test set.",
+   "why": "The same validators run on the model's output at generation time, so training data and live output are held to one standard."
+  },
+  {
+   "n": 6,
+   "title": "Train and evaluate",
+   "inputs": "The 856 training pairs (1,712 prompt rows) and the pinned base model.",
+   "process": "LoRA fine tuning: rank 16, scale 8, 16 layers, learning rate 1e-5, 600 iterations, seed 5, maximum sequence 3,584 tokens. The result was evaluated on the 44 held out briefs with the same retry loop used in Studio.",
+   "outputs": "The adapter V20 (60.8 MB) and the logged normalizers that together are called V20n.",
+   "why": "Only the small adapter is trained. The base model files are untouched."
+  }
+ ],
+ "claude_assistance": "A frontier language model (Claude) assisted in preparing the training material: it helped draft and expand briefs and ideal specifications under direction, and every pair then had to pass the automated validators above. It also served as the benchmark reference model in the comparison. It did not train, and is not part of, the delivered model.",
+ "adapter_explainer": "An adapter is a small file of extra weights that is applied on top of a base model while it runs. Here the adapter is 60.8 MB while the base model is many times larger (the exact download size is shown on the Understand page once measured). Removing the adapter returns the original model, which is how Studio runs the Original Ministral for comparison.",
+ "base_unchanged": "The base model is downloaded from its public repository at a pinned revision and is never modified.",
+ "timeline": [
+  {
+   "label": "Rounds 1 to 6",
+   "text": "Reliability benchmark of 60 briefs; early datasets ft_v1 to ft_v6."
+  },
+  {
+   "label": "L14 to L30",
+   "text": "Creative judgment rounds on sets of 538 to 940 examples."
+  },
+  {
+   "label": "Version 19 and 20",
+   "text": "900 pairs, 856 train and 44 held out. V20 reorders the prompt so the fixed instructions come first, which allows prefix caching. V20 is the shipped adapter."
+  },
+  {
+   "label": "Tested and not adopted",
+   "text": "V21 (value substituted copies) was rejected; V22 (required details as tags) was not adopted."
+  }
+ ],
+ "training_example": {
+  "id": "tn01",
+  "held_out": false,
+  "note": "This pair comes from the training file (train.jsonl). It was not held out. It is shown only to illustrate the format."
+ },
+ "future": "Refinement on Veryn's own brand material would be a separate, later stage. Importing material into Studio does not train anything."
+}

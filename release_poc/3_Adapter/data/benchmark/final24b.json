@@ -1,0 +1,1349 @@
+[
+ {
+  "id": "h01",
+  "split": "final",
+  "pattern": "notice",
+  "brand": "Marlow Trust Bank",
+  "brand_description": "A private bank",
+  "industry": "banking",
+  "audience": "clients",
+  "goal": "Tell clients about a new login check",
+  "tone": "calm, precise",
+  "facts": [
+   "A new two-step login check starts on May 17, 2027.",
+   "You will confirm sign-ins with a code sent to your phone.",
+   "The check takes about 20 seconds.",
+   "Questions go to 555-0142."
+  ],
+  "must_include": [
+   "May 17, 2027",
+   "20 seconds",
+   "555-0142"
+  ],
+  "prohibited": [
+   {
+    "claim": "outcomes",
+    "phrases": [
+     "faster",
+     "saves time",
+     "increase",
+     "boost",
+     "improve"
+    ]
+   },
+   {
+    "claim": "hype",
+    "phrases": [
+     "revolutionary",
+     "game-changing",
+     "unlock"
+    ]
+   }
+  ],
+  "missing_info": [],
+  "cta": {
+   "label": "Set up the check",
+   "url": "https://example.com/marlow/login"
+  },
+  "visual_brief": "Charcoal and steel blue. Serious, clear, nothing loud.",
+  "tags": [
+   "creative"
+  ],
+  "footer": {
+   "company": "Marlow Trust Bank",
+   "address": "100 Market Street, Suite 4, Springfield",
+   "unsubscribe_url": "https://example.com/unsubscribe"
+  }
+ },
+ {
+  "id": "h02",
+  "split": "final",
+  "pattern": "notice",
+  "brand": "Alder Street Dental",
+  "brand_description": "A dental practice",
+  "industry": "healthcare",
+  "audience": "patients",
+  "goal": "Announce updated office hours",
+  "tone": "warm, plain",
+  "facts": [
+   "Office hours change on June 1, 2027.",
+   "We open at 7:30 AM on weekdays.",
+   "Saturday hours end at 1:00 PM.",
+   "Call 555-0188 to book."
+  ],
+  "must_include": [
+   "June 1, 2027",
+   "7:30 AM",
+   "1:00 PM",
+   "555-0188"
+  ],
+  "prohibited": [
+   {
+    "claim": "outcomes",
+    "phrases": [
+     "faster",
+     "saves time",
+     "increase",
+     "boost",
+     "improve"
+    ]
+   },
+   {
+    "claim": "hype",
+    "phrases": [
+     "revolutionary",
+     "game-changing",
+     "unlock"
+    ]
+   }
+  ],
+  "missing_info": [],
+  "cta": {
+   "label": "Book a visit",
+   "url": "https://example.com/alder/hours"
+  },
+  "visual_brief": "Soft teal and white with a touch of sand. Clean and reassuring.",
+  "tags": [
+   "creative"
+  ],
+  "footer": {
+   "company": "Alder Street Dental",
+   "address": "100 Market Street, Suite 4, Springfield",
+   "unsubscribe_url": "https://example.com/unsubscribe"
+  }
+ },
+ {
+  "id": "h03",
+  "split": "final",
+  "pattern": "notice",
+  "brand": "Parcelwise Delivery",
+  "brand_description": "A local courier",
+  "industry": "logistics",
+  "audience": "customers",
+  "goal": "Tell customers about a new pickup window",
+  "tone": "friendly, brisk",
+  "facts": [
+   "Evening pickups start on August 9, 2027.",
+   "The window is 5:00 PM to 8:00 PM.",
+   "Pickups cost $4 extra.",
+   "Book by noon for same-day."
+  ],
+  "must_include": [
+   "August 9, 2027",
+   "5:00 PM to 8:00 PM",
+   "$4"
+  ],
+  "prohibited": [
+   {
+    "claim": "outcomes",
+    "phrases": [
+     "faster",
+     "saves time",
+     "increase",
+     "boost",
+     "improve"
+    ]
+   },
+   {
+    "claim": "hype",
+    "phrases": [
+     "revolutionary",
+     "game-changing",
+     "unlock"
+    ]
+   }
+  ],
+  "missing_info": [],
+  "cta": {
+   "label": "Book evening pickup",
+   "url": "https://example.com/parcelwise/evening"
+  },
+  "visual_brief": "Deep plum and warm yellow.",
+  "tags": [
+   "creative"
+  ],
+  "footer": {
+   "company": "Parcelwise Delivery",
+   "address": "100 Market Street, Suite 4, Springfield",
+   "unsubscribe_url": "https://example.com/unsubscribe"
+  }
+ },
+ {
+  "id": "h04",
+  "split": "final",
+  "pattern": "notice",
+  "brand": "Ledgerline Software",
+  "brand_description": "Invoicing software",
+  "industry": "business software",
+  "audience": "account owners",
+  "goal": "Notify about updated terms of service",
+  "tone": "formal, concise",
+  "facts": [
+   "Our terms of service update takes effect on July 20, 2027.",
+   "Data export is now available on every plan.",
+   "You can read the changes online.",
+   "No action is needed."
+  ],
+  "must_include": [
+   "July 20, 2027",
+   "Data export"
+  ],
+  "prohibited": [
+   {
+    "claim": "outcomes",
+    "phrases": [
+     "faster",
+     "saves time",
+     "increase",
+     "boost",
+     "improve"
+    ]
+   },
+   {
+    "claim": "hype",
+    "phrases": [
+     "revolutionary",
+     "game-changing",
+     "unlock"
+    ]
+   }
+  ],
+  "missing_info": [],
+  "cta": {
+   "label": "Read the changes",
+   "url": "https://example.com/ledgerline/terms"
+  },
+  "visual_brief": "Slate grey with a copper accent. Formal and orderly.",
+  "tags": [
+   "creative"
+  ],
+  "footer": {
+   "company": "Ledgerline Software",
+   "address": "100 Market Street, Suite 4, Springfield",
+   "unsubscribe_url": "https://example.com/unsubscribe"
+  }
+ },
+ {
+  "id": "h05",
+  "split": "final",
+  "pattern": "announcement",
+  "brand": "Aurora Audio",
+  "brand_description": "A headphone maker",
+  "industry": "consumer electronics",
+  "audience": "music lovers",
+  "goal": "Launch the Halo headphones",
+  "tone": "bold, electric",
+  "facts": [
+   "The Halo headphones launch on March 11, 2027.",
+   "They have 60 hours of battery life.",
+   "Preorders start at $249.",
+   "They come in 3 colors."
+  ],
+  "must_include": [
+   "Halo",
+   "March 11, 2027",
+   "60 hours",
+   "$249"
+  ],
+  "prohibited": [
+   {
+    "claim": "outcomes",
+    "phrases": [
+     "faster",
+     "saves time",
+     "increase",
+     "boost",
+     "improve"
+    ]
+   },
+   {
+    "claim": "hype",
+    "phrases": [
+     "revolutionary",
+     "game-changing",
+     "unlock"
+    ]
+   }
+  ],
+  "missing_info": [],
+  "cta": {
+   "label": "Preorder Halo",
+   "url": "https://example.com/aurora/halo"
+  },
+  "visual_brief": "Magenta and electric violet on near black. A big launch: giant type, glowing shapes, a sticker with the battery life.",
+  "tags": [
+   "creative"
+  ],
+  "footer": {
+   "company": "Aurora Audio",
+   "address": "100 Market Street, Suite 4, Springfield",
+   "unsubscribe_url": "https://example.com/unsubscribe"
+  }
+ },
+ {
+  "id": "h06",
+  "split": "final",
+  "pattern": "announcement",
+  "brand": "Whitcombe Capital",
+  "brand_description": "An investment firm",
+  "industry": "finance",
+  "audience": "investors",
+  "goal": "Announce a new chief investment officer",
+  "tone": "dignified, measured",
+  "facts": [
+   "Dana Whitcombe-Cho has been named chief investment officer.",
+   "She starts on September 7, 2027.",
+   "She previously led research at Harlan Partners.",
+   "She succeeds Paul Ibarra, who retires."
+  ],
+  "must_include": [
+   "Dana Whitcombe-Cho",
+   "September 7, 2027"
+  ],
+  "prohibited": [
+   {
+    "claim": "outcomes",
+    "phrases": [
+     "faster",
+     "saves time",
+     "increase",
+     "boost",
+     "improve"
+    ]
+   },
+   {
+    "claim": "hype",
+    "phrases": [
+     "revolutionary",
+     "game-changing",
+     "unlock"
+    ]
+   }
+  ],
+  "missing_info": [],
+  "cta": {
+   "label": "Read the announcement",
+   "url": "https://example.com/whitcombe/cio"
+  },
+  "visual_brief": "Burgundy and ivory. Restrained and dignified.",
+  "tags": [
+   "creative"
+  ],
+  "footer": {
+   "company": "Whitcombe Capital",
+   "address": "100 Market Street, Suite 4, Springfield",
+   "unsubscribe_url": "https://example.com/unsubscribe"
+  }
+ },
+ {
+  "id": "h07",
+  "split": "final",
+  "pattern": "announcement",
+  "brand": "Tandem Tasks",
+  "brand_description": "A project management tool",
+  "industry": "productivity software",
+  "audience": "team leads",
+  "goal": "Announce shared team calendars",
+  "tone": "clear, upbeat",
+  "facts": [
+   "Shared team calendars are now live.",
+   "They sync with Google and Outlook.",
+   "Calendars are free on every plan.",
+   "Setup takes about 3 minutes."
+  ],
+  "must_include": [
+   "Shared team calendars",
+   "3 minutes"
+  ],
+  "prohibited": [
+   {
+    "claim": "outcomes",
+    "phrases": [
+     "faster",
+     "saves time",
+     "increase",
+     "boost",
+     "improve"
+    ]
+   },
+   {
+    "claim": "hype",
+    "phrases": [
+     "revolutionary",
+     "game-changing",
+     "unlock"
+    ]
+   }
+  ],
+  "missing_info": [],
+  "cta": {
+   "label": "Try team calendars",
+   "url": "https://example.com/tandem/calendars"
+  },
+  "visual_brief": "Cobalt blue with a coral accent.",
+  "tags": [
+   "creative"
+  ],
+  "footer": {
+   "company": "Tandem Tasks",
+   "address": "100 Market Street, Suite 4, Springfield",
+   "unsubscribe_url": "https://example.com/unsubscribe"
+  }
+ },
+ {
+  "id": "h08",
+  "split": "final",
+  "pattern": "announcement",
+  "brand": "Riverbend Cycles",
+  "brand_description": "A bicycle shop",
+  "industry": "retail",
+  "audience": "local riders",
+  "goal": "Celebrate 25 years",
+  "tone": "proud, spirited",
+  "facts": [
+   "Riverbend Cycles turns 25 on May 22, 2027.",
+   "We have fixed more than 40,000 bikes.",
+   "Anniversary tune-ups are $25.",
+   "A free community ride starts at 9:00 AM."
+  ],
+  "must_include": [
+   "May 22, 2027",
+   "40,000 bikes",
+   "$25",
+   "9:00 AM"
+  ],
+  "prohibited": [
+   {
+    "claim": "outcomes",
+    "phrases": [
+     "faster",
+     "saves time",
+     "increase",
+     "boost",
+     "improve"
+    ]
+   },
+   {
+    "claim": "hype",
+    "phrases": [
+     "revolutionary",
+     "game-changing",
+     "unlock"
+    ]
+   }
+  ],
+  "missing_info": [],
+  "cta": {
+   "label": "Join the ride",
+   "url": "https://example.com/riverbend/25"
+  },
+  "visual_brief": "Bright orange, deep green and cream. A birthday poster: a giant 25, confetti shapes, a sticker.",
+  "tags": [
+   "creative"
+  ],
+  "footer": {
+   "company": "Riverbend Cycles",
+   "address": "100 Market Street, Suite 4, Springfield",
+   "unsubscribe_url": "https://example.com/unsubscribe"
+  }
+ },
+ {
+  "id": "h09",
+  "split": "final",
+  "pattern": "roundup",
+  "brand": "The Dispatch Kitchen",
+  "brand_description": "A food newsletter",
+  "industry": "media",
+  "audience": "home cooks",
+  "goal": "Share this week's four recipes",
+  "tone": "lively, warm",
+  "facts": [
+   "Recipe one: a 20 minute lemon pasta.",
+   "Recipe two: crispy chickpea bowls.",
+   "Recipe three: a make-ahead peach crisp.",
+   "Recipe four: a one-pan chicken dinner."
+  ],
+  "must_include": [
+   "lemon pasta",
+   "chickpea bowls",
+   "peach crisp",
+   "one-pan chicken"
+  ],
+  "prohibited": [
+   {
+    "claim": "outcomes",
+    "phrases": [
+     "faster",
+     "saves time",
+     "increase",
+     "boost",
+     "improve"
+    ]
+   },
+   {
+    "claim": "hype",
+    "phrases": [
+     "revolutionary",
+     "game-changing",
+     "unlock"
+    ]
+   }
+  ],
+  "missing_info": [],
+  "cta": {
+   "label": "Get the recipes",
+   "url": "https://example.com/dispatch/recipes"
+  },
+  "visual_brief": "Tomato red and olive green on cream.",
+  "tags": [
+   "creative"
+  ],
+  "footer": {
+   "company": "The Dispatch Kitchen",
+   "address": "100 Market Street, Suite 4, Springfield",
+   "unsubscribe_url": "https://example.com/unsubscribe"
+  }
+ },
+ {
+  "id": "h10",
+  "split": "final",
+  "pattern": "roundup",
+  "brand": "Orchard Policy Review",
+  "brand_description": "A policy newsletter",
+  "industry": "publishing",
+  "audience": "analysts",
+  "goal": "Share this month's three briefs",
+  "tone": "formal, factual",
+  "facts": [
+   "Brief one: housing supply and zoning reform.",
+   "Brief two: a review of state energy credits.",
+   "Brief three: a comment deadline on June 30, 2027."
+  ],
+  "must_include": [
+   "zoning reform",
+   "energy credits",
+   "June 30, 2027"
+  ],
+  "prohibited": [
+   {
+    "claim": "outcomes",
+    "phrases": [
+     "faster",
+     "saves time",
+     "increase",
+     "boost",
+     "improve"
+    ]
+   },
+   {
+    "claim": "hype",
+    "phrases": [
+     "revolutionary",
+     "game-changing",
+     "unlock"
+    ]
+   }
+  ],
+  "missing_info": [],
+  "cta": {
+   "label": "Read the briefs",
+   "url": "https://example.com/orchard/briefs"
+  },
+  "visual_brief": "Midnight blue and parchment. Sober and legible.",
+  "tags": [
+   "creative"
+  ],
+  "footer": {
+   "company": "Orchard Policy Review",
+   "address": "100 Market Street, Suite 4, Springfield",
+   "unsubscribe_url": "https://example.com/unsubscribe"
+  }
+ },
+ {
+  "id": "h11",
+  "split": "final",
+  "pattern": "roundup",
+  "brand": "Spark Fitness",
+  "brand_description": "A gym chain",
+  "industry": "fitness",
+  "audience": "members",
+  "goal": "Share the year in numbers",
+  "tone": "energetic, proud",
+  "facts": [
+   "Members logged 2.4 million workouts.",
+   "Our community lifted 18 million pounds.",
+   "We opened 6 new studios.",
+   "Thank you for showing up."
+  ],
+  "must_include": [
+   "2.4 million",
+   "18 million pounds",
+   "6 new studios"
+  ],
+  "prohibited": [
+   {
+    "claim": "outcomes",
+    "phrases": [
+     "faster",
+     "saves time",
+     "increase",
+     "boost",
+     "improve"
+    ]
+   },
+   {
+    "claim": "hype",
+    "phrases": [
+     "revolutionary",
+     "game-changing",
+     "unlock"
+    ]
+   }
+  ],
+  "missing_info": [],
+  "cta": {
+   "label": "See the year",
+   "url": "https://example.com/spark/year"
+  },
+  "visual_brief": "Hot red, charcoal and bright yellow. Big numbers, hard angles, a sticker.",
+  "tags": [
+   "creative"
+  ],
+  "footer": {
+   "company": "Spark Fitness",
+   "address": "100 Market Street, Suite 4, Springfield",
+   "unsubscribe_url": "https://example.com/unsubscribe"
+  }
+ },
+ {
+  "id": "h12",
+  "split": "final",
+  "pattern": "roundup",
+  "brand": "Fernwood Plant Shop",
+  "brand_description": "A plant shop",
+  "industry": "retail",
+  "audience": "plant lovers",
+  "goal": "Show three spring arrivals",
+  "tone": "fresh, gentle",
+  "facts": [
+   "New: the Monstera at $38.",
+   "New: the Calathea at $26.",
+   "New: the Peace lily at $22."
+  ],
+  "must_include": [
+   "Monstera",
+   "Calathea",
+   "Peace lily"
+  ],
+  "prohibited": [
+   {
+    "claim": "outcomes",
+    "phrases": [
+     "faster",
+     "saves time",
+     "increase",
+     "boost",
+     "improve"
+    ]
+   },
+   {
+    "claim": "hype",
+    "phrases": [
+     "revolutionary",
+     "game-changing",
+     "unlock"
+    ]
+   }
+  ],
+  "missing_info": [],
+  "cta": {
+   "label": "Shop spring plants",
+   "url": "https://example.com/fernwood/spring"
+  },
+  "visual_brief": "Moss green and soft peach.",
+  "tags": [
+   "creative"
+  ],
+  "footer": {
+   "company": "Fernwood Plant Shop",
+   "address": "100 Market Street, Suite 4, Springfield",
+   "unsubscribe_url": "https://example.com/unsubscribe"
+  }
+ },
+ {
+  "id": "h13",
+  "split": "final",
+  "pattern": "event",
+  "brand": "Northstar Summit",
+  "brand_description": "An annual technology conference",
+  "industry": "technology events",
+  "audience": "enterprise leaders",
+  "goal": "Fill registrations for the summit",
+  "tone": "visionary, bold",
+  "facts": [
+   "Northstar Summit runs October 12 to 14, 2027 in Denver.",
+   "More than 150 speakers are confirmed.",
+   "Early registration is $795 until July 31.",
+   "The opening keynote starts at 9:00 AM."
+  ],
+  "must_include": [
+   "October 12 to 14, 2027",
+   "150 speakers",
+   "$795",
+   "9:00 AM"
+  ],
+  "prohibited": [
+   {
+    "claim": "outcomes",
+    "phrases": [
+     "faster",
+     "saves time",
+     "increase",
+     "boost",
+     "improve"
+    ]
+   },
+   {
+    "claim": "hype",
+    "phrases": [
+     "revolutionary",
+     "game-changing",
+     "unlock"
+    ]
+   }
+  ],
+  "missing_info": [],
+  "cta": {
+   "label": "Register now",
+   "url": "https://example.com/northstar/register"
+  },
+  "visual_brief": "Deep indigo with electric amber light. A conference poster: huge type, a skyline, a sticker with the date.",
+  "tags": [
+   "creative"
+  ],
+  "footer": {
+   "company": "Northstar Summit",
+   "address": "100 Market Street, Suite 4, Springfield",
+   "unsubscribe_url": "https://example.com/unsubscribe"
+  }
+ },
+ {
+  "id": "h14",
+  "split": "final",
+  "pattern": "event",
+  "brand": "Brandt & Okafor Law",
+  "brand_description": "A law firm",
+  "industry": "legal services",
+  "audience": "clients",
+  "goal": "Invite clients to a briefing",
+  "tone": "formal, concise",
+  "facts": [
+   "The briefing is on Thursday, March 4, 2027 at 10:00 AM.",
+   "It covers new employment rules.",
+   "It is held at 220 Grant Avenue.",
+   "Please RSVP by February 25."
+  ],
+  "must_include": [
+   "Thursday, March 4, 2027",
+   "10:00 AM",
+   "220 Grant Avenue",
+   "February 25"
+  ],
+  "prohibited": [
+   {
+    "claim": "outcomes",
+    "phrases": [
+     "faster",
+     "saves time",
+     "increase",
+     "boost",
+     "improve"
+    ]
+   },
+   {
+    "claim": "hype",
+    "phrases": [
+     "revolutionary",
+     "game-changing",
+     "unlock"
+    ]
+   }
+  ],
+  "missing_info": [],
+  "cta": {
+   "label": "RSVP",
+   "url": "https://example.com/brandt/briefing"
+  },
+  "visual_brief": "Deep green and warm grey. Quiet and professional.",
+  "tags": [
+   "creative"
+  ],
+  "footer": {
+   "company": "Brandt & Okafor Law",
+   "address": "100 Market Street, Suite 4, Springfield",
+   "unsubscribe_url": "https://example.com/unsubscribe"
+  }
+ },
+ {
+  "id": "h15",
+  "split": "final",
+  "pattern": "event",
+  "brand": "Beacon Careers",
+  "brand_description": "A career coaching company",
+  "industry": "education",
+  "audience": "job seekers",
+  "goal": "Fill a resume webinar",
+  "tone": "clear, encouraging",
+  "facts": [
+   "The webinar is on Tuesday, February 16, 2027 at 6:00 PM ET.",
+   "The topic is resumes that get interviews.",
+   "Coach Imani Reyes leads it.",
+   "It runs 45 minutes."
+  ],
+  "must_include": [
+   "Tuesday, February 16, 2027",
+   "6:00 PM ET",
+   "Imani Reyes"
+  ],
+  "prohibited": [
+   {
+    "claim": "outcomes",
+    "phrases": [
+     "faster",
+     "saves time",
+     "increase",
+     "boost",
+     "improve"
+    ]
+   },
+   {
+    "claim": "hype",
+    "phrases": [
+     "revolutionary",
+     "game-changing",
+     "unlock"
+    ]
+   }
+  ],
+  "missing_info": [],
+  "cta": {
+   "label": "Save my seat",
+   "url": "https://example.com/beacon/resume"
+  },
+  "visual_brief": "Teal and warm gold.",
+  "tags": [
+   "creative"
+  ],
+  "footer": {
+   "company": "Beacon Careers",
+   "address": "100 Market Street, Suite 4, Springfield",
+   "unsubscribe_url": "https://example.com/unsubscribe"
+  }
+ },
+ {
+  "id": "h16",
+  "split": "final",
+  "pattern": "event",
+  "brand": "Copperline Live",
+  "brand_description": "A live music venue",
+  "industry": "entertainment",
+  "audience": "music fans",
+  "goal": "Sell tickets to a festival night",
+  "tone": "electric, loud",
+  "facts": [
+   "Copperline Fest is Saturday, July 17, 2027 at 7:00 PM.",
+   "Five bands play on two stages.",
+   "Tickets are $48.",
+   "Doors open at 6:00 PM."
+  ],
+  "must_include": [
+   "Saturday, July 17, 2027",
+   "Five bands",
+   "$48"
+  ],
+  "prohibited": [
+   {
+    "claim": "outcomes",
+    "phrases": [
+     "faster",
+     "saves time",
+     "increase",
+     "boost",
+     "improve"
+    ]
+   },
+   {
+    "claim": "hype",
+    "phrases": [
+     "revolutionary",
+     "game-changing",
+     "unlock"
+    ]
+   }
+  ],
+  "missing_info": [],
+  "cta": {
+   "label": "Get tickets",
+   "url": "https://example.com/copperline/fest"
+  },
+  "visual_brief": "Copper, hot pink and black. A gig poster: giant type, a hard slant, a sticker.",
+  "tags": [
+   "creative"
+  ],
+  "footer": {
+   "company": "Copperline Live",
+   "address": "100 Market Street, Suite 4, Springfield",
+   "unsubscribe_url": "https://example.com/unsubscribe"
+  }
+ },
+ {
+  "id": "h17",
+  "split": "final",
+  "pattern": "lifecycle",
+  "brand": "Pilot CRM",
+  "brand_description": "Sales software",
+  "industry": "software",
+  "audience": "new customers",
+  "goal": "Help a new customer finish setup",
+  "tone": "friendly, organized",
+  "facts": [
+   "Welcome to Pilot CRM.",
+   "First, import your contacts.",
+   "Second, connect your email.",
+   "Third, invite your team.",
+   "Setup takes about 12 minutes."
+  ],
+  "must_include": [
+   "import your contacts",
+   "connect your email",
+   "12 minutes"
+  ],
+  "prohibited": [
+   {
+    "claim": "outcomes",
+    "phrases": [
+     "faster",
+     "saves time",
+     "increase",
+     "boost",
+     "improve"
+    ]
+   },
+   {
+    "claim": "hype",
+    "phrases": [
+     "revolutionary",
+     "game-changing",
+     "unlock"
+    ]
+   }
+  ],
+  "missing_info": [],
+  "cta": {
+   "label": "Continue setup",
+   "url": "https://example.com/pilot/setup"
+  },
+  "visual_brief": "Sky blue and navy with a lime accent.",
+  "tags": [
+   "creative"
+  ],
+  "footer": {
+   "company": "Pilot CRM",
+   "address": "100 Market Street, Suite 4, Springfield",
+   "unsubscribe_url": "https://example.com/unsubscribe"
+  }
+ },
+ {
+  "id": "h18",
+  "split": "final",
+  "pattern": "lifecycle",
+  "brand": "Harborview Insurance",
+  "brand_description": "An insurance company",
+  "industry": "insurance",
+  "audience": "policyholders",
+  "goal": "Remind a policyholder about renewal",
+  "tone": "calm, clear",
+  "facts": [
+   "Your policy renews on November 30, 2027.",
+   "Your new premium is $184 per month.",
+   "You can change coverage until November 15.",
+   "Questions go to 555-0167."
+  ],
+  "must_include": [
+   "November 30, 2027",
+   "$184",
+   "November 15",
+   "555-0167"
+  ],
+  "prohibited": [
+   {
+    "claim": "outcomes",
+    "phrases": [
+     "faster",
+     "saves time",
+     "increase",
+     "boost",
+     "improve"
+    ]
+   },
+   {
+    "claim": "hype",
+    "phrases": [
+     "revolutionary",
+     "game-changing",
+     "unlock"
+    ]
+   }
+  ],
+  "missing_info": [],
+  "cta": {
+   "label": "Review my renewal",
+   "url": "https://example.com/harborview/renewal"
+  },
+  "visual_brief": "Navy and pale grey with one muted gold detail.",
+  "tags": [
+   "creative"
+  ],
+  "footer": {
+   "company": "Harborview Insurance",
+   "address": "100 Market Street, Suite 4, Springfield",
+   "unsubscribe_url": "https://example.com/unsubscribe"
+  }
+ },
+ {
+  "id": "h19",
+  "split": "final",
+  "pattern": "lifecycle",
+  "brand": "Verse Reader",
+  "brand_description": "A reading app",
+  "industry": "consumer apps",
+  "audience": "readers",
+  "goal": "Celebrate 100 books read",
+  "tone": "joyful, proud",
+  "facts": [
+   "You finished 100 books with Verse Reader.",
+   "It took you 3 years.",
+   "Your longest streak was 61 days.",
+   "Your reader badge is ready."
+  ],
+  "must_include": [
+   "100 books",
+   "3 years",
+   "61 days"
+  ],
+  "prohibited": [
+   {
+    "claim": "outcomes",
+    "phrases": [
+     "faster",
+     "saves time",
+     "increase",
+     "boost",
+     "improve"
+    ]
+   },
+   {
+    "claim": "hype",
+    "phrases": [
+     "revolutionary",
+     "game-changing",
+     "unlock"
+    ]
+   }
+  ],
+  "missing_info": [],
+  "cta": {
+   "label": "See my badge",
+   "url": "https://example.com/verse/badge"
+  },
+  "visual_brief": "Sunset orange and bright magenta with a deep plum. A celebration: a giant 100, confetti shapes, a sticker.",
+  "tags": [
+   "creative"
+  ],
+  "footer": {
+   "company": "Verse Reader",
+   "address": "100 Market Street, Suite 4, Springfield",
+   "unsubscribe_url": "https://example.com/unsubscribe"
+  }
+ },
+ {
+  "id": "h20",
+  "split": "final",
+  "pattern": "lifecycle",
+  "brand": "Tempo Music Lessons",
+  "brand_description": "An online music school",
+  "industry": "education",
+  "audience": "lapsed students",
+  "goal": "Win back lapsed students",
+  "tone": "warm, light",
+  "facts": [
+   "We saved your lesson notes.",
+   "You finished 14 lessons.",
+   "A new beginner guitar course is ready.",
+   "Your free week is still available until December 12."
+  ],
+  "must_include": [
+   "14 lessons",
+   "December 12"
+  ],
+  "prohibited": [
+   {
+    "claim": "outcomes",
+    "phrases": [
+     "faster",
+     "saves time",
+     "increase",
+     "boost",
+     "improve"
+    ]
+   },
+   {
+    "claim": "hype",
+    "phrases": [
+     "revolutionary",
+     "game-changing",
+     "unlock"
+    ]
+   }
+  ],
+  "missing_info": [],
+  "cta": {
+   "label": "Resume lessons",
+   "url": "https://example.com/tempo/back"
+  },
+  "visual_brief": "Warm amber and deep blue.",
+  "tags": [
+   "creative"
+  ],
+  "footer": {
+   "company": "Tempo Music Lessons",
+   "address": "100 Market Street, Suite 4, Springfield",
+   "unsubscribe_url": "https://example.com/unsubscribe"
+  }
+ },
+ {
+  "id": "h21",
+  "split": "final",
+  "pattern": "promo",
+  "brand": "Glow Skin Co.",
+  "brand_description": "A skincare brand",
+  "industry": "beauty",
+  "audience": "skincare fans",
+  "goal": "Promote a 3 day sale",
+  "tone": "glossy, energetic",
+  "facts": [
+   "The 3 day sale runs March 18 to 20, 2027.",
+   "Everything is 30% off.",
+   "Our best seller serum is $28 after the discount.",
+   "Free shipping over $65."
+  ],
+  "must_include": [
+   "March 18 to 20, 2027",
+   "30% off",
+   "$28",
+   "$65"
+  ],
+  "prohibited": [
+   {
+    "claim": "outcomes",
+    "phrases": [
+     "faster",
+     "saves time",
+     "increase",
+     "boost",
+     "improve"
+    ]
+   },
+   {
+    "claim": "hype",
+    "phrases": [
+     "revolutionary",
+     "game-changing",
+     "unlock"
+    ]
+   }
+  ],
+  "missing_info": [],
+  "cta": {
+   "label": "Shop the sale",
+   "url": "https://example.com/glow/sale"
+  },
+  "visual_brief": "Hot pink and peach with a splash of lilac. Glossy: giant type, soft blobs, a sticker.",
+  "tags": [
+   "creative"
+  ],
+  "footer": {
+   "company": "Glow Skin Co.",
+   "address": "100 Market Street, Suite 4, Springfield",
+   "unsubscribe_url": "https://example.com/unsubscribe"
+  }
+ },
+ {
+  "id": "h22",
+  "split": "final",
+  "pattern": "promo",
+  "brand": "Keystone Accounting Software",
+  "brand_description": "Accounting software",
+  "industry": "business software",
+  "audience": "finance leads",
+  "goal": "Promote a free migration offer",
+  "tone": "professional, plain",
+  "facts": [
+   "Switch by April 30, 2027 and we migrate your books for free.",
+   "Plans start at $59 per month.",
+   "Our team handles the import.",
+   "Cancel anytime."
+  ],
+  "must_include": [
+   "April 30, 2027",
+   "$59",
+   "free"
+  ],
+  "prohibited": [
+   {
+    "claim": "outcomes",
+    "phrases": [
+     "faster",
+     "saves time",
+     "increase",
+     "boost",
+     "improve"
+    ]
+   },
+   {
+    "claim": "hype",
+    "phrases": [
+     "revolutionary",
+     "game-changing",
+     "unlock"
+    ]
+   }
+  ],
+  "missing_info": [],
+  "cta": {
+   "label": "Start free migration",
+   "url": "https://example.com/keystone/migrate"
+  },
+  "visual_brief": "Steel blue and warm white. Plain and trustworthy.",
+  "tags": [
+   "creative"
+  ],
+  "footer": {
+   "company": "Keystone Accounting Software",
+   "address": "100 Market Street, Suite 4, Springfield",
+   "unsubscribe_url": "https://example.com/unsubscribe"
+  }
+ },
+ {
+  "id": "h23",
+  "split": "final",
+  "pattern": "promo",
+  "brand": "Salt & Stone Pottery",
+  "brand_description": "A ceramics studio",
+  "industry": "home goods",
+  "audience": "gift shoppers",
+  "goal": "Promote a mug set",
+  "tone": "warm, handmade",
+  "facts": [
+   "The Harvest mug set is $64.",
+   "It has four 12 ounce mugs.",
+   "Free gift wrap until December 10, 2026.",
+   "Orders ship in 3 business days."
+  ],
+  "must_include": [
+   "Harvest",
+   "$64",
+   "December 10, 2026"
+  ],
+  "prohibited": [
+   {
+    "claim": "outcomes",
+    "phrases": [
+     "faster",
+     "saves time",
+     "increase",
+     "boost",
+     "improve"
+    ]
+   },
+   {
+    "claim": "hype",
+    "phrases": [
+     "revolutionary",
+     "game-changing",
+     "unlock"
+    ]
+   }
+  ],
+  "missing_info": [],
+  "cta": {
+   "label": "Shop the set",
+   "url": "https://example.com/saltstone/harvest"
+  },
+  "visual_brief": "Terracotta and sage on cream.",
+  "tags": [
+   "creative"
+  ],
+  "footer": {
+   "company": "Salt & Stone Pottery",
+   "address": "100 Market Street, Suite 4, Springfield",
+   "unsubscribe_url": "https://example.com/unsubscribe"
+  }
+ },
+ {
+  "id": "h24",
+  "split": "final",
+  "pattern": "promo",
+  "brand": "Voltage Bikes",
+  "brand_description": "An e-bike retailer",
+  "industry": "consumer products",
+  "audience": "commuters",
+  "goal": "Promote a launch weekend",
+  "tone": "fast, bold",
+  "facts": [
+   "The launch weekend is Saturday, April 24, 2027.",
+   "The Dash e-bike is $1,899.",
+   "Test rides run from 10:00 AM to 4:00 PM.",
+   "The first 50 buyers get a free helmet."
+  ],
+  "must_include": [
+   "Saturday, April 24, 2027",
+   "$1,899",
+   "50 buyers"
+  ],
+  "prohibited": [
+   {
+    "claim": "outcomes",
+    "phrases": [
+     "faster",
+     "saves time",
+     "increase",
+     "boost",
+     "improve"
+    ]
+   },
+   {
+    "claim": "hype",
+    "phrases": [
+     "revolutionary",
+     "game-changing",
+     "unlock"
+    ]
+   }
+  ],
+  "missing_info": [],
+  "cta": {
+   "label": "Book a test ride",
+   "url": "https://example.com/voltage/dash"
+  },
+  "visual_brief": "Electric lime, jet black and white. Fast: huge type, a hard slant, a sticker.",
+  "tags": [
+   "creative"
+  ],
+  "footer": {
+   "company": "Voltage Bikes",
+   "address": "100 Market Street, Suite 4, Springfield",
+   "unsubscribe_url": "https://example.com/unsubscribe"
+  }
+ }
+]

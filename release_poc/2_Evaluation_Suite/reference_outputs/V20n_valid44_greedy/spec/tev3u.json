@@ -1,0 +1,50 @@
+{
+ "pattern": "event",
+ "subject": "Kestrel Monthly Meetup: May 19, 2027",
+ "preheader": "In person at Room 214, Alder Hall, Boulder, or online.",
+ "theme": {
+  "primary": "#d64933",
+  "accent": "#fcd34d",
+  "page": "dark",
+  "surface": "white",
+  "font": "serif_headline",
+  "density": "comfortable",
+  "corners": "soft",
+  "button": "pill",
+  "align": "left"
+ },
+ "sections": [
+  {
+   "type": "hero",
+   "variant": "band",
+   "eyebrow": "Kestrel Monthly Meetup",
+   "headline": "In person at Room 214, Alder Hall, Boulder, or online",
+   "headline_em": "Room 214, Alder Hall, Boulder",
+   "em_style": "color",
+   "sub": "Wednesday, May 19, 2027, 6:30 PM to 8:30 PM Mountain.",
+   "button": true,
+   "edge": "slant"
+  },
+  {
+   "type": "cards",
+   "cols": 2,
+   "items": [
+    {
+     "title": "Detection Engineering Without a SIEM",
+     "body": "By Priya Natarajan"
+    },
+    {
+     "title": "Lessons From Three Tabletop Exercises",
+     "body": "By Owen Briggs"
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "body": "Pizza is provided for in-person attendees."
+  }
+ ],
+ "cta": {
+  "primary": "Save your spot"
+ }
+}

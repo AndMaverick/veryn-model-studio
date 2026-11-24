@@ -1,0 +1,45 @@
+{
+ "pattern": "lifecycle",
+ "subject": "Three documents are still needed for your 2026 return",
+ "preheader": "Form W-2, 1099-NEC and 1098 are required.",
+ "theme": {
+  "primary": "#4b7099",
+  "accent": "#f97316",
+  "page": "light",
+  "surface": "white",
+  "font": "serif_headline",
+  "density": "comfortable",
+  "corners": "soft",
+  "button": "solid",
+  "align": "left"
+ },
+ "sections": [
+  {
+   "type": "hero",
+   "variant": "minimal",
+   "headline": "We still need three documents to start your 2026 return",
+   "eyebrow": "Your account"
+  },
+  {
+   "type": "steps",
+   "heading": "What to do",
+   "items": [
+    {
+     "title": "Get the forms",
+     "body": "Form W-2 from each employer, Form 1099-NEC for contract work, and Form 1098 for mortgage interest."
+    },
+    {
+     "title": "Upload by February 18, 2027",
+     "body": "Upload them on the Documents page."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "body": "Your preparer is Dana Whitfield."
+  }
+ ],
+ "cta": {
+  "primary": "Upload documents"
+ }
+}

@@ -1,0 +1,47 @@
+{
+ "pattern": "lifecycle",
+ "subject": "Welcome to Pilot CRM: three steps",
+ "preheader": "Setup takes about 12 minutes.",
+ "theme": {
+  "primary": "#0369a1",
+  "accent": "#9be22b",
+  "page": "light",
+  "surface": "white",
+  "font": "serif_headline",
+  "density": "comfortable",
+  "corners": "soft",
+  "button": "pill",
+  "align": "left"
+ },
+ "sections": [
+  {
+   "type": "hero",
+   "variant": "minimal",
+   "headline": "Welcome to Pilot CRM",
+   "eyebrow": "Getting started"
+  },
+  {
+   "type": "steps",
+   "heading": "Three steps",
+   "items": [
+    {
+     "title": "Import your contacts"
+    },
+    {
+     "title": "Connect your email"
+    },
+    {
+     "title": "Invite your team"
+    }
+   ]
+  },
+  {
+   "type": "callout",
+   "tone": "info",
+   "text": "Setup takes about 12 minutes."
+  }
+ ],
+ "cta": {
+  "primary": "Continue setup"
+ }
+}

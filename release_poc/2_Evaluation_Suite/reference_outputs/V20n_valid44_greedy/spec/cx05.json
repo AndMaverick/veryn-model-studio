@@ -1,0 +1,77 @@
+{
+ "pattern": "roundup",
+ "subject": "Highlights from the autumn meetup",
+ "preheader": "A main talk, a live demo, a panel and a lightning round.",
+ "theme": {
+  "primary": "#3b32a8",
+  "accent": "#a3b18a",
+  "page": "light",
+  "surface": "white",
+  "font": "serif_headline",
+  "density": "comfortable",
+  "corners": "soft",
+  "button": "pill",
+  "align": "left"
+ },
+ "sections": [
+  {
+   "type": "hero",
+   "variant": "minimal",
+   "headline": "Highlights from the autumn meetup",
+   "eyebrow": "Recap",
+   "headline_em": "autumn meetup",
+   "em_style": "color"
+  },
+  {
+   "type": "tiles",
+   "heading": "Four sessions",
+   "items": [
+    {
+     "art": "riso",
+     "shape": "circle",
+     "caption": "Main talk"
+    },
+    {
+     "art": "riso",
+     "shape": "circle",
+     "caption": "Live demo"
+    },
+    {
+     "art": "riso",
+     "shape": "circle",
+     "caption": "Panel"
+    },
+    {
+     "art": "riso",
+     "shape": "circle",
+     "caption": "Lightning round"
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "heading": "From the slides",
+   "items": [
+    "Slides from the main talk are on the community page",
+    "The live demo recording is available now",
+    "The panel discussed incident reviews",
+    "The lightning round had five short talks"
+   ]
+  },
+  {
+   "type": "logos",
+   "heading": "Thanks to our hosts",
+   "items": [
+    {
+     "name": "Brightwave"
+    },
+    {
+     "name": "Kestrel Labs"
+    }
+   ]
+  }
+ ],
+ "cta": {
+  "primary": "Watch the highlights"
+ }
+}

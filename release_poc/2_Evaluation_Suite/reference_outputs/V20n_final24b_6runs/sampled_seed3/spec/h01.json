@@ -1,0 +1,40 @@
+{
+ "pattern": "notice",
+ "subject": "A new two-step login check starts May 17",
+ "preheader": "You will confirm sign-ins with a code sent to your phone.",
+ "theme": {
+  "primary": "#33363b",
+  "accent": "#38bdf8",
+  "page": "light",
+  "surface": "white",
+  "font": "serif_headline",
+  "density": "comfortable",
+  "corners": "square",
+  "button": "solid",
+  "align": "left"
+ },
+ "sections": [
+  {
+   "type": "hero",
+   "variant": "minimal",
+   "headline": "A new two-step login check starts on May 17, 2027",
+   "eyebrow": "Update"
+  },
+  {
+   "type": "list",
+   "heading": "What happens",
+   "items": [
+    "You will confirm sign-ins with a code sent to your phone",
+    "The check takes about 20 seconds"
+   ]
+  },
+  {
+   "type": "text",
+   "heading": "Questions",
+   "body": "Questions go to 555-0142."
+  }
+ ],
+ "cta": {
+  "primary": "Set up the check"
+ }
+}

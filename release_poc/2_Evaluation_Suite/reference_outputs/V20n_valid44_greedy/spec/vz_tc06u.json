@@ -1,0 +1,52 @@
+{
+ "pattern": "roundup",
+ "subject": "Share course completions by track",
+ "preheader": "Safety 95, Onboarding 70, Tools 48.",
+ "theme": {
+  "primary": "#1d4ed8",
+  "accent": "#93c5fd",
+  "page": "light",
+  "surface": "white",
+  "font": "serif_headline",
+  "density": "comfortable",
+  "corners": "soft",
+  "button": "outline",
+  "align": "left"
+ },
+ "sections": [
+  {
+   "type": "hero",
+   "variant": "minimal",
+   "headline": "Share course completions by track",
+   "eyebrow": "Term update",
+   "headline_em": "track",
+   "em_style": "color"
+  },
+  {
+   "type": "mock",
+   "kind": "chart",
+   "title": "Completions this term",
+   "rows": [
+    {
+     "label": "Safety",
+     "state": "95"
+    },
+    {
+     "label": "Onboarding",
+     "state": "70"
+    },
+    {
+     "label": "Tools",
+     "state": "48"
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "body": "Counts cover the term ending in June. Completion lists can be exported. Exports are included in every plan."
+  }
+ ],
+ "cta": {
+  "primary": "Export the list"
+ }
+}

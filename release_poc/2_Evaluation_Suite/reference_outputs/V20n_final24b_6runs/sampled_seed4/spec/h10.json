@@ -1,0 +1,38 @@
+{
+ "pattern": "roundup",
+ "subject": "Three briefs for this month",
+ "preheader": "Housing supply, energy credits and a comment deadline on June 30, 2027.",
+ "theme": {
+  "primary": "#14214a",
+  "accent": "#efe3c7",
+  "page": "light",
+  "surface": "white",
+  "font": "editorial",
+  "density": "comfortable",
+  "corners": "square",
+  "button": "solid",
+  "align": "left"
+ },
+ "sections": [
+  {
+   "type": "hero",
+   "variant": "minimal",
+   "headline": "This month in Orchard",
+   "eyebrow": "Brief",
+   "headline_em": "Orchard",
+   "em_style": "color"
+  },
+  {
+   "type": "list",
+   "heading": "Three briefs",
+   "items": [
+    "Housing supply and zoning reform",
+    "A review of state energy credits",
+    "A comment deadline on June 30, 2027"
+   ]
+  }
+ ],
+ "cta": {
+  "primary": "Read the briefs"
+ }
+}

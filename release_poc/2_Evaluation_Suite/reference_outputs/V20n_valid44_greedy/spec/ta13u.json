@@ -1,0 +1,59 @@
+{
+ "pattern": "announcement",
+ "subject": "Receipt matching now in Hollis Expense",
+ "preheader": "Matches are suggested and employees confirm them.",
+ "theme": {
+  "primary": "#9a3412",
+  "accent": "#9caf88",
+  "page": "light",
+  "surface": "white",
+  "font": "serif_headline",
+  "density": "comfortable",
+  "corners": "soft",
+  "button": "pill",
+  "align": "left"
+ },
+ "sections": [
+  {
+   "type": "hero",
+   "variant": "split",
+   "headline": "Receipts now match card transactions",
+   "sub": "Hollis Expense now matches receipts to card transactions.",
+   "image": {
+    "art": "bauhaus",
+    "shape": "blob",
+    "alt": "",
+    "side": "right"
+   },
+   "button": false,
+   "edge": "curve",
+   "eyebrow": "New in Hollis Expense",
+   "headline_em": "card transactions",
+   "em_style": "color"
+  },
+  {
+   "type": "cards",
+   "cols": 2,
+   "items": [
+    {
+     "title": "Suggested",
+     "body": "Matches are suggested and employees confirm them.",
+     "label": "Step 1"
+    },
+    {
+     "title": "In the inbox",
+     "body": "Unmatched receipts stay in an inbox.",
+     "label": "Step 2"
+    }
+   ]
+  },
+  {
+   "type": "callout",
+   "tone": "info",
+   "text": "Receipt matching is available on Growth plans."
+  }
+ ],
+ "cta": {
+  "primary": "Turn on receipt matching"
+ }
+}

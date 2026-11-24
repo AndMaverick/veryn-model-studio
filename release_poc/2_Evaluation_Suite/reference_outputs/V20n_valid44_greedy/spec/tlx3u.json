@@ -1,0 +1,48 @@
+{
+ "pattern": "lifecycle",
+ "subject": "Your Intro to Watercolor course reaches 100 learners",
+ "preheader": "Two ideas and a caution on claims.",
+ "theme": {
+  "primary": "#c01d34",
+  "accent": "#fde68a",
+  "page": "light",
+  "surface": "white",
+  "font": "serif_headline",
+  "density": "comfortable",
+  "corners": "square",
+  "button": "solid",
+  "align": "left"
+ },
+ "sections": [
+  {
+   "type": "hero",
+   "variant": "minimal",
+   "headline": "Your course has reached 100 learners",
+   "eyebrow": "Milestone",
+   "headline_em": "100 learners",
+   "em_style": "color"
+  },
+  {
+   "type": "cards",
+   "cols": 2,
+   "items": [
+    {
+     "title": "Add a bonus lesson",
+     "body": ""
+    },
+    {
+     "title": "Send a welcome message",
+     "body": "Learner messages can be scheduled from the Messages tab."
+    }
+   ]
+  },
+  {
+   "type": "callout",
+   "tone": "warn",
+   "text": "Learner messages can be scheduled from the Messages tab."
+  }
+ ],
+ "cta": {
+  "primary": "Open your course"
+ }
+}

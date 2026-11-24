@@ -1,0 +1,47 @@
+{
+ "pattern": "notice",
+ "subject": "Fastener lead times change on January 11, 2027",
+ "preheader": "Standard lead time is now 5 business days.",
+ "theme": {
+  "primary": "#0f172a",
+  "accent": "#f5f6fa",
+  "page": "light",
+  "surface": "white",
+  "font": "serif_headline",
+  "density": "comfortable",
+  "corners": "square",
+  "button": "solid",
+  "align": "left"
+ },
+ "sections": [
+  {
+   "type": "hero",
+   "variant": "minimal",
+   "headline": "We are revising our lead time policy",
+   "eyebrow": "Please note",
+   "headline_em": "lead time policy",
+   "em_style": "color"
+  },
+  {
+   "type": "stats",
+   "items": [
+    {
+     "value": "5",
+     "label": "business days for fasteners"
+    },
+    {
+     "value": "$45",
+     "label": "rush order fee"
+    }
+   ]
+  },
+  {
+   "type": "callout",
+   "tone": "info",
+   "text": "The change takes effect January 11, 2027. Contact your account manager for contract terms."
+  }
+ ],
+ "cta": {
+  "primary": "View lead times"
+ }
+}

@@ -1,0 +1,40 @@
+{
+ "pattern": "announcement",
+ "subject": "Shared team calendars are now live",
+ "preheader": "Sync with Google and Outlook.",
+ "theme": {
+  "primary": "#1f4fb8",
+  "accent": "#ff7f6e",
+  "page": "light",
+  "surface": "white",
+  "font": "serif_headline",
+  "density": "comfortable",
+  "corners": "square",
+  "button": "outline",
+  "align": "left"
+ },
+ "sections": [
+  {
+   "type": "hero",
+   "variant": "type",
+   "headline": "Shared team calendars",
+   "eyebrow": "Now live",
+   "headline_em": "Shared team calendars",
+   "em_style": "color",
+   "scale": "display",
+   "edge": "slant"
+  },
+  {
+   "type": "list",
+   "heading": "What is new",
+   "items": [
+    "They sync with Google and Outlook",
+    "Calendars are free on every plan",
+    "Setup takes about 3 minutes"
+   ]
+  }
+ ],
+ "cta": {
+  "primary": "Try team calendars"
+ }
+}

@@ -1,0 +1,40 @@
+{
+ "pattern": "notice",
+ "subject": "Our terms of service update takes effect on July 20, 2027",
+ "preheader": "Data export is now available on every plan.",
+ "theme": {
+  "primary": "#4b5563",
+  "accent": "#f46b49",
+  "page": "light",
+  "surface": "white",
+  "font": "serif_headline",
+  "density": "comfortable",
+  "corners": "soft",
+  "button": "outline",
+  "align": "left"
+ },
+ "sections": [
+  {
+   "type": "hero",
+   "variant": "minimal",
+   "headline": "Our terms of service update takes effect on July 20, 2027",
+   "eyebrow": "Update"
+  },
+  {
+   "type": "list",
+   "heading": "What changes",
+   "items": [
+    "Data export is now available on every plan",
+    "You can read the changes online"
+   ]
+  },
+  {
+   "type": "text",
+   "heading": "No action is needed",
+   "body": "No action is needed."
+  }
+ ],
+ "cta": {
+  "primary": "Read the changes"
+ }
+}

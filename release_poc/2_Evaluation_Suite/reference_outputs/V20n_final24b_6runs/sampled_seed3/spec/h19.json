@@ -1,0 +1,56 @@
+{
+ "pattern": "lifecycle",
+ "subject": "100 books with Verse Reader",
+ "preheader": "It took you 3 years.",
+ "theme": {
+  "primary": "#f97316",
+  "accent": "#db2777",
+  "page": "light",
+  "surface": "white",
+  "font": "serif_headline",
+  "density": "comfortable",
+  "corners": "soft",
+  "button": "pill",
+  "align": "center"
+ },
+ "sections": [
+  {
+   "type": "hero",
+   "variant": "stat2",
+   "headline": "100 books",
+   "stat": {
+    "value": "100",
+    "label": "books read"
+   },
+   "bg": "primary",
+   "edge": "wave",
+   "image": {
+    "art": "aurora",
+    "shape": "plain",
+    "alt": "Decorative layered background"
+   },
+   "eyebrow": "Your account"
+  },
+  {
+   "type": "stats",
+   "items": [
+    {
+     "value": "3",
+     "label": "years"
+    },
+    {
+     "value": "61",
+     "label": "days on your longest streak"
+    }
+   ]
+  },
+  {
+   "type": "callout",
+   "tone": "good",
+   "text": "Your reader badge is ready."
+  }
+ ],
+ "cta": {
+  "primary": "See my badge"
+ }
+}

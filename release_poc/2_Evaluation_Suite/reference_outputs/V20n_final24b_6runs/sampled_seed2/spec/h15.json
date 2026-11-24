@@ -1,0 +1,45 @@
+{
+ "pattern": "event",
+ "subject": "A resume webinar on February 16, 2027",
+ "preheader": "Imani Reyes leads a 45 minute session on resumes that get interviews.",
+ "theme": {
+  "primary": "#1453a0",
+  "accent": "#fde68a",
+  "page": "warm",
+  "surface": "white",
+  "font": "serif_headline",
+  "density": "comfortable",
+  "corners": "round",
+  "button": "pill",
+  "align": "left"
+ },
+ "sections": [
+  {
+   "type": "hero",
+   "variant": "split",
+   "eyebrow": "Webinar",
+   "headline": "Resumes that get interviews",
+   "headline_em": "get interviews",
+   "em_style": "underline",
+   "sub": "Tuesday, February 16, 2027 at 6:00 PM ET.",
+   "button": true,
+   "image": {
+    "art": "aurora",
+    "shape": "circle",
+    "side": "right",
+    "alt": ""
+   },
+   "edge": "slant"
+  },
+  {
+   "type": "event",
+   "date": "Tuesday, February 16, 2027",
+   "time": "6:00 PM ET",
+   "format": "45 minutes",
+   "speaker": "Coach Imani Reyes"
+  }
+ ],
+ "cta": {
+  "primary": "Save my seat"
+ }
+}

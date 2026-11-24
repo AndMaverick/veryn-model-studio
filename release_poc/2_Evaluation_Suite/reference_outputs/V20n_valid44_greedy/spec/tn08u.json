@@ -1,0 +1,39 @@
+{
+ "pattern": "announcement",
+ "subject": "Password reset links expire after 30 minutes from January 18, 2027",
+ "preheader": "Links were previously set to expire after 24 hours.",
+ "theme": {
+  "primary": "#33363b",
+  "accent": "#f59e0b",
+  "page": "light",
+  "surface": "white",
+  "font": "serif_headline",
+  "density": "comfortable",
+  "corners": "square",
+  "button": "solid",
+  "align": "left"
+ },
+ "sections": [
+  {
+   "type": "hero",
+   "variant": "minimal",
+   "headline": "Password reset links expire after 30 minutes",
+   "eyebrow": "Update",
+   "headline_em": "30 minutes",
+   "em_style": "color"
+  },
+  {
+   "type": "list",
+   "heading": "What changes",
+   "items": [
+    "From January 18, 2027, password reset links expire after 30 minutes",
+    "Currently links expire after 24 hours",
+    "Users can request a new link at any time",
+    "Single sign-on users are not affected"
+   ]
+  }
+ ],
+ "cta": {
+  "primary": "Read the details"
+ }
+}

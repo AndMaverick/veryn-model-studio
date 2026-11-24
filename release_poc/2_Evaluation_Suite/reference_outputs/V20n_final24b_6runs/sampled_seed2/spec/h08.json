@@ -1,0 +1,43 @@
+{
+ "pattern": "announcement",
+ "subject": "25 years of bikes, one ride",
+ "preheader": "Anniversary tune-ups are $25.",
+ "theme": {
+  "primary": "#f97316",
+  "accent": "#14532d",
+  "page": "light",
+  "surface": "white",
+  "font": "serif_headline",
+  "density": "comfortable",
+  "corners": "square",
+  "button": "pill",
+  "align": "center"
+ },
+ "sections": [
+  {
+   "type": "hero",
+   "variant": "stat2",
+   "headline": "Twenty-five years of bikes",
+   "eyebrow": "Anniversary",
+   "stat": {
+    "value": "40,000",
+    "label": "bikes fixed"
+   },
+   "image": {
+    "art": "aurora",
+    "shape": "plain",
+    "alt": "Decorative layered background"
+   },
+   "button": false,
+   "edge": "wave"
+  },
+  {
+   "type": "text",
+   "heading": "On May 22, 2027",
+   "body": "Anniversary tune-ups are $25. A free community ride starts at 9:00 AM."
+  }
+ ],
+ "cta": {
+  "primary": "Join the ride"
+ }
+}

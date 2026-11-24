@@ -1,0 +1,43 @@
+{
+ "pattern": "announcement",
+ "subject": "Export track changes to .docx and .pdf",
+ "preheader": "Comments are included in the .docx export only.",
+ "theme": {
+  "primary": "#5b2155",
+  "accent": "#fbd34d",
+  "page": "light",
+  "surface": "white",
+  "font": "serif_headline",
+  "density": "comfortable",
+  "corners": "soft",
+  "button": "pill",
+  "align": "left"
+ },
+ "sections": [
+  {
+   "type": "hero",
+   "variant": "text",
+   "headline": "Export track changes",
+   "sub": "Quillfeather can now export track changes to .docx and .pdf.",
+   "eyebrow": "New",
+   "edge": "curve"
+  },
+  {
+   "type": "list",
+   "heading": "What is included",
+   "items": [
+    "Comments are included in the .docx export only",
+    "Exports keep the original author names",
+    "The export option is under File, then Export with changes"
+   ]
+  },
+  {
+   "type": "callout",
+   "tone": "info",
+   "text": "Included in every plan."
+  }
+ ],
+ "cta": {
+  "primary": "Try the export"
+ }
+}

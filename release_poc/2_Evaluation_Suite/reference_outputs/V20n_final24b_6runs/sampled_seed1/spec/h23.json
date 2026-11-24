@@ -1,0 +1,47 @@
+{
+ "pattern": "promo",
+ "subject": "The Harvest mug set is $64",
+ "preheader": "Four 12 ounce mugs. Free gift wrap until December 10, 2026.",
+ "theme": {
+  "primary": "#c4623a",
+  "accent": "#9caf88",
+  "page": "warm",
+  "surface": "white",
+  "font": "serif_headline",
+  "density": "comfortable",
+  "corners": "soft",
+  "button": "pill",
+  "align": "left"
+ },
+ "sections": [
+  {
+   "type": "hero",
+   "variant": "type",
+   "headline": "The Harvest mug set",
+   "eyebrow": "Sale",
+   "headline_em": "mug set",
+   "em_style": "color"
+  },
+  {
+   "type": "stats",
+   "items": [
+    {
+     "value": "$64",
+     "label": "four 12 ounce mugs"
+    },
+    {
+     "value": "3 business days",
+     "label": "orders ship in"
+    }
+   ]
+  },
+  {
+   "type": "callout",
+   "tone": "info",
+   "text": "Free gift wrap until December 10, 2026."
+  }
+ ],
+ "cta": {
+  "primary": "Shop the set"
+ }
+}

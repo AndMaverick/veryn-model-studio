@@ -1,0 +1,55 @@
+{
+ "pattern": "promo",
+ "subject": "Corporate lunch packages for groups of 20 or more",
+ "preheader": "Classic Box Lunch is $14 per person.",
+ "theme": {
+  "primary": "#b45309",
+  "accent": "#fef3c7",
+  "page": "warm",
+  "surface": "white",
+  "font": "serif_headline",
+  "density": "comfortable",
+  "corners": "soft",
+  "button": "pill",
+  "align": "left"
+ },
+ "sections": [
+  {
+   "type": "hero",
+   "variant": "split",
+   "headline": "Lunch for your team",
+   "image": {
+    "art": "slices",
+    "shape": "circle",
+    "alt": "Angled ribbon panels",
+    "side": "left"
+   },
+   "button": false,
+   "edge": "wave",
+   "headline_em": "your team",
+   "em_style": "color",
+   "eyebrow": "Offer"
+  },
+  {
+   "type": "pricing",
+   "items": [
+    {
+     "name": "Classic Box Lunch",
+     "price": "$14 per person",
+     "note": "Delivery is included within 15 miles of downtown Denver.",
+     "featured": false
+    },
+    {
+     "name": "Chef's Buffet",
+     "price": "$22 per person",
+     "note": "Delivery is included within 15 miles of downtown Denver.",
+     "featured": true
+    }
+   ],
+   "footnote": "Orders need 72 hours notice. Available through December 15, 2027."
+  }
+ ],
+ "cta": {
+  "primary": "Request a quote"
+ }
+}

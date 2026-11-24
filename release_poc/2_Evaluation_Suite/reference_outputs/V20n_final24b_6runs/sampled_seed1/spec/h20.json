@@ -1,0 +1,42 @@
+{
+ "pattern": "lifecycle",
+ "subject": "Your free week is still available until December 12",
+ "preheader": "We saved your lesson notes.",
+ "theme": {
+  "primary": "#f97316",
+  "accent": "#38bdf8",
+  "page": "warm",
+  "surface": "white",
+  "font": "editorial",
+  "density": "comfortable",
+  "corners": "soft",
+  "button": "pill",
+  "align": "center"
+ },
+ "sections": [
+  {
+   "type": "hero",
+   "variant": "minimal",
+   "headline": "Your free week is still available",
+   "sub": "Until December 12.",
+   "eyebrow": "Your account"
+  },
+  {
+   "type": "stats",
+   "items": [
+    {
+     "value": "14",
+     "label": "lessons you finished"
+    }
+   ]
+  },
+  {
+   "type": "callout",
+   "tone": "good",
+   "text": "We saved your lesson notes."
+  }
+ ],
+ "cta": {
+  "primary": "Resume lessons"
+ }
+}

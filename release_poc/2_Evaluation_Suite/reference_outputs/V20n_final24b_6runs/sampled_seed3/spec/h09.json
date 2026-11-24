@@ -1,0 +1,39 @@
+{
+ "pattern": "roundup",
+ "subject": "Four recipes this week",
+ "preheader": "Lemon pasta, chickpea bowls, a peach crisp and a one-pan chicken dinner.",
+ "theme": {
+  "primary": "#d64933",
+  "accent": "#556b2f",
+  "page": "warm",
+  "surface": "white",
+  "font": "serif_headline",
+  "density": "comfortable",
+  "corners": "soft",
+  "button": "solid",
+  "align": "center"
+ },
+ "sections": [
+  {
+   "type": "hero",
+   "variant": "text",
+   "headline": "This week at The Dispatch Kitchen",
+   "eyebrow": "Recipes",
+   "headline_em": "at The Dispatch Kitchen",
+   "em_style": "color"
+  },
+  {
+   "type": "list",
+   "heading": "Four recipes",
+   "items": [
+    "A 20 minute lemon pasta",
+    "Crispy chickpea bowls",
+    "A make-ahead peach crisp",
+    "A one-pan chicken dinner"
+   ]
+  }
+ ],
+ "cta": {
+  "primary": "Get the recipes"
+ }
+}

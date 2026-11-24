@@ -1,0 +1,41 @@
+{
+ "pattern": "promo",
+ "subject": "A 30-day trial, no credit card needed",
+ "preheader": "Up to 5 users on the Free plan.",
+ "theme": {
+  "primary": "#5f6b1e",
+  "accent": "#f97316",
+  "page": "light",
+  "surface": "white",
+  "font": "serif_headline",
+  "density": "comfortable",
+  "corners": "square",
+  "button": "pill",
+  "align": "left"
+ },
+ "sections": [
+  {
+   "type": "hero",
+   "variant": "mark",
+   "headline": "A free trial",
+   "sub": "The account moves to the Free plan unless you choose a paid plan.",
+   "eyebrow": "Offer",
+   "image": {
+    "art": "aurora",
+    "shape": "plain",
+    "alt": "Decorative illustration of a sunset"
+   },
+   "button": false,
+   "edge": "slant"
+  },
+  {
+   "type": "offer",
+   "value": "30 days",
+   "label": "free trial",
+   "note": "A credit card is not required to start. The trial includes up to 5 users."
+  }
+ ],
+ "cta": {
+  "primary": "Start the 30-day trial"
+ }
+}

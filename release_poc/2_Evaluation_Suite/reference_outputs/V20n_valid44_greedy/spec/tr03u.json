@@ -1,0 +1,50 @@
+{
+ "pattern": "roundup",
+ "subject": "A weekly roundup: spoofed invoices, a video and a phishing response plan",
+ "preheader": "Three resources for security managers.",
+ "theme": {
+  "primary": "#0f766e",
+  "accent": "#54f1e3",
+  "page": "light",
+  "surface": "white",
+  "font": "serif_headline",
+  "density": "comfortable",
+  "corners": "soft",
+  "button": "solid",
+  "align": "left"
+ },
+ "sections": [
+  {
+   "type": "hero",
+   "variant": "text",
+   "headline": "This week in security awareness",
+   "eyebrow": "Roundup"
+  },
+  {
+   "type": "cards",
+   "cols": 3,
+   "items": [
+    {
+     "title": "Spotting a spoofed invoice",
+     "body": "5 minute read",
+     "label": "Article",
+     "link": "Read the article"
+    },
+    {
+     "title": "Reporting a suspicious message",
+     "body": "3 minutes",
+     "label": "Video",
+     "link": "Watch the video"
+    },
+    {
+     "title": "A one-page phishing response plan",
+     "label": "Template",
+     "link": "Get the template"
+    }
+   ]
+  }
+ ],
+ "cta": {
+  "primary": "Open this week's resources"
+ }
+}

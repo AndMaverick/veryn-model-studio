@@ -1,0 +1,40 @@
+{
+    "adapter_path": "./adapters/V20_r16_s8_l16_lr1e5_it600_prefix_v20",
+    "batch_size": 1,
+    "clear_cache_threshold": 0,
+    "config": "./adapters/V20_r16_s8_l16_lr1e5_it600_prefix_v20/train_config.yaml",
+    "data": "./data/ft_v20",
+    "fine_tune_type": "lora",
+    "grad_accumulation_steps": 1,
+    "grad_checkpoint": true,
+    "iters": 600,
+    "learning_rate": 1e-05,
+    "lora_parameters": {
+        "dropout": 0.05,
+        "rank": 16,
+        "scale": 8.0
+    },
+    "lr_schedule": null,
+    "mask_prompt": true,
+    "max_seq_length": 3584,
+    "model": "mlx-community/Ministral-3-3B-Instruct-2512-4bit",
+    "num_layers": 16,
+    "optimizer": "adamw",
+    "optimizer_config": {
+        "adamw": {
+            "weight_decay": 0.0
+        }
+    },
+    "project_name": null,
+    "report_to": null,
+    "resume_adapter_file": null,
+    "save_every": 200,
+    "seed": 5,
+    "steps_per_eval": 200,
+    "steps_per_report": 10,
+    "test": false,
+    "test_batches": 500,
+    "train": true,
+    "trust_remote_code": false,
+    "val_batches": 88
+}

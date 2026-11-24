@@ -1,0 +1,52 @@
+{
+ "pattern": "roundup",
+ "subject": "Three portfolio companies raised this quarter",
+ "preheader": "Kelpie Labs, Ostrich Bio and Tern Mobility.",
+ "theme": {
+  "primary": "#0b0a09",
+  "accent": "#fcd34d",
+  "page": "light",
+  "surface": "white",
+  "font": "serif_headline",
+  "density": "comfortable",
+  "corners": "square",
+  "button": "solid",
+  "align": "left"
+ },
+ "sections": [
+  {
+   "type": "hero",
+   "variant": "minimal",
+   "headline": "Three companies raised this quarter",
+   "eyebrow": "Update",
+   "headline_em": "this quarter",
+   "em_style": "color"
+  },
+  {
+   "type": "cards",
+   "cols": 3,
+   "items": [
+    {
+     "title": "Kelpie Labs",
+     "body": "Series A"
+    },
+    {
+     "title": "Ostrich Bio",
+     "body": "Seed extension"
+    },
+    {
+     "title": "Tern Mobility",
+     "body": "Series B"
+    }
+   ]
+  },
+  {
+   "type": "callout",
+   "tone": "info",
+   "text": "The annual LP meeting is on October 28, 2026."
+  }
+ ],
+ "cta": {
+  "primary": "Read the update"
+ }
+}

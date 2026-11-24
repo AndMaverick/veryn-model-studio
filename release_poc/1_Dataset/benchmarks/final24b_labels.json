@@ -1,0 +1,98 @@
+{
+ "h01": {
+  "label": "restrained",
+  "why": "security notice"
+ },
+ "h02": {
+  "label": "restrained",
+  "why": "policy change"
+ },
+ "h03": {
+  "label": "balanced",
+  "why": "service update"
+ },
+ "h04": {
+  "label": "restrained",
+  "why": "terms update"
+ },
+ "h05": {
+  "label": "dramatic",
+  "why": "flagship product"
+ },
+ "h06": {
+  "label": "restrained",
+  "why": "leadership news"
+ },
+ "h07": {
+  "label": "balanced",
+  "why": "feature release"
+ },
+ "h08": {
+  "label": "dramatic",
+  "why": "anniversary"
+ },
+ "h09": {
+  "label": "balanced",
+  "why": "curated digest"
+ },
+ "h10": {
+  "label": "restrained",
+  "why": "formal digest"
+ },
+ "h11": {
+  "label": "dramatic",
+  "why": "year in review"
+ },
+ "h12": {
+  "label": "balanced",
+  "why": "product picks"
+ },
+ "h13": {
+  "label": "dramatic",
+  "why": "conference"
+ },
+ "h14": {
+  "label": "restrained",
+  "why": "formal event"
+ },
+ "h15": {
+  "label": "balanced",
+  "why": "webinar"
+ },
+ "h16": {
+  "label": "dramatic",
+  "why": "concert"
+ },
+ "h17": {
+  "label": "balanced",
+  "why": "onboarding"
+ },
+ "h18": {
+  "label": "restrained",
+  "why": "account matter"
+ },
+ "h19": {
+  "label": "dramatic",
+  "why": "milestone"
+ },
+ "h20": {
+  "label": "balanced",
+  "why": "win-back"
+ },
+ "h21": {
+  "label": "dramatic",
+  "why": "limited sale"
+ },
+ "h22": {
+  "label": "restrained",
+  "why": "business offer"
+ },
+ "h23": {
+  "label": "balanced",
+  "why": "gift promo"
+ },
+ "h24": {
+  "label": "dramatic",
+  "why": "launch sale"
+ }
+}

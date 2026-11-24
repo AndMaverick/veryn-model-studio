@@ -1,0 +1,46 @@
+{
+ "pattern": "lifecycle",
+ "subject": "100 books with Verse Reader",
+ "preheader": "3 years, a 61 day streak and your reader badge is ready.",
+ "theme": {
+  "primary": "#f97316",
+  "accent": "#db2777",
+  "page": "light",
+  "surface": "white",
+  "font": "serif_headline",
+  "density": "comfortable",
+  "corners": "soft",
+  "button": "pill",
+  "align": "left"
+ },
+ "sections": [
+  {
+   "type": "hero",
+   "variant": "stat2",
+   "headline": "100 books read",
+   "stat": {
+    "value": "100",
+    "label": "books"
+   },
+   "edge": "wave",
+   "image": {
+    "art": "aurora",
+    "shape": "plain",
+    "alt": "Decorative layered background"
+   },
+   "eyebrow": "Your account"
+  },
+  {
+   "type": "list",
+   "heading": "Your journey",
+   "items": [
+    "It took you 3 years",
+    "Your longest streak was 61 days",
+    "Your reader badge is ready"
+   ]
+  }
+ ],
+ "cta": {
+  "primary": "See my badge"
+ }
+}

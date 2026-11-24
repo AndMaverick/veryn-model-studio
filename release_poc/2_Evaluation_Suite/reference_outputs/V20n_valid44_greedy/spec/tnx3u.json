@@ -1,0 +1,49 @@
+{
+ "pattern": "notice",
+ "subject": "Online banking downtime on January 30, 2027",
+ "preheader": "Online transfers, bill pay and mobile deposit are unavailable from 11:00 PM to 4:00 AM Eastern.",
+ "theme": {
+  "primary": "#0f172a",
+  "accent": "#2563eb",
+  "page": "light",
+  "surface": "white",
+  "font": "serif_headline",
+  "density": "comfortable",
+  "corners": "soft",
+  "button": "solid",
+  "align": "left"
+ },
+ "sections": [
+  {
+   "type": "hero",
+   "variant": "minimal",
+   "headline": "Online banking will be unavailable on Saturday, January 30, 2027",
+   "eyebrow": "Downtime",
+   "headline_em": "Saturday, January 30, 2027",
+   "em_style": "color"
+  },
+  {
+   "type": "cards",
+   "cols": 2,
+   "items": [
+    {
+     "title": "Affected",
+     "body": "Online transfers, bill pay, and mobile deposit",
+     "label": "Downtime"
+    },
+    {
+     "title": "Not affected",
+     "body": "ATM access and debit card use",
+     "label": "Unchanged"
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "body": "From 11:00 PM to 4:00 AM Eastern, online transfers will be unavailable. Scheduled payments due during the window will process after 4:00 AM Eastern. Branch hours are unchanged."
+  }
+ ],
+ "cta": {
+  "primary": "See service status"
+ }
+}

@@ -1,0 +1,47 @@
+{
+ "pattern": "promo",
+ "subject": "Mosaic tiles 25% off, March 5 to 14",
+ "preheader": "Free samples ship in 2 days.",
+ "theme": {
+  "primary": "#9d174d",
+  "accent": "#fbbf24",
+  "page": "light",
+  "surface": "white",
+  "font": "serif_headline",
+  "density": "comfortable",
+  "corners": "soft",
+  "button": "pill",
+  "align": "center"
+ },
+ "sections": [
+  {
+   "type": "hero",
+   "variant": "split",
+   "headline": "Mosaic tiles, 25% off",
+   "eyebrow": "Sale",
+   "image": {
+    "art": "tiles8",
+    "shape": "circle",
+    "alt": "Mosaic of portrait and card tiles",
+    "side": "right"
+   },
+   "button": false,
+   "edge": "curve",
+   "headline_em": "25% off",
+   "em_style": "color"
+  },
+  {
+   "type": "list",
+   "heading": "During the sale",
+   "items": [
+    "March 5-14, 2027",
+    "Mosaic tiles are 25% off",
+    "Free samples ship in 2 days",
+    "Over 300 patterns are in stock"
+   ]
+  }
+ ],
+ "cta": {
+  "primary": "Shop tiles"
+ }
+}

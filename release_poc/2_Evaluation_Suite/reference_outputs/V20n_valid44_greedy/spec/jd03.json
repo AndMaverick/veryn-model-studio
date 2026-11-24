@@ -1,0 +1,44 @@
+{
+ "pattern": "promo",
+ "subject": "Spring plant sale: 20% off, free pots",
+ "preheader": "April 23-25, 2027, in store only.",
+ "theme": {
+  "primary": "#14532d",
+  "accent": "#fbcfe8",
+  "page": "light",
+  "surface": "white",
+  "font": "serif_headline",
+  "density": "comfortable",
+  "corners": "soft",
+  "button": "pill",
+  "align": "left"
+ },
+ "sections": [
+  {
+   "type": "hero",
+   "variant": "split",
+   "headline": "Spring plant sale",
+   "eyebrow": "20% off",
+   "image": {
+    "art": "petals",
+    "shape": "plain",
+    "alt": "",
+    "side": "right"
+   },
+   "button": false,
+   "edge": "curve",
+   "headline_em": "Spring plant sale",
+   "em_style": "color"
+  },
+  {
+   "type": "offer",
+   "value": "20% off",
+   "label": "all houseplants",
+   "note": "Free pots with any plant over $30. Sale is in store only.",
+   "deadline": "April 23-25, 2027"
+  }
+ ],
+ "cta": {
+  "primary": "Plan your visit"
+ }
+}

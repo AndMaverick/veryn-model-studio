@@ -1,0 +1,326 @@
+{
+ "examples": 454,
+ "train": 424,
+ "valid": 30,
+ "rows_train": 848,
+ "rows_valid": 60,
+ "per_pattern_train": {
+  "notice": 73,
+  "announcement": 69,
+  "roundup": 73,
+  "event": 61,
+  "lifecycle": 75,
+  "promo": 73
+ },
+ "per_pattern_valid": {
+  "notice": 5,
+  "announcement": 5,
+  "roundup": 5,
+  "event": 5,
+  "lifecycle": 5,
+  "promo": 5
+ },
+ "section_type_coverage(examples using type)": {
+  "text": 190,
+  "hero": 454,
+  "callout": 129,
+  "event": 68,
+  "list": 55,
+  "cards": 142,
+  "pricing": 37,
+  "steps": 46,
+  "stats": 29,
+  "alternating": 30,
+  "mock": 22,
+  "offer": 28,
+  "fine": 9,
+  "quote": 6
+ },
+ "hero_variants": {
+  "minimal": 106,
+  "text": 147,
+  "band": 90,
+  "banner": 70,
+  "stat": 41
+ },
+ "theme_choices": {
+  "page": {
+   "light": 147,
+   "warm": 128,
+   "cool": 90,
+   "dark": 89
+  },
+  "font": {
+   "sans": 385,
+   "editorial": 35,
+   "serif_headline": 34
+  },
+  "corners": {
+   "soft": 136,
+   "square": 180,
+   "round": 138
+  },
+  "button": {
+   "solid": 286,
+   "outline": 69,
+   "pill": 99
+  },
+  "density": {
+   "comfortable": 248,
+   "compact": 58,
+   "airy": 148
+  }
+ },
+ "sections_per_email": {
+  "2": 164,
+  "3": 243,
+  "4": 40,
+  "5": 7
+ },
+ "distinct_primary_colors": 71,
+ "most_common_first_two_sections": [
+  [
+   [
+    "hero",
+    "cards"
+   ],
+   124
+  ],
+  [
+   [
+    "hero",
+    "event"
+   ],
+   64
+  ],
+  [
+   [
+    "hero",
+    "list"
+   ],
+   40
+  ],
+  [
+   [
+    "hero",
+    "steps"
+   ],
+   39
+  ],
+  [
+   [
+    "hero",
+    "pricing"
+   ],
+   37
+  ]
+ ],
+ "duplicate_brands": [
+  "wrenfield scheduling",
+  "ostrava cloud print",
+  "brindle analytics",
+  "yarrow contracts",
+  "larkspur logistics",
+  "quarry insights",
+  "dovetail printing",
+  "cinder mobile device management",
+  "heron lab systems",
+  "marigold facilities",
+  "pinecrest education tools",
+  "fernhill telecom billing",
+  "amberly subscriptions",
+  "sundial appointments",
+  "gaslight observability",
+  "thistle careers platform",
+  "copperline billing",
+  "bellwether analytics cloud",
+  "quillon support chat",
+  "arbor contracts",
+  "tidewater inventory",
+  "glenmore payroll compliance",
+  "jasper field service",
+  "vellum proposals",
+  "prism data catalog",
+  "moorland learning",
+  "basalt network monitoring",
+  "stillwater hr cloud",
+  "alder billing portal",
+  "kiln marketing calendar",
+  "redfern procurement",
+  "seacliff feedback",
+  "fernlight studio notes",
+  "cobalt ledger",
+  "larkspur commerce",
+  "granite peak capital ops",
+  "meridian fitness software",
+  "quillon research",
+  "vesper language lab",
+  "harbor & pine legal ops",
+  "skylark hr journal",
+  "orchard cloud storage",
+  "thornfield nonprofit tools",
+  "zephyr api platform",
+  "maple row real estate software",
+  "dune travel management",
+  "willow pediatric software",
+  "cinder creative suite",
+  "keystone manufacturing cloud",
+  "alderbank treasury software",
+  "helix biotech tools",
+  "redwood construction cloud",
+  "foxglove nonprofit network",
+  "clearpath data engineering",
+  "quarry analytics",
+  "eastlake property group",
+  "halcyon e-learning",
+  "brightwater utilities software",
+  "cresset mobility",
+  "tallis music software",
+  "inkwell docs",
+  "parcelhub",
+  "cobblestone payments",
+  "pixelforge studio",
+  "beacon compliance tracker",
+  "greenroom podcast hosting",
+  "tessera finance ops",
+  "fieldnote research notebook",
+  "sparrow scheduling",
+  "hexa warehouse",
+  "ridgeline backup",
+  "verdant crm",
+  "orbital notes",
+  "foundry hardware cloud",
+  "cedar & stone hospitality",
+  "tandem accounting practice",
+  "maple street learning",
+  "kestrel project tools",
+  "willowbrook online courses",
+  "foxtail coffee roasters",
+  "alpine cad software",
+  "loomis print services",
+  "summit sales intelligence",
+  "mintleaf subscription boxes",
+  "orchid medical billing",
+  "saffron catering supply",
+  "quillpoint legal research",
+  "trailhead outfitters for business",
+  "brightline telehealth software",
+  "amberlight photography studios",
+  "cascade recruiting software",
+  "cobweb security scanner",
+  "rosewood event venues",
+  "nova fintech academy",
+  "larkin identity platform",
+  "ferrum industrial parts",
+  "meadowlark data platform",
+  "zinnia event tickets",
+  "honeybee retail insights",
+  "quartz dev tools weekly",
+  "aurora climate software",
+  "sycamore design systems",
+  "pathway onboarding suite",
+  "clearwater property software",
+  "stratus time tracking",
+  "redstone data warehouse",
+  "fernhill wellness programs",
+  "harlow cloud backup",
+  "tallow & reed accounting",
+  "sundial learning platform",
+  "pebble booking",
+  "ironbridge security analytics",
+  "vireo food safety",
+  "lanternfish podcasts for business",
+  "cairn climate data",
+  "olive & ember commerce",
+  "meridian supply chain forum",
+  "finch parent network",
+  "granary developer relations",
+  "quarry hill document cloud",
+  "ferncliff customer feedback",
+  "sable learning rewards",
+  "skiff project hosting",
+  "walnut street print shop",
+  "anchor wealth platform",
+  "corvid legal software",
+  "fennel health scheduling",
+  "matchbook receipts",
+  "harbor & pine outfitters wholesale",
+  "stoneway engineering weekly",
+  "larkspur garden supply",
+  "redwood nonprofit alliance",
+  "pixelmill design school",
+  "tidewater analytics",
+  "orchard lane subscription boxes",
+  "sprocket bike repair",
+  "northlight software licensing"
+ ],
+ "leaks": [
+  [
+   "tn12",
+   "5-gram overlap: is included in current plans"
+  ],
+  [
+   "ta01",
+   "5-gram overlap: available on team and business; is available on team and"
+  ],
+  [
+   "te02",
+   "5-gram overlap: from 9 00 am to"
+  ],
+  [
+   "te05",
+   "5-gram overlap: 2027 at 9 00 am"
+  ],
+  [
+   "te06",
+   "5-gram overlap: 2027 at 12 00 pm"
+  ],
+  [
+   "te11",
+   "5-gram overlap: 00 am to 3 00; am to 3 00 pm"
+  ],
+  [
+   "te14",
+   "5-gram overlap: 00 am to 4 00; 9 00 am to 4"
+  ],
+  [
+   "te20",
+   "5-gram overlap: 2027 at 12 00 pm"
+  ],
+  [
+   "tax1",
+   "5-gram overlap: available on growth and scale; on growth and scale plans"
+  ],
+  [
+   "tax2",
+   "5-gram overlap: is included on all plans"
+  ],
+  [
+   "tax3",
+   "5-gram overlap: customers do not need to"
+  ],
+  [
+   "trx1",
+   "5-gram overlap: 2 2026 at 1 00; 2026 at 1 00 pm"
+  ],
+  [
+   "tex2",
+   "5-gram overlap: tuesday may 18 2027 at"
+  ],
+  [
+   "tpx4",
+   "5-gram overlap: card is required to start; credit card is required to"
+  ],
+  [
+   "trv3",
+   "5-gram overlap: 2027 at 9 00 am"
+  ]
+ ],
+ "prompt_chars_mean": 5004,
+ "completion_chars_mean": 800,
+ "completion_chars_max": 1319,
+ "with_secondary_cta": 21,
+ "with_missing_info": 7,
+ "with_block_links": 52,
+ "bench_sha256_16": "08ffeb7df7f1467c"
+}

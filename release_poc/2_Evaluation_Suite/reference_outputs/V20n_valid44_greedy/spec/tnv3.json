@@ -1,0 +1,42 @@
+{
+ "pattern": "notice",
+ "subject": "Bills move to the 5th of each month",
+ "preheader": "Autopay withdrawals shift to the 20th.",
+ "theme": {
+  "primary": "#1e40af",
+  "accent": "#bfdbfe",
+  "page": "light",
+  "surface": "white",
+  "font": "serif_headline",
+  "density": "comfortable",
+  "corners": "soft",
+  "button": "solid",
+  "align": "left"
+ },
+ "sections": [
+  {
+   "type": "hero",
+   "variant": "minimal",
+   "headline": "Bills will be issued on the 5th of each month",
+   "eyebrow": "Update",
+   "headline_em": "5th of each month",
+   "em_style": "color"
+  },
+  {
+   "type": "list",
+   "heading": "What changes",
+   "items": [
+    "Autopay withdrawals move to the 20th of each month",
+    "The June 2027 bill covers May 1 through May 31, 2027",
+    "Paper bills continue to be mailed"
+   ]
+  },
+  {
+   "type": "text",
+   "body": "Bills will be issued on the 5th of each month instead of the 1st, beginning with the bill dated June 5, 2027. Questions can be sent to billing@brightwater.example."
+  }
+ ],
+ "cta": {
+  "primary": "View your billing schedule"
+ }
+}

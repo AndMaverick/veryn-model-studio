@@ -1,0 +1,48 @@
+{
+ "pattern": "event",
+ "subject": "Nora Castellan reads on May 13",
+ "preheader": "Free at the shop on Elm Street.",
+ "theme": {
+  "primary": "#0f3d2e",
+  "accent": "#fbcfe8",
+  "page": "warm",
+  "surface": "white",
+  "font": "serif_headline",
+  "density": "comfortable",
+  "corners": "soft",
+  "button": "pill",
+  "align": "left"
+ },
+ "sections": [
+  {
+   "type": "hero",
+   "variant": "framed",
+   "headline": "Nora Castellan reads from her new novel",
+   "eyebrow": "Author evening",
+   "image": {
+    "art": "p_castellan",
+    "shape": "arch",
+    "alt": "Nora Castellan"
+   },
+   "button": false,
+   "edge": "curve",
+   "headline_em": "new novel",
+   "em_style": "italic"
+  },
+  {
+   "type": "event",
+   "date": "Thursday, May 13, 2027",
+   "time": "7:00 PM",
+   "format": "At the Willow & Reed shop on Elm Street",
+   "edge": "curve"
+  },
+  {
+   "type": "callout",
+   "tone": "info",
+   "text": "Entry is free and seating is first come. Copies of the novel will be on sale."
+  }
+ ],
+ "cta": {
+  "primary": "Reserve a seat"
+ }
+}
