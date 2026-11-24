@@ -535,7 +535,7 @@ def make_server(engine=None, host=None, port=None):
     except Exception:
         pass
     JOBS = J.JobManager()
-    return ThreadingHTTPServer((host or config.HOST, port or config.PORT), H)
+    return ThreadingHTTPServer((host or config.HOST, config.PORT if port is None else port), H)
 
 
 def main():
