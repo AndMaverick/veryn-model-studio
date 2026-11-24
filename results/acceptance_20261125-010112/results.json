@@ -1,0 +1,212 @@
+{
+ "started": "20261125-010112",
+ "machine": "macOS-26.6-arm64-arm-64bit",
+ "python": "3.11.18",
+ "checks": [
+  {
+   "name": "environment: Apple silicon and MLX present",
+   "passed": true,
+   "detail": {
+    "ok": true,
+    "env": {
+     "machine": "macOS-26.6-arm64-arm-64bit",
+     "python": "3.11.18",
+     "prompt_version": "v10_prefix",
+     "mlx": "0.32.4",
+     "mlx_lm": "0.32.2"
+    }
+   },
+   "seconds": 0.5
+  },
+  {
+   "name": "adapter files match the delivered release hashes",
+   "passed": true,
+   "detail": {
+    "verified": {
+     "checked": true,
+     "adapter_config.json": {
+      "sha256": "952e3bf0f8d16e96293c627c9fa8587be7a52dd38a93aa18265ca2d9336338c3",
+      "matches_release": true
+     },
+     "adapters.safetensors": {
+      "sha256": "9bc0ca1025f0cd55799e3efdeefe0555a7bb34284e7eab4802981a0a18c3abc9",
+      "matches_release": true
+     },
+     "train.log": {
+      "sha256": "323ec6c1a5ef2d23271048c72f19991f40b76a4618d4e9a2e7ef9d141cc0d0b8",
+      "matches_release": true
+     },
+     "train_config.yaml": {
+      "sha256": "a630613e85fea59e168d9f3b3266b35ce50aeea806860906845601f4b4c69cc4",
+      "matches_release": true
+     },
+     "train_result.json": {
+      "sha256": "03b078f7a138acb2ecbf125fc4dbedc90cc5c60ba5dca1c0135aaff4197315d6",
+      "matches_release": true
+     },
+     "all_match": true
+    }
+   },
+   "seconds": 0.0
+  },
+  {
+   "name": "real generation through the API (cold start, model load)",
+   "passed": true,
+   "detail": {
+    "cold_start_seconds": 10.1,
+    "model_load_seconds": {
+     "load_seconds": 0.5,
+     "prefix_seconds": 1.8,
+     "prefix_tokens": 2373
+    },
+    "record_summary": {
+     "seconds": 7.2,
+     "attempts": 1,
+     "first_attempt_valid": true,
+     "peak_memory_gb": 3.07
+    },
+    "attempts": 1,
+    "subject": "A second admin must approve payroll runs over $50,000 from December 1, 2026"
+   },
+   "seconds": 10.1
+  },
+  {
+   "name": "second generation (model already loaded)",
+   "passed": true,
+   "detail": {
+    "warm_seconds": 7.1,
+    "summary": {
+     "seconds": 6.3,
+     "attempts": 1,
+     "first_attempt_valid": true,
+     "peak_memory_gb": 3.07
+    }
+   },
+   "seconds": 7.1
+  },
+  {
+   "name": "greedy generation is repeatable",
+   "passed": true,
+   "detail": {
+    "note": "same brief, same settings, run twice: specifications identical"
+   },
+   "seconds": 16.1
+  },
+  {
+   "name": "validate and render endpoints (good and tampered spec)",
+   "passed": true,
+   "detail": {
+    "good_valid": true,
+    "tampered_valid": false,
+    "tampered_issue": [
+     {
+      "code": "schema",
+      "message": "subject is too long (200 characters, max 75); shorten it without dropping required facts"
+     }
+    ]
+   },
+   "seconds": 7.1
+  },
+  {
+   "name": "custom brief evaluation from imported CSV",
+   "passed": false,
+   "detail": {
+    "accepted": 0,
+    "summary": {
+     "briefs": 0
+    }
+   },
+   "seconds": 1.0
+  },
+  {
+   "name": "comparison with live/recorded labels and blind mode",
+   "passed": true,
+   "detail": {
+    "provenance_labels": [
+     "live",
+     "recorded"
+    ],
+    "identities_hidden": true,
+    "early_reveal_status": 409,
+    "entries": [
+     {
+      "label": "Specialized Ministral (V20n)",
+      "provenance": "live",
+      "valid": true,
+      "metrics": {
+       "seconds": 16.8,
+       "attempts": 2,
+       "first_attempt_valid": false,
+       "peak_memory_gb": 3.41,
+       "tokens": 696
+      }
+     },
+     {
+      "label": "Original Ministral (untuned)",
+      "provenance": "live",
+      "valid": false,
+      "metrics": {
+       "seconds": 70.8,
+       "attempts": 3,
+       "first_attempt_valid": false,
+       "peak_memory_gb": 3.2,
+       "tokens": 3377
+      }
+     },
+     {
+      "label": "Specialized Ministral (recorded greedy reference run)",
+      "provenance": "recorded",
+      "valid": true,
+      "metrics": {}
+     }
+    ]
+   },
+   "seconds": 148.4
+  },
+  {
+   "name": "plain English errors for bad input",
+   "passed": true,
+   "detail": {
+    "incomplete_brief": "The brief is not complete: 'audience' is missing; 'goal' is missing; 'facts' is missing; 'cta' is missing; 'footer' is missing",
+    "empty": "Send a 'brief' (full schema), a 'form', or 'text'."
+   },
+   "seconds": 0.0
+  },
+  {
+   "name": "Original 44 benchmark reproduction, specialized model, with comparison to the recorded reference specifications",
+   "passed": true,
+   "detail": {
+    "run_id": "eval-20261125-010422-75dd",
+    "summary": {
+     "briefs": 44,
+     "first_attempt_valid": 38,
+     "first_attempt_rate": 0.864,
+     "final_valid": 43,
+     "final_rate": 0.977,
+     "final_valid_and_required_facts_all_present": 43,
+     "required_fact_adherence": 0.977,
+     "required_fact_adherence_note": "Share of briefs whose final email passes every check including all required phrases and coverage.",
+     "median_seconds": 8.4,
+     "mean_attempts": 1.18,
+     "attempt_histogram": {
+      "1": 38,
+      "2": 4,
+      "3": 2
+     },
+     "failure_reasons": {
+      "subject is too long (85 characters, max 75); shorten it without dropping required facts": 1
+     }
+    },
+    "wall_seconds": 452.8,
+    "identical_to_reference": 43,
+    "different_from_reference": 0,
+    "differing_ids": [],
+    "reference_count": 43,
+    "recorded_headline": "38/44 first attempt, 43/44 final"
+   },
+   "seconds": 453.6
+  }
+ ],
+ "finished": "20261125-011156",
+ "all_passed": false
+}

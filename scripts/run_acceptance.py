@@ -19,7 +19,12 @@ def save():
     (OUT / "results.json").write_text(json.dumps(R, indent=1, default=str))
 
 
+ONLY = [a.split("=", 1)[1].lower() for a in sys.argv if a.startswith("--only=")]
+
+
 def check(name, fn):
+    if ONLY and not any(o in name.lower() for o in ONLY):
+        return
     t = time.time()
     rec = {"name": name}
     try:
@@ -112,7 +117,7 @@ check("validate and render endpoints (good and tampered spec)", validate_render_
 
 def csv_custom():
     csvtext = "brand,audience,goal,facts,must_include,cta_label,cta_url,footer_company,footer_address,unsubscribe_url\n" \
-              "Northwind Cycles,Customers,Announce spring service,Spring tune ups start March 3, 2027.;Tune ups cost $79.;Book online or in store.,\"March 3, 2027;$79\",Book a tune up,https://example.com/nw/book,Northwind Cycles Ltd,12 Canal St Portland OR 97201,https://example.com/nw/unsub\n"
+              "Northwind Cycles,Customers,Announce spring service,\"Spring tune ups start March 3, 2027.;Tune ups cost $79.;Book online or in store.\",\"March 3, 2027;$79\",Book a tune up,https://example.com/nw/book,Northwind Cycles Ltd,12 Canal St Portland OR 97201,https://example.com/nw/unsub\n"
     imp = call("/api/evaluations/import", {"filename": "custom.csv", "content": csvtext})
     r = call("/api/evaluations", {"set": "custom", "briefs": imp["briefs"], "model": "specialized", "name": "Acceptance custom CSV brief"})
     v = job_wait(r["job"])

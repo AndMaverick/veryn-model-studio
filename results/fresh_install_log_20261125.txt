@@ -1,0 +1,96 @@
+START Wed Nov 25 00:40:12 +07 2026
+disk before: 352368700 KB free
+=== FIRST LAUNCH (cold)
+
+== Preparing the Python tool (first launch only)  [00:40:12]
+
+== Checking this computer  [00:40:12]
+Ready. 17 GB memory; 361 GB free
+
+== Installing the required packages (first launch only)  [00:40:12]
+
+== Getting the base model (first launch only, resumes if interrupted)  [00:40:14]
+Fetching 12 files:   0%|          | 0/12 [00:00<?, ?it/s]Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Fetching 12 files:   8%|▊         | 1/12 [00:00<00:03,  3.05it/s]Fetching 12 files:  17%|█▋        | 2/12 [00:00<00:02,  3.34it/s]Fetching 12 files:  58%|█████▊    | 7/12 [00:00<00:00, 12.62it/s]Fetching 12 files:  75%|███████▌  | 9/12 [00:00<00:00, 12.12it/s]Fetching 12 files:  92%|█████████▏| 11/12 [00:06<00:00,  1.11it/s]Fetching 12 files:  92%|█████████▏| 11/12 [00:20<00:00,  1.11it/s]Fetching 12 files: 100%|██████████| 12/12 [15:31<00:00, 168.82s/it]Fetching 12 files: 100%|██████████| 12/12 [15:31<00:00, 77.61s/it] 
+Model downloaded. No hash list is recorded yet, so file integrity was not checked.
+
+== Starting Studio  [00:55:48]
+Studio is running at http://127.0.0.1:8765
+
+You can close this window. Studio keeps running. To stop it, double-click 'Stop Veryn Model Studio.command'.
+FIRST LAUNCH SECONDS (until health ok): 939
+venv size: 392M   model cache: 2.6G
+{"status": "ok", "version": "1.0.0", "uptime_seconds": 1, "busy": true}
+=== warm-up job status
+warm status: 
+SECONDS FROM HEALTH TO MODEL LOADED: 302
+[{"load_seconds": 0.9, "prefix_seconds": 2.0}]
+{
+ "inference_available": true,
+ "loaded_now": "specialized",
+ "adapter_verified": {
+  "checked": true,
+  "adapter_config.json": {
+   "sha256": "952e3bf0f8d16e96293c627c9fa8587be7a52dd38a93aa18265ca2d9336338c3",
+   "matches_release": true
+  },
+  "adapters.safetensors": {
+   "sha256": "9bc0ca1025f0cd55799e3efdeefe0555a7bb34284e7eab4802981a0a18c3abc9",
+   "matches_release": true
+  },
+  "train.log": {
+   "sha256": "323ec6c1a5ef2d23271048c72f19991f40b76a4618d4e9a2e7ef9d141cc0d0b8",
+   "matches_release": true
+  },
+  "train_config.yaml": {
+   "sha256": "a630613e85fea59e168d9f3b3266b35ce50aeea806860906845601f4b4c69cc4",
+   "matches_release": true
+  },
+  "train_result.json": {
+   "sha256": "03b078f7a138acb2ecbf125fc4dbedc90cc5c60ba5dca1c0135aaff4197315d6",
+   "matches_release": true
+  },
+  "all_match": true
+ },
+ "environment": {
+  "machine": "macOS-26.6-arm64-arm-64bit",
+  "python": "3.11.18",
+  "prompt_version": "v10_prefix",
+  "mlx": "0.32.4",
+  "mlx_lm": "0.32.2"
+ }
+}
+=== programmatic API call against the launched app
+API generate: done valid: True seconds: 7.9 attempts: 1 subject: A second admin must approve payroll runs over $50,000 from December 1, 2026
+=== manifest from this download
+Fetching 12 files:   0%|          | 0/12 [00:00<?, ?it/s]Fetching 12 files: 100%|██████████| 12/12 [00:00<00:00, 4422.82it/s]
+manifest written: 12 files, 2.78 GB
+Fetching 12 files:   0%|          | 0/12 [00:00<?, ?it/s]Fetching 12 files: 100%|██████████| 12/12 [00:00<00:00, 4917.60it/s]
+Base model verified (12 files, 2.78 GB, 1s).
+=== stop, then warm restart timing
+Studio stopped.
+
+== Starting Studio  [01:01:07]
+Studio is running at http://127.0.0.1:8765
+
+You can close this window. Studio keeps running. To stop it, double-click 'Stop Veryn Model Studio.command'.
+WARM RESTART SECONDS (until health ok): 3
+Studio stopped.
+=== acceptance (real model)
+PASS environment: Apple silicon and MLX present 0.5 s
+PASS adapter files match the delivered release hashes 0.0 s
+Fetching 12 files:   0%|          | 0/12 [00:00<?, ?it/s]Fetching 12 files: 100%|██████████| 12/12 [00:00<00:00, 4497.51it/s]
+PASS real generation through the API (cold start, model load) 10.1 s
+PASS second generation (model already loaded) 7.1 s
+PASS greedy generation is repeatable 16.1 s
+PASS validate and render endpoints (good and tampered spec) 7.1 s
+FAIL custom brief evaluation from imported CSV 1.0 s
+Fetching 12 files:   0%|          | 0/12 [00:00<?, ?it/s]Fetching 12 files: 100%|██████████| 12/12 [00:00<00:00, 4334.82it/s]
+Fetching 12 files:   0%|          | 0/12 [00:00<?, ?it/s]Fetching 12 files: 100%|██████████| 12/12 [00:00<00:00, 4235.96it/s]
+Fetching 12 files:   0%|          | 0/12 [00:00<?, ?it/s]Fetching 12 files: 100%|██████████| 12/12 [00:00<00:00, 6379.17it/s]
+PASS comparison with live/recorded labels and blind mode 148.4 s
+PASS plain English errors for bad input 0.0 s
+Fetching 12 files:   0%|          | 0/12 [00:00<?, ?it/s]Fetching 12 files: 100%|██████████| 12/12 [00:00<00:00, 4928.19it/s]
+PASS Original 44 benchmark reproduction, specialized model, with comparison to the recorded reference specifications 453.6 s
+SOME CHECKS FAILED /Users/andmaverick/veryn_studio_fresh/veryn-model-studio/results/acceptance_20261125-010112
+DONE Wed Nov 25 01:11:56 +07 2026
