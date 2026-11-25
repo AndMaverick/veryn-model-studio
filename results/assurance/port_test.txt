@@ -1,0 +1,4 @@
+Studio could not start.
+Studio cannot start yet: - Port 8794 is used by another program. Close it, or start Studio with STUDIO_PORT set to a different number. 
+More detail is in: ~/veryn_studio_fresh/data_port/studio.log
+You can close this window. Studio keeps running. To stop it, double-click 'Stop Veryn Model Studio.command'.

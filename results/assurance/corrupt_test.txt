@@ -1,0 +1,8 @@
+START Wed Nov 25 09:47:43 +07 2026
+target: ~/veryn_corrupt_scratch/hf/hub/blobs/df/df003ad9e23ebd07d49bef5799528420c5a3e2e1996e5642fa8275c0658b6809
+hash before 69a68c0a961a64bb after cec9ffc73e2e329f
+RESULT rc=3
+Fetching 12 files:   0%|          | 0/12 [00:00<?, ?it/s]Fetching 12 files: 100%|██████████| 12/12 [00:00<00:00, 2436.66it/s]
+Some model files do not match the expected checksums: model.safetensors. Delete the model cache folder and start Studio again to re-download.
+PASS damaged file detected
+DONE Wed Nov 25 09:48:13 +07 2026

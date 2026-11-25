@@ -1,0 +1,9 @@
+START Wed Nov 25 09:53:39 +07 2026
+corrupted: 69a68c0a961a64bb -> cec9ffc73e2e329f
+after heal: 69a68c0a961a64bb
+RESULT rc=0
+Fetching 12 files:   0%|          | 0/12 [00:00<?, ?it/s]Fetching 12 files: 100%|██████████| 12/12 [00:00<00:00, 4188.02it/s]
+Some model files are damaged (model.safetensors). Repairing them automatically.
+Fetching 12 files:   0%|          | 0/12 [00:00<?, ?it/s]Fetching 12 files: 100%|██████████| 12/12 [24:45<00:00, 123.79s/it]Fetching 12 files: 100%|██████████| 12/12 [24:45<00:00, 123.79s/it]
+Base model verified (12 files, 2.78 GB, 1488s).
+DONE Wed Nov 25 10:18:52 +07 2026

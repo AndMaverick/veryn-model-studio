@@ -42,6 +42,10 @@ Everything is also available through a local API for scripts: see [docs/API.md](
 These were measured during the proof of concept. A rerun of the 44 briefs on a fresh install of this application, on the test Mac, measured the same: 38/44 and 43/44 for the specialized model (all 43 specifications identical to the recorded reference outputs) and 1/44 and 2/44 for the untuned model. Details in [docs/TESTING.md](docs/TESTING.md). Comparisons with a frontier model come from earlier model variants under different conditions and are not attributed to V20n; creative quality has not been independently rated for either model. The Understand page and `release_poc/4_Comparative_Assessment.docx` give every comparison with its limits.
 
 ## Documentation
+- Handover: [executive quickstart](docs/handover/EXECUTIVE_QUICKSTART.md), [engineering quickstart](docs/handover/ENGINEERING_QUICKSTART.md), [hardware and install](docs/handover/HARDWARE_AND_INSTALL.md), [repository access](docs/handover/REPOSITORY_ACCESS.md)
+- [Demonstration video (90 s, real app, real generation)](docs/video/Veryn_Model_Studio_Demo.mp4)
+- [Dreamforce 2027 comparison](docs/dreamforce/README.md)
+- [Third party licenses](THIRD_PARTY_LICENSES.md)
 - [Guide for everyday use](docs/GUIDE_ZEE.md)
 - [Guide for evaluation and comparison](docs/GUIDE_JAMES.md)
 - [Technical reference](docs/TECHNICAL_REFERENCE.md), [API](docs/API.md), [troubleshooting](docs/TROUBLESHOOTING.md)

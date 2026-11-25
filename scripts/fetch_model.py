@@ -79,6 +79,19 @@ if not want:
     print("Model downloaded. No hash list is recorded yet, so file integrity was not checked.")
     sys.exit(0)
 bad = [k for k, v in want.items() if files.get(k) != v]
+if bad and not os.environ.get("STUDIO_HEALED"):
+    # self repair: remove only the damaged files and download them again, with no action needed from the person
+    print("Some model files are damaged (" + ", ".join(bad) + "). Repairing them automatically.", flush=True)
+    for k in bad:
+        f = path / k
+        try:
+            real = f.resolve()
+            f.unlink()
+            real.unlink()
+        except OSError:
+            pass
+    os.environ["STUDIO_HEALED"] = "1"
+    os.execv(sys.executable, [sys.executable] + sys.argv)
 if bad:
     print("Some model files do not match the expected checksums: " + ", ".join(bad) + ". Delete the model cache folder and start Studio again to re-download.")
     sys.exit(3)

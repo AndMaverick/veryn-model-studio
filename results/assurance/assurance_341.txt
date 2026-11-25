@@ -1,0 +1,15 @@
+START Wed Nov 25 09:16:58 +07 2026
+1 clean install, first launch (no uv, no model cache, scratch HOME) | PASS | 734 s, health: {"status": "ok", "version": "1.0.0", "uptime_seconds": 1, "busy": true}
+2 real generation on the clean install | PASS | valid/attempts/seconds: True 1 18.6
+3 second launch while running | PASS | rc=0, reused running instance: 1 marker
+4 shutdown | PASS | Studio stopped. 
+5 restart after stop | PASS | 8 s
+6 relaunch after a crash (kill -9, stale pid file) | PASS | 9 s
+7 port already used by another program | CHECK | rc=0; message: Studio is running at http://127.0.0.1:8793 You can close this window. Studio keeps running. To stop it, double-click 'Stop Veryn Model Studio.command'. 
+8 start with no network and a warm cache | PASS | healthy
+9 documented Gatekeeper fix (xattr -dr com.apple.quarantine) | PASS | before: com.apple.quarantine , after: none. The Gatekeeper dialog itself was not shown: that needs a Finder double-click on a downloaded file
+10 .app wrapper builds | PASS | ~/veryn_assure_scratch/studio/Veryn Model Studio.app/Contents/Info.plist: OK ; codesign: Executable=~/veryn_assure_scratch/studio/Veryn Model Studio.app/Contents/MacOS/applet
+11 interrupted download resumes and verifies | PASS | interrupted at 33532 KB after 70 s, finished in 668 s, rc=0, Base model verified (12 files, 2.78 GB, 668s).
+12 a damaged model file is detected | FAIL | rc=0: Fetching 12 files:   0%|          | 0/12 [00:00<?, ?it/s]Fetching 12 files: 100%|██████████| 12/12 [00:00<00:00, 2333.41it/s] Base model verified (12 files, 2.78 GB, 7s). 
+13 main Studio restored | PASS | healthy
+DONE Wed Nov 25 09:44:07 +07 2026

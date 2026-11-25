@@ -1,5 +1,17 @@
 # Release notes
 
+## 1.1.0
+
+Release assurance and handover. No change to the model, the adapter or the research results.
+
+- **Fixed:** the launch window said "Studio keeps running" even after a failed start. It now says the start failed.
+- **Fixed:** a damaged model file is now removed and downloaded again automatically.
+- **Added:** executive and engineering quickstarts, hardware and install guide, repository access guide (`docs/handover/`).
+- **Added:** third party licenses (`THIRD_PARTY_LICENSES.md`) and a neutral license notice that defers to the written agreement.
+- **Added:** Dreamforce 2027 comparison against the supplied Veryn emails, with the failure included (`docs/dreamforce/`).
+- **Added:** demonstration video and the script that records it (`scripts/record_demo.py`).
+- **Verified:** clean install, restart, crash recovery, offline start, interrupted download and `.app` build. See [docs/TESTING.md](docs/TESTING.md).
+
 ## 1.0.0
 
 First release of Veryn Model Studio.

@@ -1,0 +1,38 @@
+[
+ {
+  "attempt": 1,
+  "seconds": 14.2,
+  "generation_tokens": 336,
+  "issues": [
+   {
+    "code": "schema",
+    "message": "sections[0].variant must be one of ['text', 'band', 'banner', 'stat', 'minimal', 'poster', 'split', 'framed', 'scene', 'stage', 'type', 'stat2', 'mark']"
+   }
+  ],
+  "raw": "{\"pattern\": \"event\", \"subject\": \"Dreamforce 2027: register now for the lowest price\", \"preheader\": \"San Francisco, September 21 to 23, 2027.\", \"theme\": {\"primary\": \"#155e75\", \"accent\": \"#f5b76e\", \"page\": \"dark\", \"surface\": \"white\", \"font\": \"serif_headline\", \"density\": \"comfortable\", \"corners\": \"soft\", \"button\": \"solid\", \"align\": \"left\"}, \"sections\": [{\"type\": \"hero\", \"variant\": \"dark\", \"headline\": \"Dreamforce 2027\", \"eyebrow\": \"San Francisco\", \"button\": true, \"edge\": \"curve\", \"headline_em\": \"2027\", \"em_style\": \"color\"}, {\"type\": \"event\", \"date\": \"September 21 to 23, 2027\", \"format\": \"San Francisco\", \"agenda\": [\"Marc Benioff opens the Main Keynote with leaders from NVIDIA, Anthropic, and Siemens\", \"AIforce, Agentforce, Data 360, and Slack each take their own keynote stage\"]}, {\"type\": \"callout\", \"tone\": \"good\", \"text\": \"Joining the list locks in the lowest registration price available, priority access to Dreamforce hotels, and first notice on every major announcement.\"}], \"cta\": {\"primary\": \"Join the List\"}}"
+ },
+ {
+  "attempt": 2,
+  "seconds": 14.8,
+  "generation_tokens": 329,
+  "issues": [
+   {
+    "code": "schema",
+    "message": "sections[0].variant must be one of ['text', 'band', 'banner', 'stat', 'minimal', 'poster', 'split', 'framed', 'scene', 'stage', 'type', 'stat2', 'mark']"
+   }
+  ],
+  "raw": "{\"pattern\": \"event\", \"subject\": \"Dreamforce 2027: register now for the lowest price\", \"preheader\": \"San Francisco, September 21 to 23, 2027.\", \"theme\": {\"primary\": \"#155e75\", \"accent\": \"#f5b76e\", \"page\": \"dark\", \"surface\": \"white\", \"font\": \"serif_headline\", \"density\": \"comfortable\", \"corners\": \"soft\", \"button\": \"solid\", \"align\": \"left\"}, \"sections\": [{\"type\": \"hero\", \"variant\": \"dark\", \"headline\": \"Dreamforce 2027\", \"eyebrow\": \"San Francisco\", \"button\": true, \"headline_em\": \"2027\", \"em_style\": \"color\"}, {\"type\": \"event\", \"date\": \"September 21 to 23, 2027\", \"format\": \"San Francisco\", \"agenda\": [\"Marc Benioff opens the Main Keynote with leaders from NVIDIA, Anthropic, and Siemens\", \"AIforce, Agentforce, Data 360, and Slack each take their own keynote stage\"]}, {\"type\": \"callout\", \"tone\": \"good\", \"text\": \"Joining the list locks in the lowest registration price available, priority access to Dreamforce hotels, and first notice on every major announcement.\"}], \"cta\": {\"primary\": \"Join the List\"}}"
+ },
+ {
+  "attempt": 3,
+  "seconds": 15.2,
+  "generation_tokens": 329,
+  "issues": [
+   {
+    "code": "schema",
+    "message": "sections[0].variant must be one of ['text', 'band', 'banner', 'stat', 'minimal', 'poster', 'split', 'framed', 'scene', 'stage', 'type', 'stat2', 'mark']"
+   }
+  ],
+  "raw": "{\"pattern\": \"event\", \"subject\": \"Dreamforce 2027: register now for the lowest price\", \"preheader\": \"San Francisco, September 21 to 23, 2027.\", \"theme\": {\"primary\": \"#155e75\", \"accent\": \"#f5b76e\", \"page\": \"dark\", \"surface\": \"white\", \"font\": \"serif_headline\", \"density\": \"comfortable\", \"corners\": \"soft\", \"button\": \"solid\", \"align\": \"left\"}, \"sections\": [{\"type\": \"hero\", \"variant\": \"dark\", \"headline\": \"Dreamforce 2027\", \"eyebrow\": \"San Francisco\", \"button\": true, \"headline_em\": \"2027\", \"em_style\": \"color\"}, {\"type\": \"event\", \"date\": \"September 21 to 23, 2027\", \"format\": \"San Francisco\", \"agenda\": [\"Marc Benioff opens the Main Keynote with leaders from NVIDIA, Anthropic, and Siemens\", \"AIforce, Agentforce, Data 360, and Slack each take their own keynote stage\"]}, {\"type\": \"callout\", \"tone\": \"good\", \"text\": \"Joining the list locks in the lowest registration price available, priority access to Dreamforce hotels, and first notice on every major announcement.\"}], \"cta\": {\"primary\": \"Join the List\"}}"
+ }
+]

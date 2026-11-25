@@ -32,11 +32,17 @@ The two sides are not the same kind of thing. The Veryn emails are finished camp
 
 ## Meaningful shortcomings
 
-1. Email 3 produced no valid email. The brief passes the schema check, and its required phrase list included "lowest registration price", so the most likely cause is a phrase-coverage failure inside the retry limit. This is a real limit of the Phase 1 model and is not hidden here.
+1. Email 3 produced no valid email. **Precise cause (from the recorded attempts):** the brief itself was valid and no fact, required phrase or prohibited claim was at fault. Each of the three attempts failed the same schema check, `sections[0].variant must be one of [text, band, banner, stat, minimal, poster, split, framed, scene, stage, type, stat2, mark]`. The model wrote `"variant": "dark"` for the hero in all three attempts. The brief's visual direction began "Dark hero with Salesforce blue button...", and the model used the word "dark" as a layout variant, which is not one of the allowed values (`dark` is not a hero variant; the palette is set separately in the theme). The retry feedback named the invalid value, but the model repeated it, so the retries did not help. It also set `page: dark` and a teal primary (`#155e75`) rather than Salesforce blue, so the brief's color direction was missed as well. The attempt records are in [email3_attempts.json](email3_attempts.json).
 2. Outputs are shorter and less persuasive than the human versions.
 3. No imagery or logo, by design of the renderer.
 4. Two valid results out of three is a small sample. It does not replace the 44-brief evaluation in `results/`.
 
 ## Where this points
 
-Veryn-specific specialization (Phase 2) would train on Veryn's own approved emails, which is where voice, module use and brand imagery would improve. That work has not started.
+Evidence supports these statements only:
+
+- The email 3 failure is a vocabulary slip between a free-text direction ("dark hero") and a fixed layout vocabulary. Training examples built from Veryn's real briefs, where phrases like "dark hero" map to valid hero variants and a named palette, and examples of correcting an invalid variant after validator feedback, are the direct way to address it. The evidence for this is the three identical failures above. Whether it would fix every such case is not shown by one brief.
+- Voice, module use and imagery gaps against James's emails are visible in the comparison. Training on Veryn's approved emails is the natural way to narrow them, but how far it would go has not been measured.
+- A narrow, non-model alternative exists: a mapping step for known visual-direction words before validation. It was not built or tested here, and the adapter was not changed.
+
+None of this has been started.

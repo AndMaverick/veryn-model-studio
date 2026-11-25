@@ -1,7 +1,12 @@
 Copyright (c) 2026 AndMaverick LLC.
 
-This repository is private and is provided for evaluation and operation by the parties named in the written agreement
-between AndMaverick LLC and Veryn Corporation. This file does not grant, assign or transfer any rights. Ownership of, and
-licenses to, the work product are governed by that agreement and by nothing stated in this repository.
+This repository is private. It is provided to Veryn Corporation as part of the Services described in the Independent
+Contractor Agreement Assignment Sheet dated October 13, 2026 between Veryn Corporation and AndMaverick LLC, together
+with the Standard Terms and Conditions it incorporates.
+
+This file does not grant, assign, transfer, license or limit any right. Ownership of, and licenses to, the commissioned
+deliverables, and AndMaverick LLC's existing rights, methodology and general development capabilities, are governed by
+that written agreement and by nothing stated in this repository. If anything in this repository appears to conflict with
+the agreement, the agreement controls.
 
 Third party components keep their own licenses; see THIRD_PARTY_LICENSES.md and NOTICE.md.

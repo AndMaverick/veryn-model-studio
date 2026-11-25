@@ -46,15 +46,29 @@ Definitions: "valid" means structure and fact checks pass. "Fully valid" adds th
 ## Automated tests
 `python -m pytest tests` runs 17 tests on any computer. They use a stand-in backend that replays recorded specifications, so they test Studio's code (API, validation, rendering, storage, blind mode, import, security headers, no credentials in the repository, and the external model protocol against a local mock server). They do not test the model. A browser test (`tests/ui_smoke.py`) drives every screen the same way.
 
+## Release assurance run (version 1.1.0)
+Run on the same Mac, in a scratch home with a restricted PATH (no `uv`, no model cache), by `queue` jobs recorded in `results/assurance/`.
+| # | Check | Result |
+|---|---|---|
+| 1 | Clean install, first launch, nothing preinstalled | Passed, 734 s (download limited), Studio healthy |
+| 2 | Real generation on that clean install | Passed, valid, 1 attempt, 18.6 s |
+| 3 | Second launch while running | Passed, reuses the running instance |
+| 4 | Shutdown | Passed |
+| 5 | Restart after stop | Passed, 8 s |
+| 6 | Relaunch after a crash (kill -9, stale pid file) | Passed, 9 s |
+| 7 | Port used by another program | Passed in a second run with a real blocker: clear message. The first run did not start its blocker (test fault). Defect found and fixed: the window then still said "Studio keeps running". |
+| 8 | Start with no network and a warm cache | Passed |
+| 9 | Quarantine flag removal (Gatekeeper procedure) | Passed on a quarantined copy |
+| 10 | `.app` wrapper builds, `plutil` valid, code signed (ad hoc) | Passed |
+| 11 | Interrupted download resumes and verifies | Passed (interrupted at 70 s, completed, 12 files verified) |
+| 12 | Damaged model file | Detected (rc 3). The first run could not change the file (read-only cache) and was invalid. Rerun on a copy: detected. Defect fixed: a damaged file is now removed and downloaded again automatically; tested on a corrupted copy, the repaired file hash matched the original (24 min on this connection). |
+| 13 | Dreamforce comparison | See [docs/dreamforce](dreamforce/README.md): 2 of 3 valid first attempt |
+
 ## Unverified (not run, or not run on a real target)
-- **Double-clicking the launcher in Finder, including the macOS Gatekeeper prompt.** The same script was run from a shell. The `.command` file is plain bash; the right-click Open step is standard but untested here.
-- **`Veryn Model Studio.app`** wrapper (`scripts/make_app.sh`). Written, not built or opened.
-- **A truly clean Mac.** The test Mac already had `uv` and a cached Python 3.11, so the launcher's installation of `uv` and Python from scratch was not exercised. The Mac's built in `python3` and `git` are placeholders that ask to install developer tools; the launcher is written to avoid them, and that is the reason it installs its own Python first.
-- **Stalled or interrupted downloads.** The watchdog that restarts a stalled download is written and ran on an already complete cache only. Resume after a real interruption was not tested.
-- **Low disk space, busy port and failure dialogs.** Code paths exist; they were not provoked on the Mac.
-- **Other hardware and software:** Intel Macs (unsupported by design), 8 GB Macs, other macOS versions, Safari and Firefox (only Chrome and Chromium were used).
+- **The Gatekeeper dialog itself and a Finder double-click on a downloaded copy.** Gatekeeper only appears for files that arrive from the internet and are opened by hand. The shell path, the quarantine-removal command and the `.app` build were tested; the dialog was not seen. The documented steps are in `docs/handover/HARDWARE_AND_INSTALL.md`.
+- **A truly clean Mac with a different account.** The scratch home had no `uv`, no Python and no model cache, but it ran on the same Mac with its system packages.
+- **Low disk space and failure dialogs.**
+- **Other hardware and software:** Intel Macs (unsupported by design), 8 GB Macs, other macOS versions, Safari and Firefox.
 - **Configured external models against a real hosted service.** Only the protocol was tested against a local mock.
-- **Hosted evaluation** was investigated in writing (`HOSTED_EVALUATION.md`) and not built or provisioned.
-- **Cloning the private repository from a computer with Git** from the Mac itself (the Mac has no usable Git). The clone-and-run check was done on a separate Linux computer from the repository.
-- **The five minute demo recording.** A script (`DEMO_SCRIPT.md`) exists; no video was made.
-- **Creative quality.** Not assessed by this work; validity is not quality.
+- **Hosted evaluation** was investigated in writing and not built.
+- **Creative quality.** Not independently assessed; validity is not quality.
