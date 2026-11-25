@@ -1,0 +1,151 @@
+[
+ {
+  "brief_id": "df1-opener",
+  "valid": true,
+  "attempts": 1,
+  "seconds": 18.8,
+  "wall_seconds": 28.2,
+  "first_attempt_valid": true,
+  "peak_memory_gb": 3.33,
+  "subject": "Dreamforce 2027: San Francisco, September 21 to 23",
+  "errors": null,
+  "spec": {
+   "pattern": "event",
+   "subject": "Dreamforce 2027: San Francisco, September 21 to 23",
+   "preheader": "Marc Benioff leads, with sessions for CIOs, CRM teams and RevOps.",
+   "theme": {
+    "primary": "#0070D2",
+    "accent": "#f8f1e5",
+    "page": "light",
+    "surface": "white",
+    "font": "serif_headline",
+    "density": "comfortable",
+    "corners": "soft",
+    "button": "solid",
+    "align": "left"
+   },
+   "sections": [
+    {
+     "type": "hero",
+     "variant": "stage",
+     "eyebrow": "San Francisco",
+     "headline": "Dreamforce 2027",
+     "headline_em": "2027",
+     "em_style": "color",
+     "sub": "September 21 to 23, 2027, with Salesforce+ for those online.",
+     "button": true,
+     "image": {
+      "art": "aurora",
+      "shape": "plain",
+      "side": "right",
+      "alt": ""
+     },
+     "edge": "curve"
+    },
+    {
+     "type": "cards",
+     "cols": 3,
+     "items": [
+      {
+       "title": "Keynote",
+       "body": "Marc Benioff leads alongside leaders from NVIDIA, Anthropic, and Siemens."
+      },
+      {
+       "title": "Agentforce",
+       "body": "CIOs and IT Directors map where Agentforce fits the stack."
+      },
+      {
+       "title": "Data 360",
+       "body": "CRM Directors and Platform Owners get hands-on with Data 360."
+      }
+     ]
+    },
+    {
+     "type": "list",
+     "heading": "For RevOps leaders",
+     "items": [
+      "Validate the marketing-to-sales-to-service handoff",
+      "Join the list now for the lowest price and priority hotel booking"
+     ]
+    }
+   ],
+   "cta": {
+    "primary": "Explore Dreamforce 2027"
+   }
+  }
+ },
+ {
+  "brief_id": "df2-deepdive",
+  "valid": true,
+  "attempts": 1,
+  "seconds": 16.0,
+  "wall_seconds": 16.3,
+  "first_attempt_valid": true,
+  "peak_memory_gb": 3.28,
+  "subject": "The Agentforce Keynote returns to Dreamforce 2027",
+  "errors": null,
+  "spec": {
+   "pattern": "event",
+   "subject": "The Agentforce Keynote returns to Dreamforce 2027",
+   "preheader": "September 21 to 23 in San Francisco.",
+   "theme": {
+    "primary": "#0070D2",
+    "accent": "#b8a9e8",
+    "page": "light",
+    "surface": "white",
+    "font": "serif_headline",
+    "density": "comfortable",
+    "corners": "square",
+    "button": "solid",
+    "align": "left"
+   },
+   "sections": [
+    {
+     "type": "hero",
+     "variant": "split",
+     "headline": "The Agentforce Keynote",
+     "eyebrow": "San Francisco, September 21 to 23, 2027",
+     "image": {
+      "art": "aurora",
+      "shape": "circle",
+      "alt": "",
+      "side": "right"
+     },
+     "button": false,
+     "edge": "slant",
+     "headline_em": "Agentforce Keynote",
+     "em_style": "color"
+    },
+    {
+     "type": "list",
+     "heading": "Then there are the hands-on sessions",
+     "items": [
+      "The session shows how Agentforce customers get started fast with out-of-the-box agents, then customize them for the outcomes their business needs",
+      "Hands-on trainings and Partner Lounge sessions follow the keynote, where teams can test agent configurations with the product teams behind them"
+     ],
+     "bg": "tint"
+    },
+    {
+     "type": "callout",
+     "tone": "info",
+     "text": "The keynote is part of a 500+ session lineup."
+    }
+   ],
+   "cta": {
+    "primary": "See What's Planned"
+   }
+  }
+ },
+ {
+  "brief_id": "df3-close",
+  "valid": false,
+  "attempts": 3,
+  "seconds": 44.2,
+  "wall_seconds": 44.2,
+  "first_attempt_valid": false,
+  "peak_memory_gb": 3.42,
+  "subject": null,
+  "errors": null,
+  "spec": null
+ }
+]

@@ -1,4 +1,7 @@
-Copyright (c) 2026 AndMaverick LLC. All rights reserved.
+Copyright (c) 2026 AndMaverick LLC.
 
-This repository is private. No license to use, copy, modify or distribute is granted except as agreed in writing by
-AndMaverick LLC. Third party components keep their own licenses; see NOTICE.md.
+This repository is private and is provided for evaluation and operation by the parties named in the written agreement
+between AndMaverick LLC and Veryn Corporation. This file does not grant, assign or transfer any rights. Ownership of, and
+licenses to, the work product are governed by that agreement and by nothing stated in this repository.
+
+Third party components keep their own licenses; see THIRD_PARTY_LICENSES.md and NOTICE.md.
