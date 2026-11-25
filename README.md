@@ -11,7 +11,17 @@ The model is a small open model (Ministral 3B, 4 bit) with a LoRA adapter (V20n)
 Studio checks the computer, installs what it needs, downloads and verifies the base model, starts the local service and opens your browser. To stop it, double-click **Stop Veryn Model Studio.command**.
 
 ### First launch: measured size and time
-{{FIRST_LAUNCH}}
+Measured on a MacBook Air (Apple silicon, 16 GB, macOS 26.6) installing from the source ZIP with a clean model cache:
+
+| | |
+|---|---|
+| Download | 2.78 GB base model (one time), plus a 392 MB Python environment |
+| First launch, start to ready | **15.6 minutes on a 3 MB/s connection**; 15 min 31 s of it was the model download, so on a faster connection it is mostly the download time. Package installs came from a warm cache on the test Mac and will take longer on a Mac that has never installed them (not measured). |
+| Later launches | about **3 seconds** to Studio answering; the model loads in about a second when the first request arrives |
+| One email | about **7 seconds** once loaded; **10 seconds** for the first of a session |
+| Memory | about 3.1 to 3.4 GB while generating |
+
+Needs: a Mac with Apple silicon (M1 or newer), macOS 13 or later, 8 GB memory or more, about 8 GB free disk for the first launch, and an internet connection for the first launch only. See [docs/TESTING.md](docs/TESTING.md) for exactly what was and was not tested.
 
 ## What is in it
 | Home action | What it does |
@@ -29,7 +39,7 @@ Everything is also available through a local API for scripts: see [docs/API.md](
 | Valid on first attempt | 1 / 44 | 38 / 44 |
 | Valid after up to 3 attempts | 2 / 44 (about 5%) | 43 / 44 (about 98%) |
 
-These were measured during the proof of concept. [docs/TESTING.md](docs/TESTING.md) records what a rerun on a fresh install of this application measured. Comparisons with a frontier model come from earlier model variants under different conditions and are not attributed to V20n; creative quality has not been independently rated for either model. The Understand page and `release_poc/4_Comparative_Assessment.docx` give every comparison with its limits.
+These were measured during the proof of concept. A rerun of the 44 briefs on a fresh install of this application, on the test Mac, measured the same: 38/44 and 43/44 for the specialized model (all 43 specifications identical to the recorded reference outputs) and 1/44 and 2/44 for the untuned model. Details in [docs/TESTING.md](docs/TESTING.md). Comparisons with a frontier model come from earlier model variants under different conditions and are not attributed to V20n; creative quality has not been independently rated for either model. The Understand page and `release_poc/4_Comparative_Assessment.docx` give every comparison with its limits.
 
 ## Documentation
 - [Guide for everyday use](docs/GUIDE_ZEE.md)
