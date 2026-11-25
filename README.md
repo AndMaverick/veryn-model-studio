@@ -57,3 +57,76 @@ The 58 MB adapter is committed as a normal file (under GitHub's limit). The base
 
 ## Privacy
 Studio listens on 127.0.0.1 only. Briefs, outputs and history stay in `~/Veryn Model Studio Data`. No credentials or client campaign data are in this repository. See [NOTICE.md](NOTICE.md) for third party components.
+
+## Screenshots
+
+Captured from the running app on an Apple-silicon Mac (live generation, not mockups).
+
+**Home**
+
+![Home](docs/screenshots/01_home.png)
+
+**Studio brief**
+
+![Studio brief](docs/screenshots/02_studio_brief.png)
+
+**Studio result desktop**
+
+![Studio result desktop](docs/screenshots/03_studio_result_desktop.png)
+
+**Studio result mobile**
+
+![Studio result mobile](docs/screenshots/04_studio_result_mobile.png)
+
+**Studio attempts**
+
+![Studio attempts](docs/screenshots/05_studio_attempts.png)
+
+**Studio spec**
+
+![Studio spec](docs/screenshots/06_studio_spec.png)
+
+**Compare live vs recorded**
+
+![Compare live vs recorded](docs/screenshots/07_compare_live_vs_recorded.png)
+
+**Compare untuned**
+
+![Compare untuned](docs/screenshots/08_compare_untuned.png)
+
+**Blind hidden**
+
+![Blind hidden](docs/screenshots/09_blind_hidden.png)
+
+**Blind revealed**
+
+![Blind revealed](docs/screenshots/10_blind_revealed.png)
+
+**Evaluate home**
+
+![Evaluate home](docs/screenshots/11_evaluate_home.png)
+
+**Evaluate 44 specialized**
+
+![Evaluate 44 specialized](docs/screenshots/12_evaluate_44_specialized.png)
+
+**Evaluate inspect brief**
+
+![Evaluate inspect brief](docs/screenshots/13_evaluate_inspect_brief.png)
+
+**Understand research**
+
+![Understand research](docs/screenshots/14_understand_research.png)
+
+**Understand how built**
+
+![Understand how built](docs/screenshots/15_understand_how_built.png)
+
+**Understand materials**
+
+![Understand materials](docs/screenshots/16_understand_materials.png)
+
+**Understand api**
+
+![Understand api](docs/screenshots/17_understand_api.png)
+
