@@ -17,8 +17,15 @@ with sync_playwright() as p:
     pg.on("pageerror", lambda e: errs.append(str(e)))
     pg.on("console", lambda m: errs.append(m.text) if m.type == "error" else None)
 
+    pg.add_init_script("document.addEventListener('DOMContentLoaded',()=>{const st=document.createElement('style');st.textContent='header.top{position:static!important}';document.head.append(st)})")
+
     def shot(name, full=True):
-        pg.screenshot(path=str(OUT / f"{name}.png"), full_page=full)
+        # size the window to the page instead of stitching a full page capture (stitching blanks out iframes)
+        h = min(int(pg.evaluate("document.documentElement.scrollHeight")), 3400)
+        pg.set_viewport_size({"width": 1360, "height": max(h, 700)})
+        time.sleep(0.8)
+        pg.screenshot(path=str(OUT / f"{name}.png"), full_page=False)
+        pg.set_viewport_size({"width": 1360, "height": 900})
         log.append(name)
         print("captured", name, flush=True)
 
@@ -37,12 +44,13 @@ with sync_playwright() as p:
     pg.goto(BASE + "/#/compare"); pg.wait_for_selector("#runc")
     pg.uncheck("#s2")
     pg.click("#runc"); pg.wait_for_selector(".cmpgrid", timeout=300000); time.sleep(3); shot("07_compare_live_vs_recorded")
+    pg.goto(BASE + "/#/studio"); pg.wait_for_selector("#smp")
     pg.goto(BASE + "/#/compare"); pg.wait_for_selector("#runc")
     pg.uncheck("#s1"); pg.uncheck("#s3")
-    pg.click("#runc"); pg.wait_for_selector(".cmpgrid", timeout=900000); time.sleep(3); shot("08_compare_untuned")
+    pg.click("#runc"); pg.wait_for_selector(".cmpgrid .badge.live", timeout=900000); time.sleep(3); shot("08_compare_untuned")
     # Blind mode
+    pg.goto(BASE + "/#/studio"); pg.wait_for_selector("#smp")
     pg.goto(BASE + "/#/compare"); pg.wait_for_selector(".pickc")
-    pg.locator(".pickc").first.check()
     # pick a comparison that has two rendered emails: the live specialized + recorded one is the second newest
     boxes = pg.locator(".pickc")
     for i in range(boxes.count()):
