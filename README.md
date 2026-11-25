@@ -21,7 +21,7 @@ Measured on a MacBook Air (Apple silicon, 16 GB, macOS 26.6) installing from the
 | One email | about **7 seconds** once loaded; **10 seconds** for the first of a session |
 | Memory | about 3.1 to 3.4 GB while generating |
 
-Needs: a Mac with Apple silicon (M1 or newer), macOS 13 or later, 8 GB memory or more, about 8 GB free disk for the first launch, and an internet connection for the first launch only. See [docs/TESTING.md](docs/TESTING.md) for exactly what was and was not tested.
+Needs: a Mac with Apple silicon (M1 or newer), macOS 13 or later and 8 GB memory or more (these minimums are the launcher's checks; only a 16 GB Mac on macOS 26.6 was tested), about 8 GB free disk for the first launch, and an internet connection for the first launch only. See [docs/TESTING.md](docs/TESTING.md) for exactly what was and was not tested.
 
 ## What is in it
 | Home action | What it does |
