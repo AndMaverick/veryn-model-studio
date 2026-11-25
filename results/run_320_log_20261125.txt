@@ -1,0 +1,15 @@
+START Wed Nov 25 01:15:26 +07 2026
+--- fetch/verify (exercises the download watchdog on an already complete cache)
+Fetching 12 files:   0%|          | 0/12 [00:00<?, ?it/s]Fetching 12 files: 100%|██████████| 12/12 [00:00<00:00, 4298.18it/s]
+Base model verified (12 files, 2.78 GB, 6s).
+--- acceptance: custom CSV + untuned 44
+Fetching 12 files:   0%|          | 0/12 [00:00<?, ?it/s]Fetching 12 files: 100%|██████████| 12/12 [00:00<00:00, 4590.63it/s]
+PASS custom brief evaluation from imported CSV 9.2 s
+Fetching 12 files:   0%|          | 0/12 [00:00<?, ?it/s]Fetching 12 files: 100%|██████████| 12/12 [00:00<00:00, 4246.32it/s]
+PASS Original 44 benchmark, untuned model (informational: records what this run measured) 2499.7 s
+ALL PASSED /Users/andmaverick/veryn_studio_fresh/veryn-model-studio/results/acceptance_20261125-011532
+--- leave Studio running for screenshots
+Studio is running at http://127.0.0.1:8765
+
+You can close this window. Studio keeps running. To stop it, double-click 'Stop Veryn Model Studio.command'.
+DONE Wed Nov 25 01:57:29 +07 2026

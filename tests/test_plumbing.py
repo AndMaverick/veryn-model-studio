@@ -156,3 +156,29 @@ def test_no_credentials_in_repo():
     root = config.REPO_ROOT
     out = subprocess.run(["git", "grep", "-nIE", r"(ghp_[A-Za-z0-9]{20,}|sk-[A-Za-z0-9]{20,}|hf_[A-Za-z0-9]{20,}|AKIA[0-9A-Z]{16})"], cwd=root, capture_output=True, text=True).stdout
     assert out.strip() == "", out
+
+
+def test_external_model_protocol_with_mock_endpoint(base, monkeypatch):
+    """Protocol test only: a local stand-in that speaks the OpenAI chat format. It proves the request/response handling and
+    that the same validators apply. It says nothing about any real hosted model."""
+    import threading
+    from http.server import BaseHTTPRequestHandler, HTTPServer
+    v = V44[4]
+    spec = json.loads((config.RECORDED_V20N_VALID44 / f"{v['id']}.json").read_text())
+
+    class M(BaseHTTPRequestHandler):
+        def log_message(self, *a): pass
+        def do_POST(self):
+            n = int(self.headers["Content-Length"]); self.rfile.read(n)
+            self.assert_auth = self.headers.get("Authorization")
+            body = json.dumps({"choices": [{"message": {"content": json.dumps(spec)}}], "usage": {"completion_tokens": 50, "prompt_tokens": 10}}).encode()
+            self.send_response(200); self.send_header("Content-Length", str(len(body))); self.end_headers(); self.wfile.write(body)
+    srv = HTTPServer(("127.0.0.1", 0), M)
+    threading.Thread(target=srv.serve_forever, daemon=True).start()
+    monkeypatch.setenv("MOCK_KEY_ENV", "not-a-real-key")
+    s, r = call(base, "/api/external-models", {"name": "mock", "endpoint": f"http://127.0.0.1:{srv.server_address[1]}/v1", "model": "m", "api_key_env": "MOCK_KEY_ENV"})
+    assert s == 200
+    s, r = call(base, "/api/comparisons?wait=1", {"brief": v, "sources": ["configured"], "configured": ["mock"]})
+    e = r["job"]["result"]["entries"]
+    assert len(e) == 1 and e[0]["provenance"] == "configured" and e[0]["technical"]["valid"] is True
+    srv.shutdown()

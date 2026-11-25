@@ -1,0 +1,76 @@
+{
+ "started": "20261125-011532",
+ "machine": "macOS-26.6-arm64-arm-64bit",
+ "python": "3.11.18",
+ "checks": [
+  {
+   "name": "custom brief evaluation from imported CSV",
+   "passed": true,
+   "detail": {
+    "accepted": 1,
+    "summary": {
+     "briefs": 1,
+     "first_attempt_valid": 1,
+     "first_attempt_rate": 1.0,
+     "final_valid": 1,
+     "final_rate": 1.0,
+     "final_valid_and_required_facts_all_present": 1,
+     "required_fact_adherence": 1.0,
+     "required_fact_adherence_note": "Share of briefs whose final email passes every check including all required phrases and coverage.",
+     "median_seconds": 5.6,
+     "mean_attempts": 1.0,
+     "attempt_histogram": {
+      "1": 1
+     },
+     "failure_reasons": {}
+    }
+   },
+   "seconds": 9.2
+  },
+  {
+   "name": "Original 44 benchmark, untuned model (informational: records what this run measured)",
+   "passed": true,
+   "detail": {
+    "run_id": "eval-20261125-011542-493f",
+    "summary": {
+     "briefs": 44,
+     "first_attempt_valid": 1,
+     "first_attempt_rate": 0.023,
+     "final_valid": 2,
+     "final_rate": 0.045,
+     "final_valid_and_required_facts_all_present": 0,
+     "required_fact_adherence": 0.0,
+     "required_fact_adherence_note": "Share of briefs whose final email passes every check including all required phrases and coverage.",
+     "median_seconds": 46.1,
+     "mean_attempts": 3.0,
+     "attempt_histogram": {
+      "3": 44
+     },
+     "failure_reasons": {
+      "sections[0].headline_em must be words that appear inside the headline exactly": 18,
+      "cta.primary (button label) is required": 15,
+      "sections[1].agenda must be text": 6,
+      "sections[1].body must be text": 4,
+      "JSON parse error: Expecting property name enclosed in double quotes: line 6 column 28 (cha": 4,
+      "sections[2].agenda must be text": 3,
+      "JSON parse error: Expecting property name enclosed in double quotes: line 7 column 28 (cha": 2,
+      "sections[0].stat.value is required for variant stat": 2,
+      "sections[2].items[1].title is required": 2,
+      "these numbers are not in the facts, remove them: $50, 50,000": 1,
+      "badge 'Dec 1, 2026.' must be words copied from the facts": 1,
+      "sections[2].items[0].title is required": 1,
+      "sections[2].items[2].title is required": 1,
+      "sections[1].items[0].value is too long (48 characters, max 24); shorten it without droppin": 1,
+      "sections[1].items[1].value is too long (57 characters, max 24); shorten it without droppin": 1
+     }
+    },
+    "wall_seconds": 2499.3,
+    "recorded_headline": "1/44 first attempt, 2/44 final",
+    "matches_recorded": true
+   },
+   "seconds": 2499.7
+  }
+ ],
+ "finished": "20261125-015722",
+ "all_passed": true
+}
