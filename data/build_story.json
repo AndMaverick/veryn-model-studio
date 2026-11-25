@@ -51,7 +51,6 @@
    "why": "Only the small adapter is trained. The base model files are untouched."
   }
  ],
- "claude_assistance": "A frontier language model (Claude) assisted in preparing the training material: it helped draft and expand briefs and ideal specifications under direction, and every pair then had to pass the automated validators above. It also served as the benchmark reference model in the comparison. It did not train, and is not part of, the delivered model.",
  "adapter_explainer": "An adapter is a small file of extra weights that is applied on top of a base model while it runs. Here the adapter is 60.8 MB while the base model is many times larger (the exact download size is shown on the Understand page once measured). Removing the adapter returns the original model, which is how Studio runs the Original Ministral for comparison.",
  "base_unchanged": "The base model is downloaded from its public repository at a pinned revision and is never modified.",
  "timeline": [
