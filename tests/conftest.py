@@ -5,13 +5,14 @@ os.environ["STUDIO_HOME"] = HOME
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent.parent))
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from studio import server, engine  # noqa
-from scripted_backend import ScriptedBackend  # noqa
+from scripted_backend import ScriptedBackend, ScriptedInterpBackend  # noqa
+from chat_fixtures import READINGS  # noqa
 
 
 @pytest.fixture(scope="session")
 def base():
     be = ScriptedBackend()
-    srv = server.make_server(engine.Engine(be), "127.0.0.1", 0)
+    srv = server.make_server(engine.Engine(be), "127.0.0.1", 0, interp_engine=engine.Engine(ScriptedInterpBackend(READINGS)))
     port = srv.server_address[1]
     threading.Thread(target=srv.serve_forever, daemon=True).start()
     yield f"http://127.0.0.1:{port}"

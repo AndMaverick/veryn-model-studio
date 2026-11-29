@@ -65,6 +65,15 @@ def render_spec(spec, brief):
     return html, notes
 
 
+def render_package(spec, brief):
+    """The same email with its images as separate PNG files (assets/<name>.png) instead of embedded data. Returns (html, {filename: bytes}).
+    The embedded form used for previews can be several megabytes and many email clients do not show it; this form is for sending."""
+    if render11 is None:
+        raise RuntimeError("The renderer needs Pillow and numpy (" + (RENDER_ERROR or "missing") + ").")
+    html, _notes, assets = render11(spec, brief, asset_dir=None, asset_base="assets/", inline=False)
+    return html, assets
+
+
 # ---- generation helpers (copied from the release script) ----
 def _tidy_line(t):
     t = re.sub(r"^[\"'`\s]+|[\"'`\s]+$", "", t.strip().split("\n")[0])
@@ -151,6 +160,7 @@ class MLXBackend:
         from huggingface_hub import snapshot_download
         from mlx_lm import load
         self.model = self.tok = self.base_cache = None
+        self._prefix_key = None
         gc.collect()
         try:
             mx.clear_cache()
@@ -189,6 +199,28 @@ class MLXBackend:
             self.model(mx.array(P[i:i + 512])[None], cache=cache)
         mx.eval([c.state for c in cache])
         self.prefix, self.base_cache, self.prefix_seconds = P, cache, round(time.time() - t0, 1)
+
+    def ensure_prefix(self, key, contents):
+        """Cache the model state for the shared opening of a family of prompts (the fixed instructions and example of the prompt reader).
+        The cache is used only when a prompt starts with exactly those tokens, so output is unchanged; it only skips re-reading them."""
+        if getattr(self, "_prefix_key", None) == key and self.base_cache is not None:
+            return
+        import mlx.core as mx
+        from mlx_lm.models.cache import make_prompt_cache
+        toks = [self._encode(self.tok.apply_chat_template([{"role": "user", "content": c}], add_generation_prompt=True, tokenize=False)) for c in contents]
+        P = toks[0]
+        for t in toks[1:]:
+            k = 0
+            while k < min(len(P), len(t)) and P[k] == t[k]:
+                k += 1
+            P = P[:k]
+        P = P[:-1] if len(P) > 1 else P
+        t0 = time.time()
+        cache = make_prompt_cache(self.model)
+        for i in range(0, len(P), 512):
+            self.model(mx.array(P[i:i + 512])[None], cache=cache)
+        mx.eval([c.state for c in cache])
+        self.prefix, self.base_cache, self.prefix_seconds, self._prefix_key = P, cache, round(time.time() - t0, 1), key
 
     def gen(self, messages, temp=0.0, seed=config.SEED, max_tokens=config.MAX_TOKENS):
         import mlx.core as mx
@@ -240,6 +272,7 @@ class Engine:
                      max_tokens=config.MAX_TOKENS, progress=None, field_repair=True, targeted_feedback=True):
         """Generate, validate and render one email. Returns (record, spec_or_None, html_or_None)."""
         P = progress or (lambda *_: None)
+        _wall0 = time.time()
         self.use(kind)
         gen = lambda msgs: self.backend.gen(msgs, temp=temp, seed=seed, max_tokens=max_tokens)  # noqa: E731
         b = brief
@@ -349,14 +382,17 @@ class Engine:
         html = None
         if spec is not None and final_ok:
             P("Rendering the email")
+            _r0 = time.time()
             try:
                 html, notes = render_spec(spec, b)
+                rec["render_seconds"] = round(time.time() - _r0, 2)
                 rec["rendered"] = True
                 rec["render_notes"] = notes
             except Exception as e:  # noqa
                 rec["render_error"] = repr(e)
         else:
             spec = spec if (spec is not None and final_ok) else None
+        rec["wall_seconds"] = round(time.time() - _wall0, 2)
         return rec, spec, html
 
     def environment(self):

@@ -1,0 +1,47 @@
+START Sun Nov 29 13:31:18 +07 2026
+--- adapter checksum
+9bc0ca1025f0cd55799e3efdeefe0555a7bb34284e7eab4802981a0a18c3abc9  ./release_poc/3_Adapter/adapters/V20_r16_s8_l16_lr1e5_it600_prefix_v20/adapters.safetensors
+--- unit tests
+/Users/andmaverick/veryn_studio_fresh/veryn-model-studio/.venv/bin/python: No module named pytest
+/Users/andmaverick/veryn_studio_fresh/veryn-model-studio/.venv/bin/python: No module named pip
+/Users/andmaverick/veryn_studio_fresh/veryn-model-studio/.venv/bin/python: No module named pytest
+--- server for examples
+valid: True | subject: Northwind Identity 4.0: continuous access reviews | seconds: 7.1
+lost or recovered from your prompt: ['Northwind Identity 4.0']
+versions: 2 | change scope: subject
+real 24.98
+user 0.03
+sys 0.01
+"label": "Revised cta"
+"label": "Reserve my seat"
+"label": "Revised cta"
+"label": "Reserve my seat"
+5. Download a version as a zip you can send (index.html plus images as files)
+-rw-r--r--  1 andmaverick  staff  2084 Nov 29 13:32 email_v1.zip
+-rw-r--r--  1 andmaverick  staff  2087 Nov 29 13:32 email_v2.zip
+6. What an error looks like (plain English, with an HTTP status)
+{"error": "'prompt' is required", "hint": null}  HTTP 400
+real 26.77
+user 0.05
+sys 0.07
+queue/650_regression_final.job: line 23: 41351 Terminated: 15          "$PY" -m studio.server > "$O/server.log" 2>&1
+--- research benchmark: Original 44 specialized and untuned, rerun on this version
+PASS environment: Apple silicon and MLX present 0.7 s
+PASS adapter files match the delivered release hashes 0.0 s
+Fetching 12 files:   0%|          | 0/12 [00:00<?, ?it/s]Fetching 12 files: 100%|██████████| 12/12 [00:00<00:00, 3943.56it/s]
+PASS real generation through the API (cold start, model load) 11.1 s
+PASS second generation (model already loaded) 7.1 s
+PASS greedy generation is repeatable 18.1 s
+PASS validate and render endpoints (good and tampered spec) 8.1 s
+PASS custom brief evaluation from imported CSV 7.1 s
+Fetching 12 files:   0%|          | 0/12 [00:00<?, ?it/s]Fetching 12 files: 100%|██████████| 12/12 [00:00<00:00, 5560.28it/s]
+Fetching 12 files:   0%|          | 0/12 [00:00<?, ?it/s]Fetching 12 files: 100%|██████████| 12/12 [00:00<00:00, 3721.93it/s]
+Fetching 12 files:   0%|          | 0/12 [00:00<?, ?it/s]Fetching 12 files: 100%|██████████| 12/12 [00:00<00:00, 5760.75it/s]
+PASS comparison with live/recorded labels and blind mode 188.6 s
+PASS plain English errors for bad input 0.0 s
+Fetching 12 files:   0%|          | 0/12 [00:00<?, ?it/s]Fetching 12 files: 100%|██████████| 12/12 [00:00<00:00, 4653.01it/s]
+PASS Original 44 benchmark reproduction, specialized model, with comparison to the recorded reference specifications 479.7 s
+Fetching 12 files:   0%|          | 0/12 [00:00<?, ?it/s]Fetching 12 files: 100%|██████████| 12/12 [00:00<00:00, 4461.23it/s]
+PASS Original 44 benchmark, untuned model (informational: records what this run measured) 2502.8 s
+ALL PASSED /Users/andmaverick/veryn_studio_fresh/v12/results/acceptance_20261129-133215
+DONE Sun Nov 29 14:26:00 +07 2026

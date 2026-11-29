@@ -1,0 +1,24 @@
+[
+ {
+  "id": "p1_dreamforce_dark_hero",
+  "title": "Claude-style prompt, dark dramatic hero (the case that failed in the review)",
+  "prompt": "You are a senior B2B email designer. Create the opening email for the Dreamforce 2027 campaign.\n\nBRAND: Salesforce Dreamforce, the annual enterprise AI and SaaS conference.\nAUDIENCE: CIOs, IT Directors, CRM Directors and Revenue Operations leaders at midmarket and enterprise B2B companies.\nOBJECTIVE: Introduce Dreamforce 2027 and give the reader one reason the in-person event matters for a decision they are working through. Low pressure.\n\nKEY FACTS\n- Dreamforce 2027 returns to San Francisco on September 21 to 23, 2027, with Salesforce+ for those online.\n- Marc Benioff leads the main keynote alongside leaders from NVIDIA, Anthropic and Siemens.\n- Last year's event spanned 500+ sessions, hands-on trainings and role-specific collections.\n- CIOs and IT Directors map where Agentforce fits the stack.\n- Join the list now for priority hotel booking.\n\nCREATIVE DIRECTION\nOpen with a dark, dramatic hero: deep navy (#0B1F3A) background, a large poster-style headline with one phrase emphasised in Salesforce blue (#0070D2), and generous space. Below it use clean white sections with soft rounded cards. Serif headlines, sans-serif body. Confident and editorial, not salesy. Pill-shaped button.\n\nCONSTRAINTS\nDo not promise guaranteed return on investment. Do not mention prices or discounts.\n\nCTA: Explore Dreamforce 2027 (https://example.com/dreamforce)\nFOOTER: Salesforce, Inc., 415 Mission Street, San Francisco, CA 94105. Unsubscribe: https://example.com/unsubscribe",
+  "expect": [
+   "#0B1F3A",
+   "#0070D2",
+   "dark",
+   "serif",
+   "pill",
+   "September 21",
+   "San Francisco",
+   "Explore Dreamforce 2027",
+   "https://example.com/dreamforce",
+   "415 Mission Street",
+   "https://example.com/unsubscribe"
+  ],
+  "avoid": [
+   "guaranteed return",
+   "% off"
+  ]
+ }
+]

@@ -1,0 +1,5 @@
+prompt 0: state=ready valid=True seconds=75 repairs=[] note=None issues=[]
+prompt 1: state=ready valid=True seconds=69 repairs=[] note=None issues=[1 inherited faithfulness warning, shown in the result]
+prompt 2: state=ready valid=True seconds=47 repairs=[] note=None issues=[]
+prompt 3: state=ready valid=True seconds=52 repairs=['sections[0].variant'] note=None issues=[]
+prompt 4: state=ready valid=True seconds=116 repairs=['cta.primary', 'sections[6]'] note=None issues=[]

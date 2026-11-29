@@ -8,8 +8,8 @@ with sync_playwright() as p:
     pg.on("console", lambda m: errs.append(m.text) if m.type == "error" else None); pg.on("pageerror", lambda e: errs.append(str(e)))
     def shot(n):
         if OUT: pg.screenshot(path=f"{OUT}/{n}.png")
-    pg.goto(BASE); pg.wait_for_selector(".action"); pg.wait_for_selector("#ms .stat"); shot("home")
-    pg.goto(BASE + "/#/studio"); pg.wait_for_selector("#smp")
+    pg.goto(BASE); pg.wait_for_selector("#hp"); shot("home")
+    pg.goto(BASE + "/#/advanced"); pg.wait_for_selector("#smp")
     opts = pg.eval_on_selector_all("#smp option", "o=>o.map(x=>[x.value,x.textContent])")
     v = [o for o in opts if "Original 44" in o[1]][0][0]
     pg.select_option("#smp", v); pg.click("#go")

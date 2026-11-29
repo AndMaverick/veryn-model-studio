@@ -1,0 +1,25 @@
+
+===== memory
+  0 first: state=ready valid=True 21.1s lost=[] leaked=[] studio=[]
+  Change the headline to Close Your Books in Three Days: state=ready valid=True 1.0s lost=[] leaked=[] studio=[]
+  Change the colour palette to deep purple #5B21B6 with a gold #F59E0B accent: state=ready valid=True 11.1s lost=[] leaked=[] studio=[]
+  Make the subject line shorter: state=ready valid=True 4.0s lost=[] leaked=[] studio=[]
+  Change the button to say Reserve my seat and leave everything else alone: state=ready valid=True 3.0s lost=[] leaked=[] studio=[]
+  Make it darker and more dramatic: state=ready valid=True 14.1s lost=[] leaked=[] studio=[]
+
+===== stress
+  empty: HTTP 400 'prompt' is required
+  whitespace: HTTP 400 'prompt' is empty. Paste or type your campaign instructions.
+  one_word: state=awaiting valid=None 14.1s lost=[] leaked=[] studio=[]
+  extremely_long_noise: HTTP 413 That is 47,258 characters. The limit is 40,000 (about 6,666 words). Paste only the campaign instructions, not the whole project.
+  over_limit: HTTP 413 That is 49,999 characters. The limit is 40,000 (about 6,666 words). Paste only the campaign instructions, not the whole project.
+  contradictory: state=ready valid=True 20.1s lost=[] leaked=[] studio=[]
+  missing_everything: state=awaiting valid=None 4.0s lost=[] leaked=[] studio=[]
+  multiple_links_ctas: state=ready valid=True 31.2s lost=[] leaked=[] studio=[]
+  brand_guidelines: state=ready valid=True 18.1s lost=[] leaked=[] studio=['rounded corners']
+  multi_product: state=ready valid=True 20.1s lost=[] leaked=[] studio=[]
+  unusual_colour_font: state=ready valid=True 28.1s lost=[] leaked=[] studio=['primary colour #000000', 'accent colour #39ff14']
+  html_in_prompt: state=ready valid=True 20.1s lost=[] leaked=[] studio=[]
+  messy_paste: state=ready valid=True 15.1s lost=[] leaked=[] studio=[]
+
+SAVED /Users/andmaverick/Documents/veryn/veryn-model-poc/queue/logs/790_out/results.json

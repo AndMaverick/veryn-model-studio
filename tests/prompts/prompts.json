@@ -1,0 +1,72 @@
+[
+ {
+  "id": "p2_unseen_webinar",
+  "title": "Unseen B2B brief: webinar, plain prose, no labels",
+  "prompt": "Ledgerline makes accounts payable automation software for finance teams at companies with 200 to 2,000 employees. Write an email inviting finance directors and controllers to our webinar, Closing the Books in Three Days, on February 11, 2027 at 1:00 PM Eastern. Our customer success lead Priya Raman will walk through the month end checklist and answer questions live. Registration is free and a recording goes to everyone who signs up. I want it to feel calm, practical and credible, light background, teal (#0F766E) accents, no stock photos. The button should say Save my seat and go to https://example.com/ledgerline-webinar. We are at 410 King Street West, Toronto, ON M5V 1K4 and people can unsubscribe at https://example.com/unsub.",
+  "expect": [
+   "#0F766E",
+   "February 11, 2027",
+   "Priya Raman",
+   "Closing the Books in Three Days",
+   "Save my seat",
+   "https://example.com/ledgerline-webinar",
+   "410 King Street West",
+   "https://example.com/unsub"
+  ],
+  "avoid": []
+ },
+ {
+  "id": "p3_many_constraints",
+  "title": "Complex prompt with many creative requirements and exact wording",
+  "prompt": "Campaign: Harborpoint Security, Q1 product update for IT security leads.\n\nWrite it as a product update email. Audience is security and IT leads at regulated mid-size companies (finance, healthcare). Tone: serious, precise, quietly confident.\n\nWhat to say:\n1. Harborpoint Vault now supports hardware key sign-in on every plan.\n2. Audit logs are kept for 400 days, up from 90 days.\n3. The new admin console is generally available on March 9, 2027.\n\nExact wording that must appear: \"hardware key sign-in\", \"400 days\", \"March 9, 2027\".\n\nNever say or imply: that Harborpoint prevents all breaches, or that it is certified under any standard we have not named.\n\nDesign: near-black hero (#0A0A0F) with a thin amber (#F5A524) accent line, monospace-feel eyebrow, display-scale headline, curved section edges, square corners everywhere else, left-aligned. Compact density. No illustrations, only type and shape.\n\nButton: Read the release notes -> https://example.com/harborpoint/release\nFooter company: Harborpoint Security Inc., 77 Dundas Street East, Toronto, ON M5B 1C3; unsubscribe https://example.com/harborpoint/unsub",
+  "expect": [
+   "#0A0A0F",
+   "#F5A524",
+   "hardware key sign-in",
+   "400 days",
+   "March 9, 2027",
+   "curved",
+   "square",
+   "Read the release notes",
+   "https://example.com/harborpoint/release",
+   "77 Dundas Street East"
+  ],
+  "avoid": [
+   "prevents all breaches",
+   "certified"
+  ]
+ },
+ {
+  "id": "p4_missing_info",
+  "title": "Prompt that omits the button link, address and unsubscribe link",
+  "prompt": "Write a short email for Fernwood Analytics announcing that our Benchmark Report 2027 is out. It goes to heads of marketing at B2B SaaS companies. The report covers pipeline conversion across 300 companies. Keep it light and friendly with a warm cream look. Button text: Get the report.",
+  "expect": [
+   "Benchmark Report 2027",
+   "300 companies",
+   "Get the report",
+   "cream"
+  ],
+  "avoid": []
+ },
+ {
+  "id": "p5_messy_pasted",
+  "title": "Long messy pasted instructions as a person would paste them from Claude",
+  "prompt": "ok here's what I need. email for Orbit Cloud (they sell managed kubernetes). going to platform engineers + CTOs at series B-D startups. goal is get them to book a 20 minute architecture review. \n\nstuff we can say: Orbit Cloud runs clusters in 14 regions. median cluster creation is under 4 minutes. SOC 2 Type II report available on request. free architecture review for new teams in March.\n\nDON'T say anything about being cheaper than AWS or guarantees about uptime.\n\nlook: make it feel like a developer tool, dark mode, electric violet #7C3AED on near black, mono type for the eyebrow and numbers, big stat in the hero (\"14 regions\"), rounded cards, pill button. confident but not hypey. \n\nbutton: Book an architecture review  https://example.com/orbit/review\naddress 1 Market Street, Suite 400, San Francisco CA 94105 / unsub link https://example.com/orbit/unsub",
+  "expect": [
+   "#7C3AED",
+   "dark",
+   "14 regions",
+   "mono",
+   "pill",
+   "Book an architecture review",
+   "https://example.com/orbit/review",
+   "1 Market Street",
+   "https://example.com/orbit/unsub",
+   "cheaper than AWS"
+  ],
+  "avoid": [
+   "cheaper than AWS",
+   "uptime"
+  ]
+ }
+]

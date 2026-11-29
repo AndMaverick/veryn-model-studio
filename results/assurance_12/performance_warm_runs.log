@@ -1,0 +1,10 @@
+
+===== perf
+  perf {'run': 1, 'wall': 23.2, 'timings': {'model_inference_s': 6.6, 'render_s': 0.0, 'validation_and_other_s': 3.79, 'design_wall_s': 10.39, 'interpret_s': 10.4, 'total_until_email_s': 22.4}, 'attempts': 1, 'peak_memory_gb': 5.05}
+  perf {'run': 2, 'wall': 23.2, 'timings': {'model_inference_s': 14.6, 'render_s': 0.02, 'validation_and_other_s': 0.0, 'design_wall_s': 14.61, 'interpret_s': 8.3, 'total_until_email_s': 23.0}, 'attempts': 2, 'peak_memory_gb': 5.43}
+  perf {'run': 3, 'wall': 31.3, 'timings': {'model_inference_s': 19.7, 'render_s': 0.0, 'validation_and_other_s': 0.02, 'design_wall_s': 19.72, 'interpret_s': 10.8, 'total_until_email_s': 30.5}, 'attempts': 3, 'peak_memory_gb': 5.43}
+  perf {'run': 4, 'wall': 24.3, 'timings': {'model_inference_s': 14.4, 'render_s': 0.0, 'validation_and_other_s': 0.0, 'design_wall_s': 14.39, 'interpret_s': 9.6, 'total_until_email_s': 24.0}, 'attempts': 2, 'peak_memory_gb': 5.43}
+  perf {'run': 5, 'wall': 30.3, 'timings': {'model_inference_s': 19.9, 'render_s': 0.0, 'validation_and_other_s': 0.0, 'design_wall_s': 19.81, 'interpret_s': 10.4, 'total_until_email_s': 30.2}, 'attempts': 3, 'peak_memory_gb': 5.43}
+  perf {'run': 6, 'wall': 24.2, 'timings': {'model_inference_s': 13.7, 'render_s': 0.0, 'validation_and_other_s': 0.07, 'design_wall_s': 13.77, 'interpret_s': 10.1, 'total_until_email_s': 23.8}, 'attempts': 2, 'peak_memory_gb': 5.43}
+
+SAVED /Users/andmaverick/Documents/veryn/veryn-model-poc/queue/logs/690_out/results.json

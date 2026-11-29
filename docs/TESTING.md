@@ -29,7 +29,7 @@ Everything below was run for this release. Raw records are in `results/` (accept
 | 7 | Desktop and mobile previews | Passed in a real browser (screenshots) |
 | 8 | Export | Passed (HTML, JSON record, CSV and text run exports) |
 | 9 | Programmatic call | Passed against the launched app |
-| 10 | Custom brief evaluation | Passed after correcting my test file: CSV import, then a real run (1/1 valid, first attempt). The first attempt of this check failed because my test CSV had unquoted commas; the importer correctly accepted nothing and said why. |
+| 10 | Custom brief evaluation | Passed after correcting the test file: CSV import, then a real run (1/1 valid, first attempt). The first attempt of this check failed because the test CSV had unquoted commas; the importer correctly accepted nothing and said why. |
 | 11 | Live and recorded outputs clearly distinguished | Passed (labels asserted in API and shown in UI) |
 | 12 | Blind comparisons | Passed: identities hidden, shuffled, early reveal refused (409), votes with reasons, reveal after voting |
 | 13 | Original 44 benchmark reproduction | Passed: **38/44 first attempt, 43/44 final**, same as recorded. All 43 specifications produced are byte for byte identical to the recorded reference specifications. 453 s wall, median 8.4 s per brief, mean 1.18 attempts. The one failure was a subject line 85 characters long (limit 75). |
@@ -62,7 +62,7 @@ Run on the same Mac, in a scratch home with a restricted PATH (no `uv`, no model
 | 10 | `.app` wrapper builds, `plutil` valid, code signed (ad hoc) | Passed |
 | 11 | Interrupted download resumes and verifies | Passed (interrupted at 70 s, completed, 12 files verified) |
 | 12 | Damaged model file | Detected (rc 3). The first run could not change the file (read-only cache) and was invalid. Rerun on a copy: detected. Defect fixed: a damaged file is now removed and downloaded again automatically; tested on a corrupted copy, the repaired file hash matched the original (24 min on this connection). |
-| 13 | Dreamforce comparison | See [docs/dreamforce](dreamforce/README.md): 2 of 3 valid first attempt |
+| 13 | Comparison on supplied campaign emails | Kept under `confidential/`: 2 of 3 valid first attempt |
 
 ## Unverified (not run, or not run on a real target)
 - **The Gatekeeper dialog itself and a Finder double-click on a downloaded copy.** Gatekeeper only appears for files that arrive from the internet and are opened by hand. The shell path, the quarantine-removal command and the `.app` build were tested; the dialog was not seen. The documented steps are in `docs/handover/HARDWARE_AND_INSTALL.md`.
@@ -72,3 +72,22 @@ Run on the same Mac, in a scratch home with a restricted PATH (no `uv`, no model
 - **Configured external models against a real hosted service.** Only the protocol was tested against a local mock.
 - **Hosted evaluation** was investigated in writing and not built.
 - **Creative quality.** Not independently assessed; validity is not quality.
+
+## Version 1.2.0
+The full account, with the evidence file for each number, is in [RELEASE_ASSURANCE.md](RELEASE_ASSURANCE.md). In short:
+
+| Check | Result |
+|---|---|
+| Original 44, specialized, through this application | 38/44 first attempt, 43/44 final, 43 specifications identical to the reference |
+| Original 44, untuned | 1/44 first attempt, 2/44 final |
+| Adapter checksum | unchanged, matches the delivered release |
+| Automated tests | 59 pass (cloud Linux; not run on the Mac) |
+| Browser tests | two pass without console errors |
+| axe-core, WCAG 2 A and AA | no violations on six screens at two widths (automated only) |
+| Gallery, 8 prompts | 8 of 8 valid |
+| Veryn supplied prompts | 5 of 5 valid on the final build |
+| Memory chain and 13 stress inputs | all valid or refused with a plain error |
+| Warm run time, about 200 word prompt | 22 to 31 s |
+| Peak memory | 5.05 to 5.43 GB |
+
+Unverified: independent review, human ratings, other hardware and browsers, JavaScript example against real inference, the Gatekeeper dialog.

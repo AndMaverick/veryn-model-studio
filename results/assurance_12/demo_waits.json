@@ -1,0 +1,32 @@
+[
+ {
+  "label": "stage panel visible",
+  "start": 9.4,
+  "end": 9.5,
+  "real_seconds": 0.1
+ },
+ {
+  "label": "first email generated",
+  "start": 16.1,
+  "end": 30.0,
+  "real_seconds": 13.9
+ },
+ {
+  "label": "targeted change",
+  "start": 50.0,
+  "end": 52.3,
+  "real_seconds": 2.3
+ },
+ {
+  "label": "three directions",
+  "start": 60.9,
+  "end": 98.3,
+  "real_seconds": 37.4
+ },
+ {
+  "label": "comparison",
+  "start": 112.5,
+  "end": 130.9,
+  "real_seconds": 18.3
+ }
+]

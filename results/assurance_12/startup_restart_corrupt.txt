@@ -1,0 +1,11 @@
+cold_start_to_ready_seconds 1
+first_request_cold_model_load_seconds 20.3 done
+peak_rss_mb_server 2325
+chats_before_kill       23
+warm_restart_to_ready_seconds 1
+chats_after_restart 23
+--- corrupted file: list
+{"items": [{"id": "chat-20261128-130449-64ef", "created": 1795845889.536743, "updated": 1795845906.5446951, "state": "awaiting", "title": "Northwind2 Logistics", "versions": 0}, {"id": "chat-20261128-130432-d9d3", "created": 1795845872.448641, "updated": 1795845888.764074, "state": "awaiting", "title": "Northwind1 Logistics", "versions": 0}, {"id": "chat-20261128-130415-bf06", "created": 179584585--- corrupted file: get
+{"error": "No such conversation", "hint": null} HTTP 404
+--- corrupted file: message
+{"error": "No such conversation", "hint": null} HTTP 404

@@ -36,3 +36,23 @@ GET  /api/evaluations/{run_id}/export?format=csv
 
 ## Examples
 `docs/examples/generate.py`, `docs/examples/evaluate.py`, `docs/examples/curl.sh`.
+
+## Natural language (version 1.2)
+The model reads your prompt, designs the email, and keeps the conversation so you can ask for changes. Your original text is stored word for word in the conversation record.
+
+| Method and path | Purpose |
+|---|---|
+| `GET /api/ready` | Readiness check: can this computer generate now, what is loaded (`design_model`, `prompt_reader`) |
+| `POST /api/chat` | `{prompt, allow_placeholders?}` starts a conversation. Returns a job; the result is the conversation: `state` (`ready` or `awaiting`), `questions`, `interpretation` (the structured brief, what was kept, recovered, left out and why, what was assumed), `versions`, `current` (spec, rendered `html`, validity, attempts, time) |
+| `GET /api/chats`, `GET /api/chat/{id}` | Saved conversations (`?full=1` adds the model's raw text) |
+| `POST /api/chat/{id}/message` | `{message, allow_placeholders?}`. Answers a question, or asks for a change in plain language ("make the hero dark", "shorter subject"). The model decides whether it is a whole email change or one element; each change is a new version and the previous one is kept |
+| `POST /api/chat/{id}/regenerate` | `{target}`: `email`, `subject`, `preheader`, or a section number |
+| `POST /api/interpret` | `{prompt}` returns only the reading of the prompt, with no email designed. Useful for checking what the model understood |
+| `GET /api/sample-prompts` | Prompts written for testing, with invented companies |
+| `POST /api/comparisons` | Now also accepts `{prompt, sources, configured, configured_free, pasted}`. The prompt is read once; every model receives the same campaign. `configured_free` models receive your original prompt unchanged and write free-form HTML. `pasted` is `[{label, html}]`, for example output from Claude |
+
+What happens when something is missing: if the prompt has no button link, footer address or unsubscribe link, the conversation comes back with `state: "awaiting"` and plain English `questions`. Nothing is invented. Send the answers as a message, or send `allow_placeholders: true` to use clearly marked placeholders.
+
+Every result says which visual instructions the model followed by itself (`followed_by_model`) and which the Studio had to apply after the model (`directives_applied`), so the model is never credited with the Studio's work.
+
+Minimal example: `docs/examples/chat.py`. curl: `docs/examples/curl_chat.sh`.

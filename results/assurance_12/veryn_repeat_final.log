@@ -1,0 +1,6 @@
+prompt 4: state=ready valid=True seconds=121 repairs=['cta.primary', 'sections[6]'] note=None issues=[]
+prompt 4: state=ready valid=True seconds=116 repairs=['cta.primary', 'sections[6]'] note=None issues=[]
+prompt 4: state=ready valid=True seconds=121 repairs=['cta.primary', 'sections[6]'] note=None issues=[]
+prompt 2: state=ready valid=True seconds=52 repairs=[] note=None issues=[]
+prompt 2: state=ready valid=True seconds=52 repairs=[] note=None issues=[]
+prompt 3: state=ready valid=True seconds=60 repairs=['sections[0].variant'] note=None issues=[]

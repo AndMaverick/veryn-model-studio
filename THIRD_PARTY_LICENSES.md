@@ -55,6 +55,6 @@ Studio's own code is covered by the notice in [LICENSE](LICENSE). Everything bel
 
 ## Attribution
 
-Apple, Apple silicon, macOS, Safari and Finder are trademarks of Apple Inc. Hugging Face is a trademark of Hugging Face, Inc. Mistral and Ministral are trademarks of Mistral AI. Salesforce and Dreamforce are trademarks of Salesforce, Inc.; the Dreamforce comparison in `docs/dreamforce/` uses public event facts supplied in a campaign brief for evaluation only, and no Salesforce material is part of the software.
+Apple, Apple silicon, macOS, Safari and Finder are trademarks of Apple Inc. Hugging Face is a trademark of Hugging Face, Inc. Mistral and Ministral are trademarks of Mistral AI.
 
 Studio itself makes no network calls except the first launch downloads (uv, Python packages, base model). Optional external model connections are off by default.

@@ -1,0 +1,22 @@
+[
+ {
+  "base": "p2_unseen_webinar",
+  "message": "Make the subject line shorter and more direct.",
+  "kind": "subject"
+ },
+ {
+  "base": "p2_unseen_webinar",
+  "message": "Make the whole thing darker and more dramatic, with a deep teal hero.",
+  "kind": "email"
+ },
+ {
+  "base": "p1_dreamforce_dark_hero",
+  "message": "Change the headline of the hero so it leads with the date.",
+  "kind": "section"
+ },
+ {
+  "base": "p3_many_constraints",
+  "message": "Add that the admin console includes role-based access controls, and make the tone a little warmer.",
+  "kind": "email"
+ }
+]

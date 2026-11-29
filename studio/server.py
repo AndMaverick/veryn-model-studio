@@ -1,9 +1,10 @@
 """Local web server and API. Standard library only. Binds to 127.0.0.1 unless STUDIO_HOST is set deliberately."""
 import base64, io, json, mimetypes, re, sys, threading, time, traceback, urllib.parse
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
-from . import __version__, config, store, briefs as B, engine as eng, jobs as J, evals as E, compare as C, materials as M
+from . import __version__, config, store, briefs as B, engine as eng, jobs as J, evals as E, compare as C, materials as M, interpret as I, chat as CH
 
 ENGINE = None
+INTERP = None      # Interpreter: reads prompts with the untuned model on its own engine, so the design model stays loaded
 JOBS = None
 STATE = {"started": time.time(), "warm": None}
 ROUTES = []
@@ -25,6 +26,22 @@ def need(d, k):
     if not isinstance(d, dict) or d.get(k) in (None, ""):
         raise ApiError(400, f"'{k}' is required")
     return d[k]
+
+
+MAX_PROMPT_CHARS = 40000
+
+
+def need_text(d, k):
+    """A required free text field: not empty after trimming, a string, not absurdly long. Plain English errors."""
+    v = need(d, k)
+    if not isinstance(v, str):
+        raise ApiError(400, f"'{k}' must be text")
+    v = v.strip()
+    if not v:
+        raise ApiError(400, f"'{k}' is empty. Paste or type your campaign instructions.")
+    if len(v) > MAX_PROMPT_CHARS:
+        raise ApiError(413, f"That is {len(v):,} characters. The limit is {MAX_PROMPT_CHARS:,} (about {MAX_PROMPT_CHARS // 6:,} words). Paste only the campaign instructions, not the whole project.")
+    return v
 
 
 def resolve_brief(d):
@@ -52,6 +69,14 @@ def history_save(rec):
 @route("GET", "/api/health", "Is the service running")
 def r_health(q, d):
     return {"status": "ok", "version": __version__, "uptime_seconds": round(time.time() - STATE["started"]), "busy": JOBS.busy()}
+
+
+@route("GET", "/api/ready", "Readiness: can this computer generate right now, and what is loaded")
+def r_ready(q, d):
+    ok, why = eng.MLXBackend.available() if isinstance(ENGINE.backend, eng.MLXBackend) else (True, None)
+    return {"ready": bool(ok), "reason": why, "studio_version": __version__, "api": "1.2", "busy": JOBS.busy(),
+            "loaded": {"design_model": getattr(ENGINE.backend, "kind", None), "prompt_reader": getattr(INTERP.engine.backend, "kind", None)},
+            "note": "The first request in a session also loads the models, which takes longer."}
 
 
 @route("GET", "/api/model", "Model, adapter and environment information")
@@ -98,10 +123,116 @@ def r_samples(q, d):
     return {"samples": [{"id": s["id"], "group": s["group"], "label": s["label"], "brief": s["brief"]} for s in B.load_samples()]}
 
 
-@route("POST", "/api/briefs/parse", "Turn a plain English description into the brief form", {"text": "string"})
+@route("POST", "/api/briefs/parse", "Advanced: quick rule based reader for labelled lines (Brand:, Audience:, Button:). Not model driven. Use /api/chat for natural language.", {"text": "string"})
 def r_parse(q, d):
     b, unfilled = B.from_text(need(d, "text"))
     return {"brief": b, "unfilled": unfilled, "problems": B.validate_brief(B.complete(b))}
+
+
+@route("GET", "/api/sample-prompts", "Example prompts written for testing. They use invented companies.")
+def r_sample_prompts(q, d):
+    return {"items": json.loads((config.DATA / "sample_prompts.json").read_text()),
+            "note": "Written for testing the prompt reader. They use invented companies. Paste your own to test the real thing."}
+
+
+@route("POST", "/api/interpret", "Read a natural language prompt with the model and return the structured brief, what was kept, recovered, removed or asked (no email is designed)",
+       {"prompt": "string", "allow_placeholders": "boolean, optional"})
+def r_interpret(q, d):
+    text = need_text(d, "prompt")
+
+    def work(progress):
+        res = INTERP.run(text, allow_placeholders=bool(d.get("allow_placeholders")), progress=progress)
+        return dict(CH.interpretation_view(res), source_prompt=text)
+    j = JOBS.submit("interpret", "Read prompt", work)
+    return wait_job(j) if q.get("wait") else {"job": j.view()}
+
+
+def _chat_job(title, fn, wait, q):
+    j = JOBS.submit("chat", title, fn)
+    return wait_job(j) if q.get("wait") else {"job": j.view()}
+
+
+@route("POST", "/api/chat", "Start a conversation from a natural language prompt: the model reads it, designs the email, returns the session (add ?wait=1 to block)",
+       {"prompt": "string: the full campaign instructions in your own words", "allow_placeholders": "boolean, optional: use clearly marked placeholders for missing links or address"})
+def r_chat_start(q, d):
+    text = need_text(d, "prompt")
+    allow = bool(d.get("allow_placeholders"))
+
+    def work(progress):
+        rec = CH.new_session(text)
+        CH.say(rec, "user", text)
+        CH.start_or_continue(rec, INTERP, ENGINE, progress, allow)
+        return CH.view(rec)
+    return _chat_job("Chat: new prompt", work, q.get("wait"), q)
+
+
+@route("GET", "/api/chats", "Saved conversations")
+def r_chats(q, d):
+    rows = store.list_dir(store.collection("chats"))
+    return {"items": [{"id": r["id"], "created": r["created"], "updated": r.get("updated"), "state": r["state"], "title": (r.get("interpretation") or {}).get("brief", {}).get("brand") or r["source_prompt"][:50],
+                       "versions": len(r["versions"])} for r in rows]}
+
+
+@route("GET", "/api/chat/{id}", "One conversation: messages, the interpretation, and every version of the email")
+def r_chat_get(q, d, id):
+    r = CH.load(id)
+    if not r:
+        raise ApiError(404, "No such conversation")
+    return CH.view(r, full=bool(q.get("full")))
+
+
+@route("GET", "/api/chat/{id}/package", "Download one version as a zip for sending: index.html plus its images as separate files under assets/ (?version=N, default the latest). The html in the conversation embeds images for preview and can be several megabytes.")
+def r_chat_package(q, d, id):
+    r = CH.load(id)
+    if not r:
+        raise ApiError(404, "No such conversation")
+    vs = r.get("versions") or []
+    n = int(q.get("version") or (vs[-1]["n"] if vs else 0))
+    v = next((x for x in vs if x["n"] == n), None)
+    if not v or not v.get("spec") or not v.get("valid"):
+        raise ApiError(404, "No valid version to package", "Pick a version that passed the checks.")
+    import io, zipfile
+    html, assets = eng.render_package(v["spec"], v["brief"])
+    buf = io.BytesIO()
+    with zipfile.ZipFile(buf, "w", zipfile.ZIP_DEFLATED) as z:
+        z.writestr("index.html", html)
+        for name, data in assets.items():
+            z.writestr("assets/" + name, data)
+        z.writestr("README.txt", "Upload the assets folder to a public web address your email platform can reach and change the assets/ prefix in index.html to that address, or import the whole folder if your platform accepts it. Many email clients do not display images embedded in the HTML.\n")
+    return Raw(buf.getvalue(), "application/zip", f"email-v{n}.zip")
+
+
+@route("POST", "/api/chat/{id}/message", "Say something in the conversation: answer a question, or ask for a change in plain language",
+       {"message": "string", "allow_placeholders": "boolean, optional"})
+def r_chat_msg(q, d, id):
+    r = CH.load(id)
+    if not r:
+        raise ApiError(404, "No such conversation")
+    text = need_text(d, "message")
+    allow = bool(d.get("allow_placeholders"))
+
+    def work(progress):
+        rec = CH.load(id)
+        CH.handle_message(rec, text, INTERP, ENGINE, progress, allow)
+        return CH.view(rec)
+    return _chat_job("Chat: message", work, q.get("wait"), q)
+
+
+@route("POST", "/api/chat/{id}/regenerate", "Regenerate the whole email or one element", {"target": "email | subject | preheader | a section number"})
+def r_chat_regen(q, d, id):
+    r = CH.load(id)
+    if not r or not r["versions"]:
+        raise ApiError(404, "No such conversation, or nothing has been generated yet")
+    target = str(d.get("target", "email"))
+    n = len(r["versions"][-1]["spec"].get("sections", [])) if r["versions"][-1].get("spec") else 0
+    if target not in ("email", "subject", "preheader") and not (target.isdigit() and 1 <= int(target) <= n):
+        raise ApiError(400, f"target must be email, subject, preheader or a section number from 1 to {n}")
+
+    def work(progress):
+        rec = CH.load(id)
+        CH.regenerate(rec, target, ENGINE, progress)
+        return CH.view(rec)
+    return _chat_job("Chat: regenerate", work, q.get("wait"), q)
 
 
 @route("POST", "/api/briefs/validate", "Check a brief against the schema", {"brief": "object"})
@@ -298,11 +429,23 @@ def r_recorded(q, d):
     return json.loads((config.DATA / "research.json").read_text())["recorded_results"]
 
 
-@route("POST", "/api/comparisons", "Compare outputs for one brief", {"brief|form|text": "input", "sources": "list of specialized, base, recorded, imported", "configured": "list of configured model names"})
+@route("POST", "/api/comparisons", "Compare outputs for one campaign. Give the original prompt (read by the model once, then used by every model) or a structured brief.",
+       {"prompt|brief|form|text": "input", "sources": "list of specialized, base, recorded, imported", "configured": "list of configured model names (same structured brief)",
+        "configured_free": "list of configured model names that receive the original prompt and write free-form HTML", "pasted": "list of {label, html}: outputs you supply, for example from Claude"})
 def r_cmp(q, d):
-    b = resolve_brief(d)
     sources = d.get("sources") or ["specialized", "base", "recorded"]
-    j = JOBS.submit("comparison", f"Compare: {b.get('brand')}", lambda progress: C.run_comparison(ENGINE, b, sources, progress, d.get("configured")))
+    if d.get("prompt"):
+        text = d["prompt"]
+
+        def work(progress):
+            res = INTERP.run(text, allow_placeholders=True, progress=progress)
+            c = C.run_comparison(ENGINE, res["brief"], sources, progress, d.get("configured"), prompt=text, interpretation=CH.interpretation_view(res),
+                                 free=d.get("configured_free"), pasted=d.get("pasted"))
+            return c
+        j = JOBS.submit("comparison", "Compare: prompt", work)
+        return wait_job(j) if q.get("wait") else {"job": j.view()}
+    b = resolve_brief(d)
+    j = JOBS.submit("comparison", f"Compare: {b.get('brand')}", lambda progress: C.run_comparison(ENGINE, b, sources, progress, d.get("configured"), pasted=d.get("pasted")))
     if q.get("wait"):
         return wait_job(j)
     return {"job": j.view()}
@@ -319,6 +462,34 @@ def r_cmp_one(q, d, id):
     if not c:
         raise ApiError(404, "No such comparison")
     return c
+
+
+CRITERIA = ["instruction_adherence", "factual_accuracy", "visual_sophistication", "brand_fidelity", "messaging_quality", "creative_originality", "overall_usefulness"]
+
+
+@route("POST", "/api/comparisons/{id}/assessment", "Save a person's own 1 to 5 ratings for one output of a comparison. Stored separately from the automated checks and never filled in by Studio",
+       {"entry": "integer: index of the output", "ratings": "object: any of " + ", ".join(CRITERIA) + " (1 to 5)", "notes": "string, optional", "rater": "string, optional"})
+def r_cmp_assess(q, d, id):
+    c = r_cmp_one(q, d, id)
+    try:
+        i = int(d.get("entry"))
+    except Exception:
+        raise ApiError(400, "'entry' must be the number of an output in this comparison")
+    if not 0 <= i < len(c["entries"]):
+        raise ApiError(400, f"'entry' must be between 0 and {len(c['entries']) - 1}")
+    rt = d.get("ratings") or {}
+    clean = {}
+    for k, v in rt.items():
+        if k not in CRITERIA:
+            raise ApiError(400, f"Unknown criterion '{k}'. Use: " + ", ".join(CRITERIA))
+        if not isinstance(v, int) or not 1 <= v <= 5:
+            raise ApiError(400, f"'{k}' must be a whole number from 1 to 5")
+        clean[k] = v
+    a = c.setdefault("assessments", {})
+    a[str(i)] = {"ratings": clean, "notes": str(d.get("notes", ""))[:2000], "rater": str(d.get("rater", ""))[:80], "saved": time.time(),
+                 "note": "A person's judgement. Studio never fills these in."}
+    store.write(store.collection("comparisons") / f"{id}.json", c)
+    return {"saved": True, "assessment": a[str(i)]}
 
 
 @route("GET", "/api/comparisons/{id}/export", "Export a comparison as JSON")
@@ -527,9 +698,10 @@ class H(BaseHTTPRequestHandler):
     do_GET = do_POST = _handle
 
 
-def make_server(engine=None, host=None, port=None):
-    global ENGINE, JOBS
+def make_server(engine=None, host=None, port=None, interp_engine=None):
+    global ENGINE, JOBS, INTERP
     ENGINE = engine or eng.Engine()
+    INTERP = I.Interpreter(interp_engine or eng.Engine())
     try:
         ENGINE.set_prefix_briefs(json.loads((config.BENCH_DIR / "valid44.json").read_text()))
     except Exception:
@@ -544,8 +716,9 @@ def main():
     if "--warm" in sys.argv:
         def warm():
             def w(progress):
-                progress("Loading the specialized model")
+                progress("Loading the specialized model and the prompt reader")
                 ENGINE.use("specialized")
+                INTERP.engine.use("base")
                 return {"load_seconds": ENGINE.backend.load_seconds, "prefix_seconds": ENGINE.backend.prefix_seconds}
             j = JOBS.submit("warm", "Warm up", w)
             STATE["warm"] = j.id

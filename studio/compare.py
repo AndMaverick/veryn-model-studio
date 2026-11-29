@@ -108,8 +108,32 @@ def configured_entry(cfg, brief, progress):
     return r
 
 
-def run_comparison(engine, brief, sources, progress, configured=None):
-    """sources: any of specialized, base, recorded, imported, configured names."""
+FREE_SYSTEM = "You are a senior B2B email designer. Follow the request exactly. Return one complete HTML email document only, with inline styles and table layout suitable for Outlook. No commentary."
+
+
+def free_entry(cfg, prompt, progress):
+    """The configured model gets the person's original prompt word for word and writes HTML freely, with no Studio schema. Not validated against the schema."""
+    be = RemoteBackend(cfg)
+    be.load("remote")
+    progress(f"Asking {cfg['name']} with your original prompt")
+    text, m = be.gen([{"role": "system", "content": FREE_SYSTEM}, {"role": "user", "content": prompt}], max_tokens=6000)
+    html = re.sub(r"^```(?:html)?\s*|\s*```$", "", text.strip(), flags=re.I)
+    return {"source": "free:" + cfg["name"], "label": cfg["name"] + " (your prompt, free-form HTML)", "provenance": "configured", "provenance_text": LABELS["configured"],
+            "spec": None, "html": html, "technical": {"valid": None, "issues": []}, "metrics": {"seconds": m["seconds"], "tokens": m.get("generation_tokens")},
+            "note": "Received your original prompt exactly as written and chose its own structure. The Studio's schema checks do not apply to free-form HTML."}
+
+
+def pasted_entries(pasted):
+    out = []
+    for i, p in enumerate(pasted or []):
+        if str(p.get("html", "")).strip():
+            out.append({"source": f"pasted:{i}", "label": p.get("label") or f"Supplied output {i + 1}", "provenance": "imported", "provenance_text": LABELS["imported"],
+                        "spec": None, "html": p["html"], "technical": {"valid": None, "issues": []}, "metrics": {}, "note": "Supplied by you. Shown as received; the Studio's schema checks do not apply."})
+    return out
+
+
+def run_comparison(engine, brief, sources, progress, configured=None, prompt=None, interpretation=None, free=None, pasted=None):
+    """sources: any of specialized, base, recorded, imported, configured names. Every live model receives the same campaign."""
     entries = []
     for s in ("specialized", "base"):
         if s in sources:
@@ -121,8 +145,14 @@ def run_comparison(engine, brief, sources, progress, configured=None):
     for cfg in (CFG().get("models") or []):
         if cfg["name"] in (configured or []):
             entries.append(configured_entry(cfg, brief, progress))
+    entries += pasted_entries(pasted)
+    for cfg in (CFG().get("models") or []):
+        if cfg["name"] in (free or []):
+            if not prompt:
+                raise RuntimeError("A free-form comparison needs the original prompt.")
+            entries.append(free_entry(cfg, prompt, progress))
     cid = store.new_id("cmp")
-    rec = {"id": cid, "created": time.time(), "brief": brief, "entries": entries,
+    rec = {"id": cid, "created": time.time(), "brief": brief, "entries": entries, "source_prompt": prompt, "interpretation": interpretation,
            "note": "Technical validity is checked by code. Creative preference is a separate human judgment and is not inferred from any count."}
     store.write(store.collection("comparisons") / f"{cid}.json", rec)
     return rec

@@ -1,0 +1,47 @@
+[
+ {
+  "id": "g1_enterprise_announcement",
+  "title": "Enterprise announcement: security and compliance",
+  "prompt": "Brand: Northwind Identity, identity and access software for regulated enterprises. Audience: CISOs and heads of IT risk at banks and insurers with more than 5,000 employees. Goal: announce that Northwind Identity 4.0 now ships with continuous access reviews, which replace the quarterly review spreadsheet. Facts we can state: reviews run continuously and flag changes within 15 minutes; auditors get a read-only evidence export; it is generally available on March 3, 2027; it integrates with Okta and Microsoft Entra ID. Do not claim certifications we have not announced. Tone: precise, calm and authoritative, written for an executive who has read a hundred of these. Look: deep navy and a single signal green (#16A34A), serif headline, generous whitespace, no stock photos, no gradients. Button: Read the release brief, linking to https://example.com/northwind/release-brief. Footer: Northwind Identity, 200 Park Avenue, New York, NY 10166. Unsubscribe: https://example.com/northwind/unsub."
+ },
+ {
+  "id": "g2_product_launch",
+  "title": "Product launch with a bold look",
+  "prompt": "We are launching Lumen Ledger, a close-management tool for finance teams, on April 8, 2027. Write the launch email for controllers at mid-market companies. It should feel confident and a little theatrical: a dark hero, one strong sentence, then three concrete benefits (a close checklist that tracks itself, variance notes written as you work, one-click audit packets). No exaggerated numbers and no claims about time saved, we have not measured that. Button text: See Lumen Ledger, link https://example.com/lumen/launch. Colours: ink black, warm ivory and one amber accent (#F59E0B). Company: Lumen Finance Inc., 88 Spring Street, Boston, MA 02108. Unsubscribe: https://example.com/lumen/unsub."
+ },
+ {
+  "id": "g3_conference",
+  "title": "Conference invitation",
+  "prompt": "Meridian Summit 2027 is a two day conference on supply chain resilience, October 5 and 6, 2027 at the Harbor Convention Center in Rotterdam. Write the first invitation to operations and logistics executives at manufacturers. Speakers already confirmed: Dr. Annika Voss (Port of Rotterdam analytics) and Tomas Reyes (former COO, Calder Freight). Early registration is open until June 30, 2027. Make it feel like a serious invitation, not a sales pitch: restrained, editorial, deep teal and sand, plenty of space. Button: Reserve a place, linking to https://example.com/meridian/register. Organiser: Meridian Events BV, Wilhelminakade 91, 3072 AP Rotterdam. Unsubscribe: https://example.com/meridian/unsub."
+ },
+ {
+  "id": "g4_lifecycle",
+  "title": "Lifecycle: renewal reminder",
+  "prompt": "Write a renewal reminder from Tidewater Analytics to account owners whose annual plan renews on January 15, 2027. Be warm but businesslike. Say what they have used this year only as a placeholder sentence because we do not have the numbers yet. Tell them nothing changes unless they want it to: the plan renews automatically at the current price, and they can change or cancel in Billing settings before January 8, 2027. Button: Review my plan, linking to https://example.com/tidewater/billing. Light background, one blue accent (#2563EB). Company: Tidewater Analytics Ltd, 14 Quay Street, Bristol BS1 4ST. Unsubscribe: https://example.com/tidewater/unsub."
+ },
+ {
+  "id": "g5_ambitious",
+  "title": "Ambitious creative treatment",
+  "prompt": "Atlas Robotics is unveiling the Atlas Field Series, autonomous inspection robots for energy infrastructure, at a private briefing on November 18, 2027 in Houston. The email should feel like opening a film, not a newsletter: a near black, cinematic hero, very large restrained type, a single electric cyan accent (#22D3EE), a short manifesto of three lines, and then a clear invitation. Do not mention prices or performance numbers. Audience: operations vice presidents at utilities and pipeline operators. Button: Request an invitation, linking to https://example.com/atlas/briefing. Company: Atlas Robotics Corp., 1200 Smith Street, Houston, TX 77002. Unsubscribe: https://example.com/atlas/unsub."
+ },
+ {
+  "id": "p2_unseen_webinar",
+  "title": "Unseen B2B brief: webinar, plain prose, no labels",
+  "prompt": "Ledgerline makes accounts payable automation software for finance teams at companies with 200 to 2,000 employees. Write an email inviting finance directors and controllers to our webinar, Closing the Books in Three Days, on February 11, 2027 at 1:00 PM Eastern. Our customer success lead Priya Raman will walk through the month end checklist and answer questions live. Registration is free and a recording goes to everyone who signs up. I want it to feel calm, practical and credible, light background, teal (#0F766E) accents, no stock photos. The button should say Save my seat and go to https://example.com/ledgerline-webinar. We are at 410 King Street West, Toronto, ON M5V 1K4 and people can unsubscribe at https://example.com/unsub."
+ },
+ {
+  "id": "p3_many_constraints",
+  "title": "Complex prompt with many creative requirements and exact wording",
+  "prompt": "Campaign: Harborpoint Security, Q1 product update for IT security leads.\n\nWrite it as a product update email. Audience is security and IT leads at regulated mid-size companies (finance, healthcare). Tone: serious, precise, quietly confident.\n\nWhat to say:\n1. Harborpoint Vault now supports hardware key sign-in on every plan.\n2. Audit logs are kept for 400 days, up from 90 days.\n3. The new admin console is generally available on March 9, 2027.\n\nExact wording that must appear: \"hardware key sign-in\", \"400 days\", \"March 9, 2027\".\n\nNever say or imply: that Harborpoint prevents all breaches, or that it is certified under any standard we have not named.\n\nDesign: near-black hero (#0A0A0F) with a thin amber (#F5A524) accent line, monospace-feel eyebrow, display-scale headline, curved section edges, square corners everywhere else, left-aligned. Compact density. No illustrations, only type and shape.\n\nButton: Read the release notes -> https://example.com/harborpoint/release\nFooter company: Harborpoint Security Inc., 77 Dundas Street East, Toronto, ON M5B 1C3; unsubscribe https://example.com/harborpoint/unsub"
+ },
+ {
+  "id": "p4_missing_info",
+  "title": "Prompt that omits the button link, address and unsubscribe link",
+  "prompt": "Write a short email for Fernwood Analytics announcing that our Benchmark Report 2027 is out. It goes to heads of marketing at B2B SaaS companies. The report covers pipeline conversion across 300 companies. Keep it light and friendly with a warm cream look. Button text: Get the report."
+ },
+ {
+  "id": "p5_messy_pasted",
+  "title": "Long messy pasted instructions as a person would paste them from Claude",
+  "prompt": "ok here's what I need. email for Orbit Cloud (they sell managed kubernetes). going to platform engineers + CTOs at series B-D startups. goal is get them to book a 20 minute architecture review. \n\nstuff we can say: Orbit Cloud runs clusters in 14 regions. median cluster creation is under 4 minutes. SOC 2 Type II report available on request. free architecture review for new teams in March.\n\nDON'T say anything about being cheaper than AWS or guarantees about uptime.\n\nlook: make it feel like a developer tool, dark mode, electric violet #7C3AED on near black, mono type for the eyebrow and numbers, big stat in the hero (\"14 regions\"), rounded cards, pill button. confident but not hypey. \n\nbutton: Book an architecture review  https://example.com/orbit/review\naddress 1 Market Street, Suite 400, San Francisco CA 94105 / unsub link https://example.com/orbit/unsub"
+ }
+]

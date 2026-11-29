@@ -1,0 +1,24 @@
+START Sun Nov 29 20:53:05 +07 2026
+
+== Preparing the Python tool (first launch only)  [20:53:07]
+
+== Checking this computer  [20:53:08]
+Ready. 17 GB memory; 356 GB free
+
+== Installing the required packages (first launch only)  [20:53:08]
+
+== Getting the base model (first launch only, resumes if interrupted)  [20:53:10]
+Fetching 12 files:   0%|          | 0/12 [00:00<?, ?it/s]Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Fetching 12 files:   8%|▊         | 1/12 [00:00<00:06,  1.60it/s]Fetching 12 files:  17%|█▋        | 2/12 [00:01<00:05,  1.97it/s]Fetching 12 files:  42%|████▏     | 5/12 [00:01<00:01,  5.83it/s]Fetching 12 files:  58%|█████▊    | 7/12 [00:01<00:00,  7.91it/s]Fetching 12 files:  75%|███████▌  | 9/12 [00:01<00:00,  6.51it/s]Fetching 12 files:  83%|████████▎ | 10/12 [00:20<00:00,  6.51it/s]Fetching 12 files:  92%|█████████▏| 11/12 [02:36<00:26, 26.80s/it]Fetching 12 files: 100%|██████████| 12/12 [23:22<00:00, 267.13s/it]Fetching 12 files: 100%|██████████| 12/12 [23:22<00:00, 116.90s/it]
+Base model verified (12 files, 2.78 GB, 1409s).
+
+== Starting Studio  [21:16:39]
+Studio is running at http://127.0.0.1:8860
+launch_exit 0
+first_launch_seconds 1415
+{'ready': True, 'reason': None, 'studio_version': '1.2.0', 'api': '1.2', 'busy': True, 'loaded': {'design_model': None, 'prompt_reader': None}, 'note': 'The first request in a session also loads the models, which takes longer.'}
+first_generation_seconds 18.5 done valid True
+9bc0ca1025f0cd55799e3efdeefe0555a7bb34284e7eab4802981a0a18c3abc9  release_poc/3_Adapter/adapters/V20_r16_s8_l16_lr1e5_it600_prefix_v20/adapters.safetensors
+396M	.venv
+2.6G	/Users/andmaverick/veryn_clean_12/hf_cache
+DONE Sun Nov 29 21:17:02 +07 2026

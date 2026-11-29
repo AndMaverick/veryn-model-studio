@@ -1,0 +1,214 @@
+[
+ {
+  "id": "g1_enterprise_announcement",
+  "title": "Enterprise announcement: security and compliance",
+  "state": "ready",
+  "valid": true,
+  "seconds": 22.1,
+  "error": null,
+  "attempts": 1,
+  "timings": {
+   "model_inference_s": 7.2,
+   "render_s": 0.0,
+   "validation_and_other_s": 2.87,
+   "design_wall_s": 10.07,
+   "interpret_s": 9.4,
+   "total_until_email_s": 21.3
+  },
+  "applied_by_studio": [
+   {
+    "directive": "accent colour #1e88c8",
+    "status": "applied by Studio",
+    "model_chose": "#16A34A",
+    "your_words": "you gave #1e88c8"
+   }
+  ],
+  "repaired_by_studio": [],
+  "preview_html_bytes": 6802,
+  "package_bytes": 2206,
+  "package_html_bytes": 6802,
+  "package_images": 0
+ },
+ {
+  "id": "g2_product_launch",
+  "title": "Product launch with a bold look",
+  "state": "ready",
+  "valid": true,
+  "seconds": 23.1,
+  "error": null,
+  "attempts": 2,
+  "timings": {
+   "model_inference_s": 14.1,
+   "render_s": 0.0,
+   "validation_and_other_s": 0.0,
+   "design_wall_s": 14.09,
+   "interpret_s": 8.8,
+   "total_until_email_s": 22.9
+  },
+  "applied_by_studio": [
+   {
+    "directive": "accent colour #f5f0e6",
+    "status": "applied by Studio",
+    "model_chose": "#F59E0B",
+    "your_words": "you gave #f5f0e6"
+   }
+  ],
+  "repaired_by_studio": [],
+  "preview_html_bytes": 6220,
+  "package_bytes": 2094,
+  "package_html_bytes": 6220,
+  "package_images": 0
+ },
+ {
+  "id": "g2_product_launch_cta_revision",
+  "title": "Targeted change: button text only",
+  "state": "ready",
+  "valid": true,
+  "seconds": 2.0
+ },
+ {
+  "id": "g3_conference",
+  "title": "Conference invitation",
+  "state": "ready",
+  "valid": true,
+  "seconds": 21.1,
+  "error": null,
+  "attempts": 1,
+  "timings": {
+   "model_inference_s": 8.4,
+   "render_s": 0.17,
+   "validation_and_other_s": 0.0,
+   "design_wall_s": 8.55,
+   "interpret_s": 12.4,
+   "total_until_email_s": 21.1
+  },
+  "applied_by_studio": [],
+  "repaired_by_studio": [],
+  "preview_html_bytes": 372771,
+  "package_bytes": 277253,
+  "package_html_bytes": 6437,
+  "package_images": 2
+ },
+ {
+  "id": "g4_lifecycle",
+  "title": "Lifecycle: renewal reminder",
+  "state": "ready",
+  "valid": true,
+  "seconds": 17.1,
+  "error": null,
+  "attempts": 1,
+  "timings": {
+   "model_inference_s": 7.8,
+   "render_s": 0.0,
+   "validation_and_other_s": 0.0,
+   "design_wall_s": 7.77,
+   "interpret_s": 8.9,
+   "total_until_email_s": 16.7
+  },
+  "applied_by_studio": [],
+  "repaired_by_studio": [],
+  "preview_html_bytes": 5922,
+  "package_bytes": 2121,
+  "package_html_bytes": 5922,
+  "package_images": 0
+ },
+ {
+  "id": "g5_ambitious",
+  "title": "Ambitious creative treatment",
+  "state": "ready",
+  "valid": true,
+  "seconds": 16.1,
+  "error": null,
+  "attempts": 1,
+  "timings": {
+   "model_inference_s": 6.9,
+   "render_s": 0.58,
+   "validation_and_other_s": 0.0,
+   "design_wall_s": 7.46,
+   "interpret_s": 7.6,
+   "total_until_email_s": 15.6
+  },
+  "applied_by_studio": [],
+  "repaired_by_studio": [],
+  "preview_html_bytes": 3465095,
+  "package_bytes": 868125,
+  "package_html_bytes": 6511,
+  "package_images": 2
+ },
+ {
+  "id": "g5_ambitious_directions",
+  "title": "Three creative directions",
+  "state": "ready",
+  "versions": 4,
+  "seconds": 40.2
+ },
+ {
+  "id": "p2_unseen_webinar",
+  "title": "Unseen B2B brief: webinar, plain prose, no labels",
+  "state": "ready",
+  "valid": true,
+  "seconds": 18.1,
+  "error": null,
+  "attempts": 1,
+  "timings": {
+   "model_inference_s": 9.1,
+   "render_s": 0.0,
+   "validation_and_other_s": 0.0,
+   "design_wall_s": 9.1,
+   "interpret_s": 8.3,
+   "total_until_email_s": 17.5
+  },
+  "applied_by_studio": [],
+  "repaired_by_studio": [],
+  "preview_html_bytes": 6610,
+  "package_bytes": 2331,
+  "package_html_bytes": 6610,
+  "package_images": 0
+ },
+ {
+  "id": "p3_many_constraints",
+  "title": "Complex prompt with many creative requirements and exact wording",
+  "state": "ready",
+  "valid": true,
+  "seconds": 21.1,
+  "error": null,
+  "attempts": 1,
+  "timings": {
+   "model_inference_s": 9.3,
+   "render_s": 0.43,
+   "validation_and_other_s": 0.01,
+   "design_wall_s": 9.74,
+   "interpret_s": 10.0,
+   "total_until_email_s": 20.2
+  },
+  "applied_by_studio": [],
+  "repaired_by_studio": [],
+  "preview_html_bytes": 2903126,
+  "package_bytes": 726774,
+  "package_html_bytes": 7714,
+  "package_images": 2
+ },
+ {
+  "id": "p5_messy_pasted",
+  "title": "Long messy pasted instructions as a person would paste them from Claude",
+  "state": "ready",
+  "valid": true,
+  "seconds": 19.1,
+  "error": null,
+  "attempts": 1,
+  "timings": {
+   "model_inference_s": 7.6,
+   "render_s": 0.54,
+   "validation_and_other_s": 0.0,
+   "design_wall_s": 8.1,
+   "interpret_s": 10.2,
+   "total_until_email_s": 18.8
+  },
+  "applied_by_studio": [],
+  "repaired_by_studio": [],
+  "preview_html_bytes": 3407579,
+  "package_bytes": 852977,
+  "package_html_bytes": 7027,
+  "package_images": 2
+ }
+]

@@ -1,0 +1,23 @@
+Product URL: <https://www.salesforce.com/dreamforce/>
+
+CAMPAIGN GENERATOR
+
+1. Salesforce Dreamforce 2026 — Campaign Brief
+
+Dreamforce is Salesforce's annual conference in San Francisco. It brings business leaders, technology teams, and vendors together to explore how companies use enterprise software. Salesforce's history in SaaS, its work with Agentforce, and its network of integrated partners give Dreamforce a distinctive position. A B2B team evaluating AI can use the event to examine both what Salesforce offers and how partner solutions could work alongside the systems it already uses.
+
+Before the pandemic, Dreamforce drew an estimated 150,000–200,000 in-person attendees at its peak. In 2025, approximately 50,000 people attended in person, while more than 200,000 registered for the online portion. Salesforce is targeting 80,000 in-person attendees for 2026. We want to position Dreamforce as the B2B conference to attend for enterprise AI and SaaS, with a specific emphasis on why spending time in San Francisco is worthwhile for someone who can follow the event online.
+
+This campaign will use a warm email list of prior Dreamforce online registrants and past in-person attendees who have not yet registered to attend Dreamforce 2026 in person. Within those groups, we will prioritize CIOs, IT Directors, Heads of Revenue Operations, CRM Directors, and Salesforce Platform Owners at midmarket and enterprise B2B companies. Contacts will be selected from Salesforce's event registration and CRM records using prior registration type, current role, and responsibility for evaluating or operating enterprise software. An online registration signals interest in Dreamforce. It does not establish that the recipient watched a session, uses Salesforce, has an active AI project, or has approval to travel.
+
+CIOs and IT Directors evaluate where enterprise AI belongs in the technology stack. They need to understand how a proposed solution connects to existing systems and what their teams would have to support. Heads of Revenue Operations care about how tools affect day-to-day work across marketing, sales, and service. A relevant question for them is whether an AI agent can improve a handoff that currently depends on several teams. CRM Directors and Salesforce Platform Owners are closer to implementation. They need to distinguish what their current platform can already do from what would require an integration or a partner solution.
+
+Messaging should connect the in-person experience to a decision the recipient could advance. For example, a CRM Director could come to San Francisco with a question about a proposed Agentforce workflow, discuss the integration requirements with partners, and take a clearer set of options back to the team. For previous online registrants, the campaign should make the value of those conversations tangible. For past in-person attendees, it should explain what the 2026 focus on enterprise AI gives them a reason to return for. The campaign's conversion goal is an in-person registration.
+
+The campaign is a 30-email event sequence, split into three stages of ten. Each email must identify Dreamforce, establish its relevance to the recipient's role, and make sense independently of earlier sends.
+
+Stage 1 (Emails 1–10) — Explore. Introduce Dreamforce 2026 as an opportunity to explore enterprise AI and SaaS in San Francisco. Lead with the breadth of Salesforce, Agentforce, and the partner ecosystem, then give the reader one reason that breadth matters in person. Keep the overview accessible to someone who knows Dreamforce by name. Use a low-pressure CTA such as "Explore Dreamforce 2026."
+
+Stage 2 (Emails 11–20) — Confirm. Give each email one distinct benefit of attending in person. One might help an IT Director see the value of discussing an integration question directly with a vendor. Another might show a Revenue Operations leader how conversations with peers could inform the evaluation of an AI workflow. Tie each benefit to one role and one practical outcome. Use an exploratory CTA such as "See What's Planned."
+
+Stage 3 (Emails 21–30) — Exploit. Ask the recipient to register for San Francisco. Briefly restate the strongest role-specific reason to attend and make the decision easy to explain internally. For someone seeking travel approval, that could mean identifying the technology question they want answered and what they intend to bring back. Use "Register to Attend in Person."

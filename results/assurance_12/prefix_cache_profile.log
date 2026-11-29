@@ -1,0 +1,11 @@
+Fetching 12 files:   0%|          | 0/12 [00:00<?, ?it/s]Fetching 12 files: 100%|██████████| 12/12 [00:00<00:00, 3928.17it/s]
+load_base_seconds 1.4
+no_cache short_p2 {'mode': 'no_cache', 'case': 'short_p2', 'wall_s': 14.4, 'model_s': 14.4, 'prompt_tokens': 1623, 'prompt_tps': 1542.5, 'gen_tokens': 569, 'gen_tps': 42.8, 'attempts': 1, 'prefix_cached_tokens': 0}
+no_cache veryn_brief_only {'mode': 'no_cache', 'case': 'veryn_brief_only', 'wall_s': 26.1, 'model_s': 26.0, 'prompt_tokens': 2465, 'prompt_tps': 929.7, 'gen_tokens': 901, 'gen_tps': 38.5, 'attempts': 1, 'prefix_cached_tokens': 0}
+no_cache veryn_1_long {'mode': 'no_cache', 'case': 'veryn_1_long', 'wall_s': 41.9, 'model_s': 41.9, 'prompt_tokens': 3555, 'prompt_tps': 939.6, 'gen_tokens': 1400, 'gen_tps': 36.8, 'attempts': 1, 'prefix_cached_tokens': 0}
+no_cache veryn_very_long {'mode': 'no_cache', 'case': 'veryn_very_long', 'wall_s': 85.6, 'model_s': 85.5, 'prompt_tokens': 4875, 'prompt_tps': 894.0, 'gen_tokens': 1400, 'gen_tps': 36.5, 'attempts': 2, 'prefix_cached_tokens': 0}
+cache short_p2 {'mode': 'cache', 'case': 'short_p2', 'wall_s': 13.1, 'model_s': 11.4, 'prompt_tokens': 1623, 'prompt_tps': 663.1, 'gen_tokens': 425, 'gen_tps': 38.5, 'attempts': 1, 'prefix_cached_tokens': 1433}
+cache veryn_brief_only {'mode': 'cache', 'case': 'veryn_brief_only', 'wall_s': 27.4, 'model_s': 27.4, 'prompt_tokens': 2465, 'prompt_tps': 585.9, 'gen_tokens': 901, 'gen_tps': 35.2, 'attempts': 1, 'prefix_cached_tokens': 1433}
+cache veryn_1_long {'mode': 'cache', 'case': 'veryn_1_long', 'wall_s': 42.2, 'model_s': 42.2, 'prompt_tokens': 3555, 'prompt_tps': 762.5, 'gen_tokens': 1400, 'gen_tps': 35.6, 'attempts': 1, 'prefix_cached_tokens': 1433}
+cache veryn_very_long {'mode': 'cache', 'case': 'veryn_very_long', 'wall_s': 90.5, 'model_s': 90.5, 'prompt_tokens': 4875, 'prompt_tps': 869.7, 'gen_tokens': 1400, 'gen_tps': 35.6, 'attempts': 2, 'prefix_cached_tokens': 1433}
+identical_output_with_cache {'short_p2': False, 'veryn_brief_only': True, 'veryn_1_long': False, 'veryn_very_long': True}
