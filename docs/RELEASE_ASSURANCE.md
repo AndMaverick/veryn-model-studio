@@ -59,7 +59,8 @@ Repeat on the same build, [log](../results/assurance_12/veryn_repeat_final.log):
 | Of which design inference | 10.4 to 19.8 s, one to three model attempts | same |
 | Render | under 0.1 s | same |
 | Peak memory of the process | 5.05 to 5.43 GB | same |
-| Long prompts (up to about 4,900 tokens) | 47 to 121 s | [log](../results/assurance_12/veryn_five_final.log) |
+| Complex campaigns (long prompts, up to about 4,900 tokens) | 47 to 121 s | [log](../results/assurance_12/veryn_five_final.log), [repeat](../results/assurance_12/veryn_repeat_final.log) |
+| Conversational revisions | 1 to 25 s stated as the working range; the recorded six step chain took 1.0 to 14.1 s per change | [log](../results/assurance_12/memory_and_stress_final.log) |
 
 Prefix caching was investigated without changing the adapter ([profile](../results/assurance_12/prefix_cache_profile.log)). Reusing the cached shared prefix gave no measurable speedup on four prompts (for example 85.6 s without and 90.5 s with the cache on the longest) and changed the generated email on two of the four. The cache is therefore not relied on for 1.2 and is described in `docs/TECHNICAL_REFERENCE.md`. Generation runs at about 36 to 43 tokens per second.
 
@@ -95,7 +96,7 @@ This review was done by the author of the release, against the checklist below. 
 - The renderer is frozen research code. It has procedural artwork only, repeated layouts and, in some dark layouts, a low contrast table row.
 - Only one primary button is supported.
 - The prompt reader sometimes treats strategy text as facts to place in the email; most planning language is filtered, some gets through.
-- The longest prompts take about two minutes.
+- A complex campaign takes 47 to 121 seconds; a conversational revision takes 1 to 25 seconds.
 - Starting with the network blocked was not re-verified for 1.2 (it was verified for 1.1).
 - Unit tests were not run on the Mac. The JavaScript example was not run against real inference. One machine only; no Intel, 8 GB, other macOS version or other browser was tested.
 - The Gatekeeper dialog and a Finder double click on a downloaded copy were not exercised (see TESTING.md).

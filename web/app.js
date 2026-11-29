@@ -31,7 +31,7 @@ async function watchJob(id,box,onDone,stage){const bar=h("div",{class:stage?"sta
 async function Home(){const sp=(await api("/api/sample-prompts")).items;
  app.replaceChildren(h("div",{class:"enter reveal",html:`<div class="eyebrow">Veryn Model Studio</div>
 <h1>Say what you want. <em>Watch it appear.</em></h1>
-<p class="lead">Describe a campaign the way you would to a person. A specialized model that runs on this computer designs the email, and every fact is checked against what you wrote.</p>
+<p class="lead">Describe a campaign the way you would to a person. A specialized model that runs on this computer designs the email, and automatic checks compare it with what you wrote. They catch many mistakes, not all, so read the email before you send it.</p>
 <form class="prompt" id="pf"><label for="hp" class="sr">Campaign prompt</label><textarea id="hp" placeholder="Paste or write your campaign here: who it is for, what is true, how it should feel, the button and where it goes."></textarea>
 <div class="bar2"><span class="hint">Long prompts are fine. Press Ctrl or Cmd with Enter to begin.</span><button class="go" id="hg" type="submit">Create the campaign</button></div></form>
 <div class="chips" id="chips">${sp.slice(0,5).map(x=>`<button type="button" class="chip" data-id="${esc(x.id)}">${esc(x.title)}</button>`).join("")}</div>

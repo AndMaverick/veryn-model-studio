@@ -87,7 +87,9 @@ The full account, with the evidence file for each number, is in [RELEASE_ASSURAN
 | Gallery, 8 prompts | 8 of 8 valid |
 | Veryn supplied prompts | 5 of 5 valid on the final build |
 | Memory chain and 13 stress inputs | all valid or refused with a plain error |
-| Warm run time, about 200 word prompt | 22 to 31 s |
+| Warm run time, standard campaign | 22 to 31 s |
+| Complex campaign | 47 to 121 s |
+| Conversational revision | 1 to 25 s |
 | Peak memory | 5.05 to 5.43 GB |
 
 Unverified: independent review, human ratings, other hardware and browsers, JavaScript example against real inference, the Gatekeeper dialog.

@@ -26,7 +26,7 @@ You describe the campaign in plain language and the Studio builds it, then you r
 | Peak memory | 3.1 to 3.4 GB | 5.1 to 5.4 GB (two model roles) |
 | Automated tests | 17 | 59 |
 
-The 1.1 and 1.2 Veryn figures are not the same set of prompts and are not a like for like comparison. The longest prompt (about 5,000 tokens) takes about two minutes.
+The 1.1 and 1.2 Veryn figures are not the same set of prompts and are not a like for like comparison. Measured on 1.2: a standard campaign takes 22 to 31 seconds, a complex campaign 47 to 121 seconds, and a conversational revision 1 to 25 seconds.
 
 ### Defects found and resolved during 1.2
 Lost button wording and addresses; prohibitions the prompt never stated; planning sentences copied into the email as facts; a targeted edit that redesigned the whole email; a button change rejected because of an unrelated earlier warning; a product name with a version number removed as an invented number; an over-long button and an extra second button; required wording dropped by the design model on very long prompts; directions that failed when the model returned unreadable JSON; a browser test written for the 1.1 screens.

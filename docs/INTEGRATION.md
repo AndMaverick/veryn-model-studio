@@ -87,7 +87,7 @@ Requests and responses are UTF-8 JSON. HTML is a string inside the JSON. Evaluat
 
 ## 9. Latency and hardware
 
-Measured numbers, with the hardware they were measured on, are in [RELEASE_ASSURANCE.md](RELEASE_ASSURANCE.md#performance). In short: reading a prompt takes a fraction of the time it takes to design the email, and both depend on prompt length. The first request after starting loads two models and takes longer. A single worker processes one job at a time; further requests queue.
+Measured numbers, with the hardware they were measured on, are in [RELEASE_ASSURANCE.md](RELEASE_ASSURANCE.md#performance). In short, on an Apple M5 with 16 GB: a standard campaign takes 22 to 31 seconds, a complex campaign 47 to 121 seconds, and a conversational revision 1 to 25 seconds. Reading a prompt takes a fraction of the time it takes to design the email, and both depend on prompt length. The first request after starting loads two models and takes longer. A single worker processes one job at a time; further requests queue.
 
 ## 10. Local network use
 

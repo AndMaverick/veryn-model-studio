@@ -1,6 +1,6 @@
 # Veryn Model Studio
 
-**Describe a campaign in plain language. A specialized model that runs on your own Mac designs the email.** Every fact is checked against what you wrote, and you refine the result by talking to it.
+**Describe a campaign in plain language. A specialized model that runs on your own Mac designs the email.** Automatic checks compare the email with your prompt and flag what is missing or not in it. They catch many mistakes, not all, so read the email before you send it. You refine the result by talking to it.
 
 ![Veryn Model Studio](docs/img/hero.png)
 
@@ -9,7 +9,7 @@
 ## What it does
 
 1. **Say what you want.** Paste a campaign prompt the way you would give it to a person, however long or messy.
-2. **Watch it appear.** The prompt is read, the email is designed by the specialized model, every fact and link is checked, and the finished email is rendered for desktop and mobile. The live clock shows exactly how long each request takes.
+2. **Watch it appear.** The prompt is read, the email is designed by the specialized model, automatic checks look for the wording, dates and links you gave and for numbers and links you did not give, and the finished email is rendered for desktop and mobile. The live clock shows exactly how long each request takes.
 3. **Refine in conversation.** "Change the button and do not touch anything else." "Give me three substantially different directions." Each change is a new version; earlier ones are kept. A change that cannot be made cleanly is reported plainly and the current email is left alone.
 4. **Compare and export.** Put the result beside a reference from another tool, rate it yourself, and export the HTML or a package for sending.
 
